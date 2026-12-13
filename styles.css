@@ -124,17 +124,21 @@
 .dw-card b{font-size:19px;font-weight:600;color:#f1ead6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dw-card strong{font-size:18px;color:var(--gold)}
 }
-/* Ingredient labels over the last video frame (desktop) */
-@media(min-width:1024px){
-.media-labels:not([hidden]){display:block;position:absolute;inset:0;z-index:1;pointer-events:none;animation:mlIn .5s ease both}
-.ml{position:absolute;display:flex;align-items:center;gap:8px;transform:translateY(-50%)}
+/* Ingredient labels over the last video frame (phone + desktop) */
+.media-labels:not([hidden]){display:block;position:absolute;inset:0;z-index:1;pointer-events:none;animation:mlIn .5s ease both;--lw:400px}
+.ml{position:absolute;display:flex;align-items:center;gap:6px;transform:translateY(-50%)}
 .ml-r{flex-direction:row-reverse}
-.ml span{color:#e7c868;font-size:clamp(10px,.82vw,13px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;text-shadow:0 1px 4px #000,0 0 10px #000c;max-width:65%}
+.ml span{color:#e7c868;font-size:max(8.5px,calc(var(--lw)*.028));font-weight:700;letter-spacing:.1em;text-transform:uppercase;line-height:1.2;text-shadow:0 1px 4px #000,0 0 10px #000c;max-width:68%}
 .ml-l span{text-align:left}.ml-r span{text-align:right}
-.ml i{flex:1;min-width:14px;height:1px;background:linear-gradient(90deg,#e7c868cc,#e7c86855);position:relative}
+.ml i{flex:1;min-width:10px;height:1px;background:linear-gradient(90deg,#e7c868cc,#e7c86855);position:relative}
 .ml-r i{background:linear-gradient(270deg,#e7c868cc,#e7c86855)}
 .ml i:after{content:'';position:absolute;top:-2px;width:5px;height:5px;border-radius:50%;background:#e7c868}
 .ml-l i:after{right:-2px}.ml-r i:after{left:-2px}
-}
+.ml-pt{position:absolute;transform:translate(-50%,-50%);padding:3px 8px;border:1px solid #e7c86866;border-radius:20px;background:#0c0b08d9;color:#e7c868;font-size:max(8px,calc(var(--lw)*.025));font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;box-shadow:0 2px 8px #0006}
 @keyframes mlIn{from{opacity:0}to{opacity:1}}
-@media(min-width:1024px){.ml-pt{position:absolute;transform:translate(-50%,-50%);padding:4px 9px;border:1px solid #e7c86866;border-radius:20px;background:#0c0b08d9;color:#e7c868;font-size:clamp(9px,.72vw,11px);font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:0 2px 8px #0006}}
+@media(max-width:1023px){
+.product-media>video{object-fit:contain;background:#000}
+.media-replay:not([hidden]){display:inline-flex;align-items:center;gap:8px;position:absolute;left:14px;bottom:calc(40px + env(safe-area-inset-bottom));z-index:2;padding:9px 16px;border:1px solid #ffffff33;border-radius:30px;background:#000a;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:13px;font-weight:700}
+.media-replay svg{width:17px;height:17px}
+.product-dialog.video-mode .media-replay:not([hidden]){bottom:calc(24px + env(safe-area-inset-bottom))}
+}

@@ -170,27 +170,38 @@
       if(current!==activeCategory){activeCategory=current;if(Date.now()<navLock)return;if(groupOf(current)!==sideGroup){sideGroup=groupOf(current);renderSidebar();}document.querySelectorAll('#wide-sidebar .side-categories button').forEach(b=>b.classList.toggle('active',b.dataset.category===current));document.querySelectorAll('#sticky-categories button').forEach(b=>b.classList.toggle('active',b.dataset.category===current));const active=$('#sticky-categories .active');if(active){const rail=$('#sticky-categories');rail.scrollLeft=active.offsetLeft-(rail.clientWidth-active.clientWidth)/2;}}
     });
   },{passive:true});
-  function playDesktopVideo(){
-    const v=$('#product-content video'),img=$('#product-content .product-media img'),rb=$('#product-content .media-replay');
-    if(!v)return;
-    const ml=$('#product-content .media-labels');v.loop=false;v.hidden=false;if(img)img.style.visibility='hidden';if(rb)rb.hidden=true;if(ml)ml.hidden=true;
-    const fit=()=>v.classList.toggle('wide',v.videoWidth>v.videoHeight);if(v.readyState>=1)fit();else v.onloadedmetadata=fit;
-    v.onended=()=>{if(rb)rb.hidden=false;if(ml)ml.hidden=false;};
-    v.currentTime=0;v.play().catch(()=>{const end=()=>{v.currentTime=Math.max(0,v.duration-.05);if(rb)rb.hidden=false;if(ml)ml.hidden=false;};if(v.readyState>=1)end();else v.addEventListener('loadedmetadata',end,{once:true});});
+  function placeLabels(){
+    const v=$('#product-content video'),ml=$('#product-content .media-labels');
+    if(!v||!ml||!v.videoWidth)return;const box=v.parentElement,bw=box.clientWidth,bh=box.clientHeight;
+    const k=getComputedStyle(v).objectFit==='contain'?Math.min(bw/v.videoWidth,bh/v.videoHeight):Math.max(bw/v.videoWidth,bh/v.videoHeight);
+    const w=v.videoWidth*k,h=v.videoHeight*k;
+    Object.assign(ml.style,{left:(bw-w)/2+'px',top:(bh-h)/2+'px',width:w+'px',height:h+'px'});ml.style.setProperty('--lw',w+'px');
   }
+  function hideVideoExtras(){const ml=$('#product-content .media-labels'),rb=$('#product-content .media-replay');if(ml)ml.hidden=true;if(rb)rb.hidden=true;}
+  function playDesktopVideo(){
+    const v=$('#product-content video'),img=$('#product-content .product-media img'),rb=$('#product-content .media-replay'),ml=$('#product-content .media-labels');
+    if(!v)return;
+    v.loop=false;v.hidden=false;if(img)img.style.visibility='hidden';hideVideoExtras();
+    const fit=()=>v.classList.toggle('wide',v.videoWidth>v.videoHeight);if(v.readyState>=1)fit();else v.addEventListener('loadedmetadata',fit,{once:true});
+    const done=()=>{if(rb)rb.hidden=false;if(ml){ml.hidden=false;placeLabels();}};
+    v.onended=done;
+    v.currentTime=0;v.play().catch(()=>{const end=()=>{v.currentTime=Math.max(0,v.duration-.05);done();};if(v.readyState>=1)end();else v.addEventListener('loadedmetadata',end,{once:true});});
+  }
+  window.addEventListener('resize',placeLabels);
   function toggleIngredients(btn){
     const open=btn.getAttribute('aria-expanded')!=='true';document.querySelectorAll('#product-content [data-toggle-ingredients]').forEach(b=>b.setAttribute('aria-expanded',open));
     const panel=$('#product-content .ingredients-panel');if(panel)panel.hidden=!open;
     const v=$('#product-content video'),img=$('#product-content .product-media img');
-    if(v){v.hidden=!open;if(img)img.style.visibility=open?'hidden':'';if(open){v.currentTime=0;v.play().catch(()=>{});}else v.pause();}
+    if(v){if(open)playDesktopVideo();else{v.pause();v.hidden=true;if(img)img.style.visibility='';hideVideoExtras();}}
   }
   function setVideoMode(on){
     const d=$('#product-dialog'),v=$('#product-content video'),img=$('#product-content .product-media img');
     if(!v||d.classList.contains('video-mode')===on)return;
     const toggle=$('#product-content [data-toggle-ingredients]'),ingOpen=toggle&&toggle.getAttribute('aria-expanded')==='true';
     d.classList.toggle('video-mode',on);
-    if(on){d.scrollTop=0;v.hidden=false;if(img)img.style.visibility='hidden';v.currentTime=0;v.play().catch(()=>{});}
-    else if(!ingOpen){v.pause();v.hidden=true;if(img)img.style.visibility='';}
+    if(on){d.scrollTop=0;playDesktopVideo();}
+    else if(!ingOpen){v.pause();v.hidden=true;if(img)img.style.visibility='';hideVideoExtras();}
+    setTimeout(placeLabels,450);
   }
   (()=>{
     const d=$('#product-dialog');let y0=null,atTop=false;
