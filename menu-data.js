@@ -1,5 +1,5 @@
 window.MENU_CONFIG = {
-  "name": "Şanlıurfa",
+  "name": "NarHub",
   "phone": "+994774344939",
   "address": "İnşaatçılar filialı: A. Şərifzadə 75A · Həzi Aslanov filialı: M. Hadi 23/24 · Çatdırılma: *4939",
   "servicePercent": 10,
