@@ -36,10 +36,6 @@
 @keyframes hint-bob{50%{transform:translateX(-50%) rotate(180deg) translateY(6px)}}
 .product-dialog.video-mode .product-media>video{object-fit:contain;background:#000}
 }
-/* Phone held upright: turn the wide video sideways so the whole frame with labels fills the screen */
-@media(max-width:1023px) and (orientation:portrait){
-.product-dialog.video-mode .product-media>video{inset:auto;top:50%;left:50%;width:100dvh;height:min(100vw,448px);transform:translate(-50%,-50%) rotate(90deg)}
-}
 .media-play,.sheet-call,.related-block{display:none}
 /* Desktop layout (as in the original: left sidebar + card grid) */
 @media(min-width:1024px){
