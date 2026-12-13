@@ -48,7 +48,164 @@ window.MENU_CONFIG = {
     "ƏSAS YEMƏKLƏR",
     "QARNİRLƏR",
     "PREMİUM TABACCO"
-  ]
+  ],
+  "categoryNames": {
+    "SƏHƏR YEMƏYİ SET": {
+      "en": "BREAKFAST SET",
+      "ru": "СЕТ ЗАВТРАК",
+      "ar": "طقم الإفطار"
+    },
+    "YERLİ ÇAYLAR": {
+      "en": "LOCAL TEAS",
+      "ru": "МЕСТНЫЕ ЧАИ",
+      "ar": "الشاي المحلي"
+    },
+    "XÜSUSİ ÇAYLAR": {
+      "en": "SPECIAL TEAS",
+      "ru": "ФИРМЕННЫЕ ЧАИ",
+      "ar": "الشاي الخاص"
+    },
+    "RONNEFELDT ÇAY": {
+      "en": "RONNEFELDT TEA",
+      "ru": "ЧАЙ RONNEFELDT",
+      "ar": "شاي رونيفيلت"
+    },
+    "KLASSİK QƏHVƏ": {
+      "en": "CLASSIC COFFEE",
+      "ru": "КЛАССИЧЕСКИЙ КОФЕ",
+      "ar": "القهوة الكلاسيكية"
+    },
+    "XÜSUSİ QƏHVƏ": {
+      "en": "SPECIAL COFFEE",
+      "ru": "ФИРМЕННЫЙ КОФЕ",
+      "ar": "القهوة الخاصة"
+    },
+    "SOYUQ QƏHVƏ": {
+      "en": "ICED COFFEE",
+      "ru": "ХОЛОДНЫЙ КОФЕ",
+      "ar": "القهوة الباردة"
+    },
+    "XÜSUSİ MOKTEYLLƏR": {
+      "en": "SIGNATURE MOCKTAILS",
+      "ru": "ФИРМЕННЫЕ МОКТЕЙЛИ",
+      "ar": "موكتيلات خاصة"
+    },
+    "ALKOQOLSUZ MOXİTO": {
+      "en": "NON-ALCOHOLIC MOJITO",
+      "ru": "БЕЗАЛКОГОЛЬНЫЙ МОХИТО",
+      "ar": "موهيتو بدون كحول"
+    },
+    "XÜSUSİ LİMONAD": {
+      "en": "SPECIAL LEMONADE",
+      "ru": "ФИРМЕННЫЙ ЛИМОНАД",
+      "ar": "ليموناضة خاصة"
+    },
+    "XÜSUSİ MATCHA": {
+      "en": "SPECIAL MATCHA",
+      "ru": "ФИРМЕННАЯ МАТЧА",
+      "ar": "ماتشا خاصة"
+    },
+    "SUMMER REFRESH": {
+      "en": "SUMMER REFRESH",
+      "ru": "ЛЕТНЯЯ СВЕЖЕСТЬ",
+      "ar": "انتعاش الصيف"
+    },
+    "MİLKŞEYK": {
+      "en": "MILKSHAKES",
+      "ru": "МИЛКШЕЙКИ",
+      "ar": "ميلك شيك"
+    },
+    "PROTEIN SHAKE": {
+      "en": "PROTEIN SHAKES",
+      "ru": "ПРОТЕИНОВЫЕ ШЕЙКИ",
+      "ar": "شيك البروتين"
+    },
+    "TƏBİİ MEYVƏ ŞİRƏLƏRİ": {
+      "en": "FRESH FRUIT JUICES",
+      "ru": "НАТУРАЛЬНЫЕ ФРЕШИ",
+      "ar": "عصائر فواكه طبيعية"
+    },
+    "İÇKİLƏR": {
+      "en": "SOFT DRINKS",
+      "ru": "НАПИТКИ",
+      "ar": "المشروبات"
+    },
+    "ÇƏRƏZLƏR": {
+      "en": "NUTS & DRIED FRUIT",
+      "ru": "ОРЕХИ И СУХОФРУКТЫ",
+      "ar": "المكسرات والفواكه المجففة"
+    },
+    "MÜRƏBBƏLƏR": {
+      "en": "JAMS",
+      "ru": "ВАРЕНЬЕ",
+      "ar": "المربيات"
+    },
+    "ŞİRNİYYATLAR": {
+      "en": "DESSERTS",
+      "ru": "ДЕСЕРТЫ",
+      "ar": "الحلويات"
+    },
+    "ŞORBALAR": {
+      "en": "SOUPS",
+      "ru": "СУПЫ",
+      "ar": "الشوربات"
+    },
+    "SALATLAR": {
+      "en": "SALADS",
+      "ru": "САЛАТЫ",
+      "ar": "السلطات"
+    },
+    "İSTİ QƏLYANALTILAR": {
+      "en": "HOT STARTERS",
+      "ru": "ГОРЯЧИЕ ЗАКУСКИ",
+      "ar": "المقبلات الساخنة"
+    },
+    "BOUL": {
+      "en": "BOWLS",
+      "ru": "БОУЛЫ",
+      "ar": "البول"
+    },
+    "SUŞİ": {
+      "en": "SUSHI",
+      "ru": "СУШИ",
+      "ar": "السوشي"
+    },
+    "BRUSCHETTA & SANDVİÇ": {
+      "en": "BRUSCHETTA & SANDWICHES",
+      "ru": "БРУСКЕТТЫ И СЭНДВИЧИ",
+      "ar": "بروسكيتا وساندويتشات"
+    },
+    "FAST FOOD": {
+      "en": "FAST FOOD",
+      "ru": "ФАСТФУД",
+      "ar": "الوجبات السريعة"
+    },
+    "PASTALAR": {
+      "en": "PASTA",
+      "ru": "ПАСТА",
+      "ar": "المعكرونة"
+    },
+    "PİZZALAR": {
+      "en": "PIZZA",
+      "ru": "ПИЦЦА",
+      "ar": "البيتزا"
+    },
+    "ƏSAS YEMƏKLƏR": {
+      "en": "MAIN COURSES",
+      "ru": "ОСНОВНЫЕ БЛЮДА",
+      "ar": "الأطباق الرئيسية"
+    },
+    "QARNİRLƏR": {
+      "en": "SIDE DISHES",
+      "ru": "ГАРНИРЫ",
+      "ar": "الأطباق الجانبية"
+    },
+    "PREMİUM TABACCO": {
+      "en": "PREMIUM TOBACCO",
+      "ru": "ПРЕМИУМ ТАБАК",
+      "ar": "تبغ فاخر"
+    }
+  }
 };
 window.MENU_DATA = [
   {
@@ -61,7 +218,25 @@ window.MENU_DATA = [
     "image": "assets/1780737520292-384izq9.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Səhər Yeməyi Set (2 nəfərlik)",
+      "en": "Breakfast Set (for 2)",
+      "ru": "Сет завтрак (на двоих)",
+      "ar": "طقم الإفطار (لشخصين)"
+    },
+    "cardName_i18n": {
+      "az": "Səhər Yeməyi Set",
+      "en": "Breakfast Set",
+      "ru": "Сет завтрак",
+      "ar": "طقم الإفطار"
+    },
+    "subtitle_i18n": {
+      "az": "2 nəfərlik",
+      "en": "for 2",
+      "ru": "на двоих",
+      "ar": "لشخصين"
+    }
   },
   {
     "id": 2,
@@ -79,6 +254,18 @@ window.MENU_DATA = [
       "en": "Freshly brewed black tea, loved for its rich aroma and warm taste. Served in a pear-shaped glass with lemon or jam on the side.",
       "ru": "Свежезаваренный чёрный чай с насыщенным ароматом и тёплым вкусом. Подаётся в стакане-армуду с лимоном или вареньем.",
       "ar": "شاي أسود طازج التخمير، محبوب لرائحته الغنية وطعمه الدافئ. يُقدَّم في كوب أرمودو مع الليمون أو المربى."
+    },
+    "name_i18n": {
+      "az": "Azərbaycan Ənənəvi Çayı",
+      "en": "Traditional Azerbaijani Tea",
+      "ru": "Традиционный азербайджанский чай",
+      "ar": "الشاي الأذربيجاني التقليدي"
+    },
+    "cardName_i18n": {
+      "az": "Azərbaycan Ənənəvi Çayı",
+      "en": "Traditional Azerbaijani Tea",
+      "ru": "Традиционный азербайджанский чай",
+      "ar": "الشاي الأذربيجاني التقليدي"
     }
   },
   {
@@ -97,6 +284,18 @@ window.MENU_DATA = [
       "en": "A warm, spicy harmony – a soothing tea enriched with notes of cinnamon, cardamom and clove.",
       "ru": "Тёплая пряная гармония – чай с нотами корицы, кардамона и гвоздики.",
       "ar": "تناغم دافئ ومتبّل – شاي مُغنى بنفحات القرفة والهيل والقرنفل."
+    },
+    "name_i18n": {
+      "az": "Ədviyalı Çay",
+      "en": "Spiced Tea",
+      "ru": "Пряный чай",
+      "ar": "شاي بالتوابل"
+    },
+    "cardName_i18n": {
+      "az": "Ədviyalı Çay",
+      "en": "Spiced Tea",
+      "ru": "Пряный чай",
+      "ar": "شاي بالتوابل"
     }
   },
   {
@@ -115,6 +314,18 @@ window.MENU_DATA = [
       "en": "Natural herbal tea made from a fragrant blend of mountain flowers. A relaxing drink with a delicate floral aroma and light taste.",
       "ru": "Натуральный травяной чай из ароматной смеси горных цветов. Расслабляющий напиток с нежным цветочным ароматом и лёгким вкусом.",
       "ar": "شاي أعشاب طبيعي من مزيج عطري من زهور الجبال. مشروب مريح برائحة زهرية رقيقة وطعم خفيف."
+    },
+    "name_i18n": {
+      "az": "Dağ Çiçəkləri Çayı",
+      "en": "Mountain Flower Tea",
+      "ru": "Чай из горных цветов",
+      "ar": "شاي زهور الجبال"
+    },
+    "cardName_i18n": {
+      "az": "Dağ Çiçəkləri Çayı",
+      "en": "Mountain Flower Tea",
+      "ru": "Чай из горных цветов",
+      "ar": "شاي زهور الجبال"
     }
   },
   {
@@ -133,6 +344,18 @@ window.MENU_DATA = [
       "en": "A delicately fragrant cornelian cherry infusion with cinnamon, offering a fine balance of sweet and sour.",
       "ru": "Нежный ароматный настой кизила с корицей – тонкий баланс сладкого и кислого.",
       "ar": "منقوع الزغال (الكرنب الأحمر) العطري مع القرفة، بتوازن رقيق بين الحلو والحامض."
+    },
+    "name_i18n": {
+      "az": "Möcüzəvi Zoğal Çayı",
+      "en": "Miracle Cornelian Cherry Tea",
+      "ru": "Чудесный кизиловый чай",
+      "ar": "شاي الزغال العجيب"
+    },
+    "cardName_i18n": {
+      "az": "Möcüzəvi Zoğal Çayı",
+      "en": "Miracle Cornelian Cherry Tea",
+      "ru": "Чудесный кизиловый чай",
+      "ar": "شاي الزغال العجيب"
     }
   },
   {
@@ -151,6 +374,18 @@ window.MENU_DATA = [
       "en": "Freshly brewed raspberry tea, sweet and lightly fragrant, with a fresh and relaxing taste.",
       "ru": "Свежезаваренный малиновый чай, сладкий и слегка ароматный, со свежим расслабляющим вкусом.",
       "ar": "شاي التوت الأحمر الطازج، حلو وخفيف الرائحة، بطعم منعش ومريح."
+    },
+    "name_i18n": {
+      "az": "Moruqlu çau",
+      "en": "Raspberry Tea",
+      "ru": "Малиновый чай",
+      "ar": "شاي التوت الأحمر"
+    },
+    "cardName_i18n": {
+      "az": "Moruqlu çau",
+      "en": "Raspberry Tea",
+      "ru": "Малиновый чай",
+      "ar": "شاي التوت الأحمر"
     }
   },
   {
@@ -169,6 +404,18 @@ window.MENU_DATA = [
       "en": "A warming blend of cornelian cherry, raspberry and barberry with a naturally tart, fruity and refreshing finish.",
       "ru": "Согревающая смесь кизила, малины и барбариса с естественной кислинкой и фруктовым освежающим послевкусием.",
       "ar": "مزيج دافئ من الزغال والتوت الأحمر والبرباريس بنكهة حامضة طبيعية وفاكهية منعشة."
+    },
+    "name_i18n": {
+      "az": "Bob Punch",
+      "en": "Bob Punch",
+      "ru": "Боб Панч",
+      "ar": "بوب بانش"
+    },
+    "cardName_i18n": {
+      "az": "Bob Punch",
+      "en": "Bob Punch",
+      "ru": "Боб Панч",
+      "ar": "بوب بانش"
     }
   },
   {
@@ -187,6 +434,18 @@ window.MENU_DATA = [
       "en": "A soothing drink made from a harmony of warm ginger, fresh orange, honey and lemon.",
       "ru": "Успокаивающий напиток из тёплого имбиря, свежего апельсина, мёда и лимона.",
       "ar": "مشروب مهدّئ من تناغم الزنجبيل الدافئ والبرتقال الطازج والعسل والليمون."
+    },
+    "name_i18n": {
+      "az": "Zəncəfil & Eliksir",
+      "en": "Ginger & Elixir",
+      "ru": "Имбирь и эликсир",
+      "ar": "زنجبيل وإكسير"
+    },
+    "cardName_i18n": {
+      "az": "Zəncəfil & Eliksir",
+      "en": "Ginger & Elixir",
+      "ru": "Имбирь и эликсир",
+      "ar": "زنجبيل وإكسير"
     }
   },
   {
@@ -205,6 +464,18 @@ window.MENU_DATA = [
       "en": "Ginger, Sea Buckthorn, Lime, Honey",
       "ru": "Имбирь, облепиха, лайм, мёд",
       "ar": "زنجبيل، نبق البحر، ليمون أخضر، عسل"
+    },
+    "name_i18n": {
+      "az": "WINTER ESSENCE",
+      "en": "Winter Essence",
+      "ru": "Зимняя эссенция",
+      "ar": "جوهر الشتاء"
+    },
+    "cardName_i18n": {
+      "az": "WINTER ESSENCE",
+      "en": "Winter Essence",
+      "ru": "Зимняя эссенция",
+      "ar": "جوهر الشتاء"
     }
   },
   {
@@ -223,6 +494,18 @@ window.MENU_DATA = [
       "en": "Ginger, Honey, Hot Water",
       "ru": "Имбирь, мёд, горячая вода",
       "ar": "زنجبيل، عسل، ماء ساخن"
+    },
+    "name_i18n": {
+      "az": "GINGER & HONEY",
+      "en": "Ginger & Honey",
+      "ru": "Имбирь и мёд",
+      "ar": "زنجبيل وعسل"
+    },
+    "cardName_i18n": {
+      "az": "GINGER & HONEY",
+      "en": "Ginger & Honey",
+      "ru": "Имбирь и мёд",
+      "ar": "زنجبيل وعسل"
     }
   },
   {
@@ -241,6 +524,18 @@ window.MENU_DATA = [
       "en": "Rose Petals, Saffron, Hot Water",
       "ru": "Лепестки розы, шафран, горячая вода",
       "ar": "بتلات الورد، زعفران، ماء ساخن"
+    },
+    "name_i18n": {
+      "az": "ROSE & SAFFRON",
+      "en": "Rose & Saffron",
+      "ru": "Роза и шафран",
+      "ar": "ورد وزعفران"
+    },
+    "cardName_i18n": {
+      "az": "ROSE & SAFFRON",
+      "en": "Rose & Saffron",
+      "ru": "Роза и шафран",
+      "ar": "ورد وزعفران"
     }
   },
   {
@@ -259,6 +554,18 @@ window.MENU_DATA = [
       "en": "Apple, Cinnamon, Clove, Hot Water",
       "ru": "Яблоко, корица, гвоздика, горячая вода",
       "ar": "تفاح، قرفة، قرنفل، ماء ساخن"
+    },
+    "name_i18n": {
+      "az": "APPLE & CINNAMON",
+      "en": "Apple & Cinnamon",
+      "ru": "Яблоко и корица",
+      "ar": "تفاح وقرفة"
+    },
+    "cardName_i18n": {
+      "az": "APPLE & CINNAMON",
+      "en": "Apple & Cinnamon",
+      "ru": "Яблоко и корица",
+      "ar": "تفاح وقرفة"
     }
   },
   {
@@ -277,6 +584,18 @@ window.MENU_DATA = [
       "en": "Pomegranate, Hibiscus, Hot Water",
       "ru": "Гранат, гибискус, горячая вода",
       "ar": "رمان، كركديه، ماء ساخن"
+    },
+    "name_i18n": {
+      "az": "POMEGRANATE & HIBISCUS",
+      "en": "Pomegranate & Hibiscus",
+      "ru": "Гранат и гибискус",
+      "ar": "رمان وكركديه"
+    },
+    "cardName_i18n": {
+      "az": "POMEGRANATE & HIBISCUS",
+      "en": "Pomegranate & Hibiscus",
+      "ru": "Гранат и гибискус",
+      "ar": "رمان وكركديه"
     }
   },
   {
@@ -295,6 +614,18 @@ window.MENU_DATA = [
       "en": "Sea Buckthorn, Orange, Hot Water",
       "ru": "Облепиха, апельсин, горячая вода",
       "ar": "نبق البحر، برتقال، ماء ساخن"
+    },
+    "name_i18n": {
+      "az": "SEA BUCKTHORN & ORANGE",
+      "en": "Sea Buckthorn & Orange",
+      "ru": "Облепиха и апельсин",
+      "ar": "نبق البحر وبرتقال"
+    },
+    "cardName_i18n": {
+      "az": "SEA BUCKTHORN & ORANGE",
+      "en": "Sea Buckthorn & Orange",
+      "ru": "Облепиха и апельсин",
+      "ar": "نبق البحر وبرتقال"
     }
   },
   {
@@ -313,6 +644,18 @@ window.MENU_DATA = [
       "en": "Hibiscus, Grapefruit, Cinnamon",
       "ru": "Гибискус, грейпфрут, корица",
       "ar": "كركديه، جريب فروت، قرفة"
+    },
+    "name_i18n": {
+      "az": "HIBISCUS & CINNAMON",
+      "en": "Hibiscus & Cinnamon",
+      "ru": "Гибискус и корица",
+      "ar": "كركديه وقرفة"
+    },
+    "cardName_i18n": {
+      "az": "HIBISCUS & CINNAMON",
+      "en": "Hibiscus & Cinnamon",
+      "ru": "Гибискус и корица",
+      "ar": "كركديه وقرفة"
     }
   },
   {
@@ -331,6 +674,18 @@ window.MENU_DATA = [
       "en": "Fermented Green Tea, Mint, Honey",
       "ru": "Ферментированный зелёный чай, мята, мёд",
       "ar": "شاي أخضر مخمّر، نعناع، عسل"
+    },
+    "name_i18n": {
+      "az": "MOROCCAN MINT TEA",
+      "en": "Moroccan Mint Tea",
+      "ru": "Марокканский мятный чай",
+      "ar": "شاي النعناع المغربي"
+    },
+    "cardName_i18n": {
+      "az": "MOROCCAN MINT TEA",
+      "en": "Moroccan Mint Tea",
+      "ru": "Марокканский мятный чай",
+      "ar": "شاي النعناع المغربي"
     }
   },
   {
@@ -349,6 +704,18 @@ window.MENU_DATA = [
       "en": "The delicate aroma of verbena and fresh lemon brings calm and freshness to every sip. An aromatic, gentle taste that energises you all day.",
       "ru": "Нежный аромат вербены и свежего лимона дарит спокойствие и свежесть в каждом глотке. Ароматный и мягкий вкус, заряжающий энергией на весь день.",
       "ar": "رائحة رقيقة من رعي الحمام والليمون الطازج تمنح الهدوء والانتعاش مع كل رشفة. طعم عطري ولطيف يمنحك الطاقة طوال اليوم."
+    },
+    "name_i18n": {
+      "az": "Verveine (Ronnefeldt)",
+      "en": "Verveine (Ronnefeldt)",
+      "ru": "Вербена (Ronnefeldt)",
+      "ar": "رعي الحمام (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Verveine (Ronnefeldt)",
+      "en": "Verveine (Ronnefeldt)",
+      "ru": "Вербена (Ronnefeldt)",
+      "ar": "رعي الحمام (Ronnefeldt)"
     }
   },
   {
@@ -367,6 +734,18 @@ window.MENU_DATA = [
       "en": "An energising harmony of pineapple pieces, rosehip peel and lemongrass, enriched with light spice notes, strawberry and rose petals. Fruity, fragrant and full of motivation.",
       "ru": "Бодрящая гармония кусочков ананаса, шиповника и лемонграсса с лёгкими пряными нотами, клубникой и лепестками роз. Фруктовый, ароматный и мотивирующий выбор.",
       "ar": "تناغم منعش من قطع الأناناس وقشر ثمر الورد وعشبة الليمون، مع نفحات توابل خفيفة والفراولة وبتلات الورد. خيار فاكهي وعطري مليء بالحيوية."
+    },
+    "name_i18n": {
+      "az": "Sport Cup (Ronnefeldt)",
+      "en": "Sport Cup (Ronnefeldt)",
+      "ru": "Sport Cup (Ronnefeldt)",
+      "ar": "سبورت كب (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Sport Cup (Ronnefeldt)",
+      "en": "Sport Cup (Ronnefeldt)",
+      "ru": "Sport Cup (Ronnefeldt)",
+      "ar": "سبورت كب (Ronnefeldt)"
     }
   },
   {
@@ -385,6 +764,18 @@ window.MENU_DATA = [
       "en": "The delicacy of pure white tea with tasty fruits and aromatic notes – elegance and freshness in every sip. A gentle, light and unforgettable taste.",
       "ru": "Изысканность чистого белого чая с фруктами и ароматными нотами – нежность и свежесть в каждом глотке. Мягкий, лёгкий и незабываемый вкус.",
       "ar": "رقة الشاي الأبيض الصافي مع الفواكه والنفحات العطرية – أناقة وانتعاش في كل رشفة. طعم لطيف وخفيف لا يُنسى."
+    },
+    "name_i18n": {
+      "az": "Pai Mu Tan (Ronnefeldt)",
+      "en": "Pai Mu Tan (Ronnefeldt)",
+      "ru": "Пай Му Тань (Ronnefeldt)",
+      "ar": "باي مو تان (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Pai Mu Tan (Ronnefeldt)",
+      "en": "Pai Mu Tan (Ronnefeldt)",
+      "ru": "Пай Му Тань (Ronnefeldt)",
+      "ar": "باي مو تان (Ronnefeldt)"
     }
   },
   {
@@ -403,6 +794,18 @@ window.MENU_DATA = [
       "en": "Harmony and energy in one cup: a rooibos and honeybush base with spices, dill and fennel seeds, chamomile, lemon balm and blackberry leaves, plus notes of ginseng.",
       "ru": "Гармония и энергия в одной чашке: ройбуш и ханибуш, пряности, семена укропа и фенхеля, ромашка, мелисса и листья ежевики, ноты женьшеня.",
       "ar": "تناغم وطاقة في فنجان واحد: قاعدة من الرويبوس والهانيبوش مع التوابل وبذور الشبت والشمر والبابونج وبلسم الليمون وأوراق العليق ونفحات الجينسنغ."
+    },
+    "name_i18n": {
+      "az": "Equilibrium (Ronnefeldt)",
+      "en": "Equilibrium (Ronnefeldt)",
+      "ru": "Equilibrium (Ronnefeldt)",
+      "ar": "إكويليبريوم (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Equilibrium (Ronnefeldt)",
+      "en": "Equilibrium (Ronnefeldt)",
+      "ru": "Equilibrium (Ronnefeldt)",
+      "ar": "إكويليبريوم (Ronnefeldt)"
     }
   },
   {
@@ -421,6 +824,18 @@ window.MENU_DATA = [
       "en": "A delicate harmony of green tea and aromatic herbs with rose petals, rose and cornflower blossoms. A gentle, natural and unforgettable taste for an energising start to the day.",
       "ru": "Нежная гармония зелёного чая и ароматных трав с лепестками роз и цветками василька. Мягкий, натуральный вкус для бодрого начала дня.",
       "ar": "تناغم رقيق بين الشاي الأخضر والأعشاب العطرية مع بتلات الورد وأزهار القنطريون. طعم طبيعي لطيف لبداية يوم مفعمة بالطاقة."
+    },
+    "name_i18n": {
+      "az": "Morgentau (Ronnefeldt)",
+      "en": "Morgentau (Ronnefeldt)",
+      "ru": "Моргентау (Ronnefeldt)",
+      "ar": "مورغنتاو (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Morgentau (Ronnefeldt)",
+      "en": "Morgentau (Ronnefeldt)",
+      "ru": "Моргентау (Ronnefeldt)",
+      "ar": "مورغنتاو (Ronnefeldt)"
     }
   },
   {
@@ -439,6 +854,18 @@ window.MENU_DATA = [
       "en": "Golden tea leaves adorned with delicate jasmine blossoms that calm the soul and bring freshness and harmony to every sip.",
       "ru": "Золотые чайные листья с нежными цветками жасмина успокаивают и дарят свежесть и гармонию в каждом глотке.",
       "ar": "أوراق شاي ذهبية مزينة بأزهار الياسمين الرقيقة تهدّئ الروح وتمنح الانتعاش والتناغم في كل رشفة."
+    },
+    "name_i18n": {
+      "az": "Jasmine Gold (Ronnefeldt)",
+      "en": "Jasmine Gold (Ronnefeldt)",
+      "ru": "Жасмин Голд (Ronnefeldt)",
+      "ar": "ياسمين غولد (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Jasmine Gold (Ronnefeldt)",
+      "en": "Jasmine Gold (Ronnefeldt)",
+      "ru": "Жасмин Голд (Ronnefeldt)",
+      "ar": "ياسمين غولد (Ronnefeldt)"
     }
   },
   {
@@ -457,6 +884,18 @@ window.MENU_DATA = [
       "en": "Delicate green tea with the cool touch of fresh mint – calming and refreshing. Light, fragrant and unforgettable.",
       "ru": "Нежный зелёный чай с прохладой свежей мяты – успокаивает и освежает. Лёгкий, ароматный и незабываемый.",
       "ar": "شاي أخضر رقيق مع لمسة النعناع الطازج الباردة – مهدّئ ومنعش. خفيف وعطري لا يُنسى."
+    },
+    "name_i18n": {
+      "az": "Moroccan Mint (Ronnefeldt)",
+      "en": "Moroccan Mint (Ronnefeldt)",
+      "ru": "Марокканская мята (Ronnefeldt)",
+      "ar": "النعناع المغربي (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Moroccan Mint (Ronnefeldt)",
+      "en": "Moroccan Mint (Ronnefeldt)",
+      "ru": "Марокканская мята (Ronnefeldt)",
+      "ar": "النعناع المغربي (Ronnefeldt)"
     }
   },
   {
@@ -475,6 +914,18 @@ window.MENU_DATA = [
       "en": "Selected chamomile flowers and fragrant orange peel – a relaxing tea with delicate fruity notes.",
       "ru": "Отборные цветки ромашки и ароматная апельсиновая цедра – расслабляющий чай с нежными фруктовыми нотами.",
       "ar": "أزهار بابونج مختارة وقشر برتقال عطري – شاي مريح بنفحات فاكهية رقيقة."
+    },
+    "name_i18n": {
+      "az": "Fruity Camomile (Ronnefeldt)",
+      "en": "Fruity Camomile (Ronnefeldt)",
+      "ru": "Фруктовая ромашка (Ronnefeldt)",
+      "ar": "بابونج بالفواكه (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Fruity Camomile (Ronnefeldt)",
+      "en": "Fruity Camomile (Ronnefeldt)",
+      "ru": "Фруктовая ромашка (Ronnefeldt)",
+      "ar": "بابونج بالفواكه (Ronnefeldt)"
     }
   },
   {
@@ -493,6 +944,18 @@ window.MENU_DATA = [
       "en": "The deep, full taste of black tea with delicate spice notes and the warm aroma of cocoa shells. Strong, fragrant and warming.",
       "ru": "Глубокий насыщенный вкус чёрного чая с нежными пряными нотами и тёплым ароматом какао-шелухи. Крепкий, ароматный и согревающий.",
       "ar": "طعم الشاي الأسود العميق مع نفحات توابل رقيقة ورائحة قشور الكاكاو الدافئة. قوي وعطري ومُدفئ."
+    },
+    "name_i18n": {
+      "az": "Irish Whiskey Cream (Ronnefeldt)",
+      "en": "Irish Whiskey Cream (Ronnefeldt)",
+      "ru": "Irish Whiskey Cream (Ronnefeldt)",
+      "ar": "آيريش ويسكي كريم (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Irish Whiskey Cream (Ronnefeldt)",
+      "en": "Irish Whiskey Cream (Ronnefeldt)",
+      "ru": "Irish Whiskey Cream (Ronnefeldt)",
+      "ar": "آيريش ويسكي كريم (Ronnefeldt)"
     }
   },
   {
@@ -511,6 +974,18 @@ window.MENU_DATA = [
       "en": "Ginger with dill, fennel and liquorice root, lemongrass and cinnamon, plus chamomile, blackberry leaves and rose petals. A herbal blend full of energy.",
       "ru": "Имбирь с укропом, фенхелем и корнем солодки, лемонграссом и корицей, а также ромашка, листья ежевики и лепестки роз. Травяной сбор, полный энергии.",
       "ar": "زنجبيل مع الشبت والشمر وجذر عرق السوس وعشبة الليمون والقرفة، إضافة إلى البابونج وأوراق العليق وبتلات الورد. مزيج أعشاب مليء بالطاقة."
+    },
+    "name_i18n": {
+      "az": "Ayurveda Herbs & Ginger (Ronnefeldt)",
+      "en": "Ayurveda Herbs & Ginger (Ronnefeldt)",
+      "ru": "Аюрведа травы и имбирь (Ronnefeldt)",
+      "ar": "أعشاب الأيورفيدا والزنجبيل (Ronnefeldt)"
+    },
+    "cardName_i18n": {
+      "az": "Ayurveda Herbs & Ginger (Ronnefeldt)",
+      "en": "Ayurveda Herbs & Ginger (Ronnefeldt)",
+      "ru": "Аюрведа травы и имбирь (Ronnefeldt)",
+      "ar": "أعشاب الأيورفيدا والزنجبيل (Ronnefeldt)"
     }
   },
   {
@@ -529,6 +1004,18 @@ window.MENU_DATA = [
       "en": "Strong, richly aromatic coffee with a silky crema, deep taste and smooth finish.",
       "ru": "Крепкий ароматный кофе с шелковистой пенкой, глубоким вкусом и мягким послевкусием.",
       "ar": "قهوة قوية غنية بالرائحة مع كريما حريرية وطعم عميق ونهاية ناعمة."
+    },
+    "name_i18n": {
+      "az": "Espresso",
+      "en": "Espresso",
+      "ru": "Эспрессо",
+      "ar": "إسبريسو"
+    },
+    "cardName_i18n": {
+      "az": "Espresso",
+      "en": "Espresso",
+      "ru": "Эспрессо",
+      "ar": "إسبريسو"
     }
   },
   {
@@ -547,6 +1034,18 @@ window.MENU_DATA = [
       "en": "Classic coffee made with espresso and hot water – a rich yet smooth, balanced drink.",
       "ru": "Классический кофе из эспрессо и горячей воды – насыщенный, но мягкий и сбалансированный.",
       "ar": "قهوة كلاسيكية من الإسبريسو والماء الساخن – غنية وناعمة ومتوازنة."
+    },
+    "name_i18n": {
+      "az": "Americano",
+      "en": "Americano",
+      "ru": "Американо",
+      "ar": "أمريكانو"
+    },
+    "cardName_i18n": {
+      "az": "Americano",
+      "en": "Americano",
+      "ru": "Американо",
+      "ar": "أمريكانو"
     }
   },
   {
@@ -565,6 +1064,18 @@ window.MENU_DATA = [
       "en": "The perfect ratio of espresso, creamy steamed milk and silky foam.",
       "ru": "Идеальное сочетание эспрессо, сливочного вспененного молока и шелковистой пены.",
       "ar": "النسبة المثالية من الإسبريسو والحليب المبخّر الكريمي والرغوة الحريرية."
+    },
+    "name_i18n": {
+      "az": "Cappuccino",
+      "en": "Cappuccino",
+      "ru": "Капучино",
+      "ar": "كابتشينو"
+    },
+    "cardName_i18n": {
+      "az": "Cappuccino",
+      "en": "Cappuccino",
+      "ru": "Капучино",
+      "ar": "كابتشينو"
     }
   },
   {
@@ -583,6 +1094,18 @@ window.MENU_DATA = [
       "en": "Rich espresso balanced with silky smooth milk. Simple, creamy and mild.",
       "ru": "Насыщенный эспрессо, сбалансированный бархатистым молоком. Простой, сливочный и мягкий.",
       "ar": "إسبريسو غني متوازن مع حليب حريري ناعم. بسيط وكريمي ولطيف."
+    },
+    "name_i18n": {
+      "az": "Flat White",
+      "en": "Flat White",
+      "ru": "Флэт уайт",
+      "ar": "فلات وايت"
+    },
+    "cardName_i18n": {
+      "az": "Flat White",
+      "en": "Flat White",
+      "ru": "Флэт уайт",
+      "ar": "فلات وايت"
     }
   },
   {
@@ -601,6 +1124,18 @@ window.MENU_DATA = [
       "en": "Espresso and steamed milk – a creamy, smooth classic with a perfect balance of strong coffee and silky foam.",
       "ru": "Эспрессо и вспененное молоко – сливочная мягкая классика с балансом крепкого кофе и шелковистой пены.",
       "ar": "إسبريسو وحليب مبخّر – كلاسيكية كريمية ناعمة بتوازن مثالي بين القهوة القوية والرغوة الحريرية."
+    },
+    "name_i18n": {
+      "az": "Caffe Latte",
+      "en": "Caffe Latte",
+      "ru": "Кофе латте",
+      "ar": "كافيه لاتيه"
+    },
+    "cardName_i18n": {
+      "az": "Caffe Latte",
+      "en": "Caffe Latte",
+      "ru": "Кофе латте",
+      "ar": "كافيه لاتيه"
     }
   },
   {
@@ -619,6 +1154,18 @@ window.MENU_DATA = [
       "en": "Deep coffee flavour with smooth chocolate and steamed milk, topped with a light layer of cream.",
       "ru": "Глубокий вкус кофе с мягким шоколадом и вспененным молоком, сверху – лёгкий слой сливок.",
       "ar": "نكهة قهوة عميقة مع الشوكولاتة الناعمة والحليب المبخّر، تعلوها طبقة خفيفة من الكريمة."
+    },
+    "name_i18n": {
+      "az": "Caffe Mocha",
+      "en": "Caffe Mocha",
+      "ru": "Кофе мокко",
+      "ar": "كافيه موكا"
+    },
+    "cardName_i18n": {
+      "az": "Caffe Mocha",
+      "en": "Caffe Mocha",
+      "ru": "Кофе мокко",
+      "ar": "كافيه موكا"
     }
   },
   {
@@ -637,6 +1184,18 @@ window.MENU_DATA = [
       "en": "Clean, aromatic pour-over coffee with natural brightness and a smooth body. Freshly brewed.",
       "ru": "Чистый ароматный фильтр-кофе с естественной яркостью и мягким телом. Заваривается свежим.",
       "ar": "قهوة مقطّرة نظيفة وعطرية بإشراقة طبيعية وقوام ناعم. تُحضَّر طازجة."
+    },
+    "name_i18n": {
+      "az": "Filter Coffee (V60)",
+      "en": "Filter Coffee (V60)",
+      "ru": "Фильтр-кофе (V60)",
+      "ar": "قهوة مقطّرة (V60)"
+    },
+    "cardName_i18n": {
+      "az": "Filter Coffee (V60)",
+      "en": "Filter Coffee (V60)",
+      "ru": "Фильтр-кофе (V60)",
+      "ar": "قهوة مقطّرة (V60)"
     }
   },
   {
@@ -655,6 +1214,18 @@ window.MENU_DATA = [
       "en": "Thick hot chocolate melted over low heat, topped with toasted, soft marshmallows.",
       "ru": "Густой горячий шоколад, растопленный на медленном огне, с поджаренными мягкими маршмеллоу.",
       "ar": "شوكولاتة ساخنة كثيفة مذابة على نار هادئة، تعلوها قطع مارشميلو محمّصة وطرية."
+    },
+    "name_i18n": {
+      "az": "İsti Şokolad (Marşmelou)",
+      "en": "Hot Chocolate (Marshmallow)",
+      "ru": "Горячий шоколад (маршмеллоу)",
+      "ar": "شوكولاتة ساخنة (مارشميلو)"
+    },
+    "cardName_i18n": {
+      "az": "İsti Şokolad (Marşmelou)",
+      "en": "Hot Chocolate (Marshmallow)",
+      "ru": "Горячий шоколад (маршмеллоу)",
+      "ar": "شوكولاتة ساخنة (مارشميلو)"
     }
   },
   {
@@ -673,6 +1244,18 @@ window.MENU_DATA = [
       "en": "Finely ground coffee slowly brewed in a copper cezve over low heat. Served with plenty of foam and a glass of cold water.",
       "ru": "Мелкомолотый кофе, медленно сваренный в медной джезве на медленном огне. Подаётся с пенкой и стаканом холодной воды.",
       "ar": "قهوة مطحونة ناعماً تُطهى ببطء في دلّة نحاسية على نار هادئة. تُقدَّم مع رغوة وفيرة وكوب ماء بارد."
+    },
+    "name_i18n": {
+      "az": "Türk Qəhvəsi",
+      "en": "Turkish Coffee",
+      "ru": "Кофе по-турецки",
+      "ar": "قهوة تركية"
+    },
+    "cardName_i18n": {
+      "az": "Türk Qəhvəsi",
+      "en": "Turkish Coffee",
+      "ru": "Кофе по-турецки",
+      "ar": "قهوة تركية"
     }
   },
   {
@@ -691,6 +1274,18 @@ window.MENU_DATA = [
       "en": "Caramel, vanilla, hazelnut, almond, etc.",
       "ru": "Карамель, ваниль, фундук, миндаль и др.",
       "ar": "كراميل، فانيليا، بندق، لوز، وغيرها."
+    },
+    "name_i18n": {
+      "az": "Ekstra Sirop",
+      "en": "Extra Syrup",
+      "ru": "Дополнительный сироп",
+      "ar": "شراب إضافي"
+    },
+    "cardName_i18n": {
+      "az": "Ekstra Sirop",
+      "en": "Extra Syrup",
+      "ru": "Дополнительный сироп",
+      "ar": "شراب إضافي"
     }
   },
   {
@@ -709,6 +1304,18 @@ window.MENU_DATA = [
       "en": "Caramel, vanilla, hazelnut, almond, etc. (sugar-free)",
       "ru": "Карамель, ваниль, фундук, миндаль и др. (без сахара)",
       "ar": "كراميل، فانيليا، بندق، لوز، وغيرها (بدون سكر)."
+    },
+    "name_i18n": {
+      "az": "Ekstra Sirop (Şəkərsiz)",
+      "en": "Extra Syrup (Sugar-free)",
+      "ru": "Дополнительный сироп (без сахара)",
+      "ar": "شراب إضافي (بدون سكر)"
+    },
+    "cardName_i18n": {
+      "az": "Ekstra Sirop (Şəkərsiz)",
+      "en": "Extra Syrup (Sugar-free)",
+      "ru": "Дополнительный сироп (без сахара)",
+      "ar": "شراب إضافي (بدون سكر)"
     }
   },
   {
@@ -727,6 +1334,18 @@ window.MENU_DATA = [
       "en": "A perfect balance of vanilla-scented cream and espresso. A hot coffee with a silky texture and sweet vanilla taste.",
       "ru": "Баланс сливок с ароматом ванили и эспрессо. Горячий кофе с шелковистой текстурой и сладким ванильным вкусом.",
       "ar": "توازن مثالي بين الكريمة بنكهة الفانيليا والإسبريسو. قهوة ساخنة بقوام حريري وطعم فانيليا حلو."
+    },
+    "name_i18n": {
+      "az": "Raf Vanilla",
+      "en": "Raf Vanilla",
+      "ru": "Раф ванильный",
+      "ar": "راف فانيليا"
+    },
+    "cardName_i18n": {
+      "az": "Raf Vanilla",
+      "en": "Raf Vanilla",
+      "ru": "Раф ванильный",
+      "ar": "راف فانيليا"
     }
   },
   {
@@ -745,6 +1364,18 @@ window.MENU_DATA = [
       "en": "Creamy coffee enriched with macadamia nut flavour – a smooth texture and delicate sweetness.",
       "ru": "Сливочный кофе со вкусом ореха макадамия – мягкая текстура и нежная сладость.",
       "ar": "قهوة كريمية بنكهة جوز المكاديميا – قوام ناعم وحلاوة رقيقة."
+    },
+    "name_i18n": {
+      "az": "Raf Macadamia",
+      "en": "Raf Macadamia",
+      "ru": "Раф макадамия",
+      "ar": "راف مكاديميا"
+    },
+    "cardName_i18n": {
+      "az": "Raf Macadamia",
+      "en": "Raf Macadamia",
+      "ru": "Раф макадамия",
+      "ar": "راف مكاديميا"
     }
   },
   {
@@ -763,6 +1394,18 @@ window.MENU_DATA = [
       "en": "Espresso, condensed milk and steamed milk – creamy and mildly sweet.",
       "ru": "Эспрессо, сгущённое молоко и вспененное молоко – сливочный и мягко-сладкий.",
       "ar": "إسبريسو وحليب مكثّف وحليب مبخّر – كريمي وحلو بلطف."
+    },
+    "name_i18n": {
+      "az": "Spanish Latte",
+      "en": "Spanish Latte",
+      "ru": "Испанский латте",
+      "ar": "لاتيه إسباني"
+    },
+    "cardName_i18n": {
+      "az": "Spanish Latte",
+      "en": "Spanish Latte",
+      "ru": "Испанский латте",
+      "ar": "لاتيه إسباني"
     }
   },
   {
@@ -781,6 +1424,18 @@ window.MENU_DATA = [
       "en": "A warm, creamy latte with peanut flavour and the sweetness of halva.",
       "ru": "Тёплый сливочный латте со вкусом арахиса и сладостью халвы.",
       "ar": "لاتيه دافئ وكريمي بنكهة الفول السوداني وحلاوة الحلاوة الطحينية."
+    },
+    "name_i18n": {
+      "az": "Peanut & Halva Latte",
+      "en": "Peanut & Halva Latte",
+      "ru": "Латте арахис и халва",
+      "ar": "لاتيه الفول السوداني والحلاوة"
+    },
+    "cardName_i18n": {
+      "az": "Peanut & Halva Latte",
+      "en": "Peanut & Halva Latte",
+      "ru": "Латте арахис и халва",
+      "ar": "لاتيه الفول السوداني والحلاوة"
     }
   },
   {
@@ -799,6 +1454,18 @@ window.MENU_DATA = [
       "en": "A latte with waffle and buttery popcorn flavours.",
       "ru": "Латте со вкусом вафель и сливочного попкорна.",
       "ar": "لاتيه بنكهة الوافل والفشار بالزبدة."
+    },
+    "name_i18n": {
+      "az": "Waffle & Popcorn Latte",
+      "en": "Waffle & Popcorn Latte",
+      "ru": "Латте вафли и попкорн",
+      "ar": "لاتيه الوافل والفشار"
+    },
+    "cardName_i18n": {
+      "az": "Waffle & Popcorn Latte",
+      "en": "Waffle & Popcorn Latte",
+      "ru": "Латте вафли и попкорн",
+      "ar": "لاتيه الوافل والفشار"
     }
   },
   {
@@ -817,6 +1484,18 @@ window.MENU_DATA = [
       "en": "A silky latte with tart raspberry and creamy coconut.",
       "ru": "Шелковистый латте с кислой малиной и сливочным кокосом.",
       "ar": "لاتيه حريري مع التوت الأحمر الحامض وجوز الهند الكريمي."
+    },
+    "name_i18n": {
+      "az": "Raspberry & Coconut Latte",
+      "en": "Raspberry & Coconut Latte",
+      "ru": "Латте малина и кокос",
+      "ar": "لاتيه التوت الأحمر وجوز الهند"
+    },
+    "cardName_i18n": {
+      "az": "Raspberry & Coconut Latte",
+      "en": "Raspberry & Coconut Latte",
+      "ru": "Латте малина и кокос",
+      "ar": "لاتيه التوت الأحمر وجوز الهند"
     }
   },
   {
@@ -835,6 +1514,18 @@ window.MENU_DATA = [
       "en": "A silky latte with the natural sweetness of banana and salted caramel, finished with a creamy texture.",
       "ru": "Шелковистый латте с натуральной сладостью банана и солёной карамелью, со сливочной текстурой.",
       "ar": "لاتيه حريري بحلاوة الموز الطبيعية والكراميل المملّح، بقوام كريمي."
+    },
+    "name_i18n": {
+      "az": "Banana & Salted Caramel Latte",
+      "en": "Banana & Salted Caramel Latte",
+      "ru": "Латте банан и солёная карамель",
+      "ar": "لاتيه الموز والكراميل المملّح"
+    },
+    "cardName_i18n": {
+      "az": "Banana & Salted Caramel Latte",
+      "en": "Banana & Salted Caramel Latte",
+      "ru": "Латте банан и солёная карамель",
+      "ar": "لاتيه الموز والكراميل المملّح"
     }
   },
   {
@@ -853,6 +1544,18 @@ window.MENU_DATA = [
       "en": "Coffee, Milk, Cream, Lavender Syrup",
       "ru": "Кофе, молоко, сливки, лавандовый сироп",
       "ar": "قهوة، حليب، كريمة، شراب اللافندر"
+    },
+    "name_i18n": {
+      "az": "RAF LAVANDA",
+      "en": "Raf Lavender",
+      "ru": "Раф лавандовый",
+      "ar": "راف لافندر"
+    },
+    "cardName_i18n": {
+      "az": "RAF LAVANDA",
+      "en": "Raf Lavender",
+      "ru": "Раф лавандовый",
+      "ar": "راف لافندر"
     }
   },
   {
@@ -871,6 +1574,18 @@ window.MENU_DATA = [
       "en": "Milk, Chai Tea Latte Mix",
       "ru": "Молоко, смесь чай-латте",
       "ar": "حليب، خليط شاي تشاي لاتيه"
+    },
+    "name_i18n": {
+      "az": "CHAI TEA LATTE",
+      "en": "Chai Tea Latte",
+      "ru": "Чай латте",
+      "ar": "تشاي لاتيه"
+    },
+    "cardName_i18n": {
+      "az": "CHAI TEA LATTE",
+      "en": "Chai Tea Latte",
+      "ru": "Чай латте",
+      "ar": "تشاي لاتيه"
     }
   },
   {
@@ -889,6 +1604,18 @@ window.MENU_DATA = [
       "en": "Coffee, Milk, Pistachio Cream",
       "ru": "Кофе, молоко, фисташковый крем",
       "ar": "قهوة، حليب، كريمة الفستق"
+    },
+    "name_i18n": {
+      "az": "PISTACHIO CREAM LATTE",
+      "en": "Pistachio Cream Latte",
+      "ru": "Латте с фисташковым кремом",
+      "ar": "لاتيه كريمة الفستق"
+    },
+    "cardName_i18n": {
+      "az": "PISTACHIO CREAM LATTE",
+      "en": "Pistachio Cream Latte",
+      "ru": "Латте с фисташковым кремом",
+      "ar": "لاتيه كريمة الفستق"
     }
   },
   {
@@ -907,6 +1634,18 @@ window.MENU_DATA = [
       "en": "Coffee, Milk, Biscoff Cream",
       "ru": "Кофе, молоко, крем Biscoff",
       "ar": "قهوة، حليب، كريمة بيسكوف"
+    },
+    "name_i18n": {
+      "az": "BISCOFF CREAM LATTE",
+      "en": "Biscoff Cream Latte",
+      "ru": "Латте с кремом Biscoff",
+      "ar": "لاتيه كريمة بيسكوف"
+    },
+    "cardName_i18n": {
+      "az": "BISCOFF CREAM LATTE",
+      "en": "Biscoff Cream Latte",
+      "ru": "Латте с кремом Biscoff",
+      "ar": "لاتيه كريمة بيسكوف"
     }
   },
   {
@@ -925,6 +1664,18 @@ window.MENU_DATA = [
       "en": "Coffee, Milk, Honey, Cinnamon",
       "ru": "Кофе, молоко, мёд, корица",
       "ar": "قهوة، حليب، عسل، قرفة"
+    },
+    "name_i18n": {
+      "az": "CAFE CON MIEL",
+      "en": "Cafe con Miel",
+      "ru": "Кафе кон мьель",
+      "ar": "كافيه كون ميل"
+    },
+    "cardName_i18n": {
+      "az": "CAFE CON MIEL",
+      "en": "Cafe con Miel",
+      "ru": "Кафе кон мьель",
+      "ar": "كافيه كون ميل"
     }
   },
   {
@@ -943,6 +1694,18 @@ window.MENU_DATA = [
       "en": "Creamy espresso mixed with vanilla sugar and served over ice. A smooth, refreshing iced coffee.",
       "ru": "Сливочный эспрессо с ванильным сахаром, подаётся со льдом. Мягкий освежающий холодный кофе.",
       "ar": "إسبريسو كريمي ممزوج بسكر الفانيليا ويُقدَّم مع الثلج. قهوة باردة ناعمة ومنعشة."
+    },
+    "name_i18n": {
+      "az": "Iced Raf",
+      "en": "Iced Raf",
+      "ru": "Айс раф",
+      "ar": "راف مثلّج"
+    },
+    "cardName_i18n": {
+      "az": "Iced Raf",
+      "en": "Iced Raf",
+      "ru": "Айс раф",
+      "ar": "راف مثلّج"
     }
   },
   {
@@ -961,6 +1724,18 @@ window.MENU_DATA = [
       "en": "Classic espresso and cold milk in an iced glass. A mild, refreshing drink.",
       "ru": "Классический эспрессо и холодное молоко со льдом. Мягкий освежающий напиток.",
       "ar": "إسبريسو كلاسيكي وحليب بارد في كوب مثلّج. مشروب لطيف ومنعش."
+    },
+    "name_i18n": {
+      "az": "Iced Latte",
+      "en": "Iced Latte",
+      "ru": "Айс латте",
+      "ar": "لاتيه مثلّج"
+    },
+    "cardName_i18n": {
+      "az": "Iced Latte",
+      "en": "Iced Latte",
+      "ru": "Айс латте",
+      "ar": "لاتيه مثلّج"
     }
   },
   {
@@ -979,6 +1754,18 @@ window.MENU_DATA = [
       "en": "A shot of rich espresso with cold water and plenty of ice. Classic refreshment for those who like a bold coffee.",
       "ru": "Насыщенный эспрессо с холодной водой и большим количеством льда. Классика для любителей крепкого кофе.",
       "ar": "جرعة إسبريسو غنية مع ماء بارد وكثير من الثلج. انتعاش كلاسيكي لمحبي القهوة القوية."
+    },
+    "name_i18n": {
+      "az": "Iced Americano",
+      "en": "Iced Americano",
+      "ru": "Айс американо",
+      "ar": "أمريكانو مثلّج"
+    },
+    "cardName_i18n": {
+      "az": "Iced Americano",
+      "en": "Iced Americano",
+      "ru": "Айс американо",
+      "ar": "أمريكانو مثلّج"
     }
   },
   {
@@ -997,6 +1784,18 @@ window.MENU_DATA = [
       "en": "Strong espresso with the bitter fizz of Schweppes Tonic, served over ice with a slice of fresh lime.",
       "ru": "Крепкий эспрессо с горчинкой тоника Schweppes, подаётся со льдом и долькой свежего лайма.",
       "ar": "إسبريسو قوي مع فوران تونيك شويبس المرّ، يُقدَّم مع الثلج وشريحة ليمون أخضر طازج."
+    },
+    "name_i18n": {
+      "az": "Espresso & Tonic",
+      "en": "Espresso & Tonic",
+      "ru": "Эспрессо тоник",
+      "ar": "إسبريسو وتونيك"
+    },
+    "cardName_i18n": {
+      "az": "Espresso & Tonic",
+      "en": "Espresso & Tonic",
+      "ru": "Эспрессо тоник",
+      "ar": "إسبريسو وتونيك"
     }
   },
   {
@@ -1015,6 +1814,18 @@ window.MENU_DATA = [
       "en": "Dark espresso poured over iced natural orange juice – two layers and a short, strong citrus refreshment.",
       "ru": "Тёмный эспрессо поверх натурального апельсинового сока со льдом – два слоя и яркая цитрусовая свежесть.",
       "ar": "إسبريسو داكن يُسكب فوق عصير برتقال طبيعي مثلّج – طبقتان وانتعاش حمضي قوي."
+    },
+    "name_i18n": {
+      "az": "Espresso & Portağal",
+      "en": "Espresso & Orange",
+      "ru": "Эспрессо с апельсином",
+      "ar": "إسبريسو وبرتقال"
+    },
+    "cardName_i18n": {
+      "az": "Espresso & Portağal",
+      "en": "Espresso & Orange",
+      "ru": "Эспрессо с апельсином",
+      "ar": "إسبريسو وبرتقال"
     }
   },
   {
@@ -1033,6 +1844,18 @@ window.MENU_DATA = [
       "en": "Sweet and sour blend, green apple, citrus mix",
       "ru": "Кисло-сладкая смесь, зелёное яблоко, цитрусовый микс",
       "ar": "مزيج حلو وحامض، تفاح أخضر، خليط حمضيات"
+    },
+    "name_i18n": {
+      "az": "Picasso",
+      "en": "Picasso",
+      "ru": "Пикассо",
+      "ar": "بيكاسو"
+    },
+    "cardName_i18n": {
+      "az": "Picasso",
+      "en": "Picasso",
+      "ru": "Пикассо",
+      "ar": "بيكاسو"
     }
   },
   {
@@ -1051,6 +1874,18 @@ window.MENU_DATA = [
       "en": "Pineapple juice, coconut cream, milk",
       "ru": "Ананасовый сок, кокосовые сливки, молоко",
       "ar": "عصير أناناس، كريمة جوز الهند، حليب"
+    },
+    "name_i18n": {
+      "az": "Pina Colada",
+      "en": "Pina Colada",
+      "ru": "Пина колада",
+      "ar": "بينا كولادا"
+    },
+    "cardName_i18n": {
+      "az": "Pina Colada",
+      "en": "Pina Colada",
+      "ru": "Пина колада",
+      "ar": "بينا كولادا"
     }
   },
   {
@@ -1069,6 +1904,18 @@ window.MENU_DATA = [
       "en": "Peach / Strawberry / Raspberry / Mango / Passion fruit",
       "ru": "Персик / клубника / малина / манго / маракуйя",
       "ar": "خوخ / فراولة / توت أحمر / مانجو / فاكهة العاطفة"
+    },
+    "name_i18n": {
+      "az": "Tiki mango & Marakuya",
+      "en": "Tiki Mango & Passion Fruit",
+      "ru": "Тики манго и маракуйя",
+      "ar": "تيكي مانجو وفاكهة العاطفة"
+    },
+    "cardName_i18n": {
+      "az": "Tiki mango & Marakuya",
+      "en": "Tiki Mango & Passion Fruit",
+      "ru": "Тики манго и маракуйя",
+      "ar": "تيكي مانجو وفاكهة العاطفة"
     }
   },
   {
@@ -1087,6 +1934,18 @@ window.MENU_DATA = [
       "en": "Classic / Strawberry / Raspberry / Mango / Passion fruit",
       "ru": "Классический / клубничный / малиновый / манго / маракуйя",
       "ar": "كلاسيكي / فراولة / توت أحمر / مانجو / فاكهة العاطفة"
+    },
+    "name_i18n": {
+      "az": "Dragon fruit & Achai smoothie",
+      "en": "Dragon Fruit & Acai Smoothie",
+      "ru": "Смузи питахайя и асаи",
+      "ar": "سموذي فاكهة التنين والأساي"
+    },
+    "cardName_i18n": {
+      "az": "Dragon fruit & Achai smoothie",
+      "en": "Dragon Fruit & Acai Smoothie",
+      "ru": "Смузи питахайя и асаи",
+      "ar": "سموذي فاكهة التنين والأساي"
     }
   },
   {
@@ -1105,6 +1964,18 @@ window.MENU_DATA = [
       "en": "Freshly squeezed lime juice, mint and a little sugar with sparkling water. Clean, cold and invigorating.",
       "ru": "Свежевыжатый сок лайма, мята и немного сахара с газированной водой. Чистый, холодный и бодрящий вкус.",
       "ar": "عصير ليمون أخضر طازج ونعناع وقليل من السكر مع ماء فوّار. طعم نقي وبارد ومنعش."
+    },
+    "name_i18n": {
+      "az": "Klassik Moxito",
+      "en": "Classic Mojito",
+      "ru": "Классический мохито",
+      "ar": "موهيتو كلاسيكي"
+    },
+    "cardName_i18n": {
+      "az": "Klassik Moxito",
+      "en": "Classic Mojito",
+      "ru": "Классический мохито",
+      "ar": "موهيتو كلاسيكي"
     }
   },
   {
@@ -1123,6 +1994,18 @@ window.MENU_DATA = [
       "en": "Fresh strawberry, muddled mint and tart lime balanced with soda water. Natural sweetness and a fresh aroma.",
       "ru": "Свежая клубника, мятая мята и кислый лайм с содовой. Натуральная сладость и свежий аромат.",
       "ar": "فراولة طازجة ونعناع مهروس وليمون أخضر حامض مع ماء الصودا. حلاوة طبيعية ورائحة منعشة."
+    },
+    "name_i18n": {
+      "az": "Çiyələkli Moxito",
+      "en": "Strawberry Mojito",
+      "ru": "Клубничный мохито",
+      "ar": "موهيتو الفراولة"
+    },
+    "cardName_i18n": {
+      "az": "Çiyələkli Moxito",
+      "en": "Strawberry Mojito",
+      "ru": "Клубничный мохито",
+      "ar": "موهيتو الفراولة"
     }
   },
   {
@@ -1141,6 +2024,18 @@ window.MENU_DATA = [
       "en": "Tart passion fruit, fresh lemon and mint – bright tropical flavours finished with sparkling water.",
       "ru": "Кислая маракуйя, свежий лимон и мята – яркие тропические вкусы с газированной водой.",
       "ar": "فاكهة العاطفة الحامضة والليمون الطازج والنعناع – نكهات استوائية زاهية مع ماء فوّار."
+    },
+    "name_i18n": {
+      "az": "Marakuya Moxito",
+      "en": "Passion Fruit Mojito",
+      "ru": "Мохито маракуйя",
+      "ar": "موهيتو فاكهة العاطفة"
+    },
+    "cardName_i18n": {
+      "az": "Marakuya Moxito",
+      "en": "Passion Fruit Mojito",
+      "ru": "Мохито маракуйя",
+      "ar": "موهيتو فاكهة العاطفة"
     }
   },
   {
@@ -1159,6 +2054,18 @@ window.MENU_DATA = [
       "en": "Fresh mint and muddled lime over ice with sparkling Red Bull. A non-alcoholic twist on the classic mojito.",
       "ru": "Свежая мята и мятый лайм со льдом и Red Bull. Безалкогольная версия классического мохито.",
       "ar": "نعناع طازج وليمون أخضر مهروس مع الثلج وريد بُل. نسخة خالية من الكحول من الموهيتو الكلاسيكي."
+    },
+    "name_i18n": {
+      "az": "Red Bull Moxito",
+      "en": "Red Bull Mojito",
+      "ru": "Мохито Red Bull",
+      "ar": "موهيتو ريد بُل"
+    },
+    "cardName_i18n": {
+      "az": "Red Bull Moxito",
+      "en": "Red Bull Mojito",
+      "ru": "Мохито Red Bull",
+      "ar": "موهيتو ريد بُل"
     }
   },
   {
@@ -1177,6 +2084,18 @@ window.MENU_DATA = [
       "en": "Raspberry, strawberry, cornelian cherry, milk, yoghurt",
       "ru": "Малина, клубника, кизил, молоко, йогурт",
       "ar": "توت أحمر، فراولة، زغال، حليب، زبادي"
+    },
+    "name_i18n": {
+      "az": "145 Xüsusi Limonadı",
+      "en": "145 Special Lemonade",
+      "ru": "Фирменный лимонад 145",
+      "ar": "ليموناضة 145 الخاصة"
+    },
+    "cardName_i18n": {
+      "az": "145 Xüsusi Limonadı",
+      "en": "145 Special Lemonade",
+      "ru": "Фирменный лимонад 145",
+      "ar": "ليموناضة 145 الخاصة"
     }
   },
   {
@@ -1195,6 +2114,18 @@ window.MENU_DATA = [
       "en": "Beetroot, cucumber, carrot, ginger, green apple",
       "ru": "Свёкла, огурец, морковь, имбирь, зелёное яблоко",
       "ar": "شمندر، خيار، جزر، زنجبيل، تفاح أخضر"
+    },
+    "name_i18n": {
+      "az": "Marakuyalı Limonad",
+      "en": "Passion Fruit Lemonade",
+      "ru": "Лимонад маракуйя",
+      "ar": "ليموناضة فاكهة العاطفة"
+    },
+    "cardName_i18n": {
+      "az": "Marakuyalı Limonad",
+      "en": "Passion Fruit Lemonade",
+      "ru": "Лимонад маракуйя",
+      "ar": "ليموناضة فاكهة العاطفة"
     }
   },
   {
@@ -1213,6 +2144,18 @@ window.MENU_DATA = [
       "en": "Celery, spinach, cucumber, green apple",
       "ru": "Сельдерей, шпинат, огурец, зелёное яблоко",
       "ar": "كرفس، سبانخ، خيار، تفاح أخضر"
+    },
+    "name_i18n": {
+      "az": "Çiyələkli Limonad",
+      "en": "Strawberry Lemonade",
+      "ru": "Клубничный лимонад",
+      "ar": "ليموناضة الفراولة"
+    },
+    "cardName_i18n": {
+      "az": "Çiyələkli Limonad",
+      "en": "Strawberry Lemonade",
+      "ru": "Клубничный лимонад",
+      "ar": "ليموناضة الفراولة"
     }
   },
   {
@@ -1231,6 +2174,18 @@ window.MENU_DATA = [
       "en": "Ripe, juicy mango and fresh lemon – a perfect balance of sweet and sour. A lively, refreshing summer drink.",
       "ru": "Спелое сочное манго и свежий лимон – идеальный баланс сладкого и кислого. Яркий освежающий летний напиток.",
       "ar": "مانجو ناضجة وعصيرية وليمون طازج – توازن مثالي بين الحلو والحامض. مشروب صيفي حيوي ومنعش."
+    },
+    "name_i18n": {
+      "az": "Manqolu Limonad",
+      "en": "Mango Lemonade",
+      "ru": "Лимонад манго",
+      "ar": "ليموناضة المانجو"
+    },
+    "cardName_i18n": {
+      "az": "Manqolu Limonad",
+      "en": "Mango Lemonade",
+      "ru": "Лимонад манго",
+      "ar": "ليموناضة المانجو"
     }
   },
   {
@@ -1249,6 +2204,18 @@ window.MENU_DATA = [
       "en": "Vibrant matcha in a creamy harmony with warm vanilla – earthy notes balanced by gentle sweetness. A smooth, comforting latte.",
       "ru": "Яркая матча в сливочной гармонии с тёплой ванилью – землистые ноты и нежная сладость. Мягкий уютный латте.",
       "ar": "ماتشا زاهية في تناغم كريمي مع الفانيليا الدافئة – نفحات ترابية وحلاوة رقيقة. لاتيه ناعم ومريح."
+    },
+    "name_i18n": {
+      "az": "Vanilla Matcha Latte",
+      "en": "Vanilla Matcha Latte",
+      "ru": "Матча латте ваниль",
+      "ar": "ماتشا لاتيه بالفانيليا"
+    },
+    "cardName_i18n": {
+      "az": "Vanilla Matcha Latte",
+      "en": "Vanilla Matcha Latte",
+      "ru": "Матча латте ваниль",
+      "ar": "ماتشا لاتيه بالفانيليا"
     }
   },
   {
@@ -1267,6 +2234,18 @@ window.MENU_DATA = [
       "en": "Juicy mango purée, creamy milk and silky matcha – a refreshing tropical latte with subtle earthy notes.",
       "ru": "Сочное пюре манго, сливочное молоко и шелковистая матча – освежающий тропический латте с лёгкими землистыми нотами.",
       "ar": "هريس مانجو عصيري وحليب كريمي وماتشا حريرية – لاتيه استوائي منعش بنفحات ترابية خفيفة."
+    },
+    "name_i18n": {
+      "az": "Manqo Matcha Latte",
+      "en": "Mango Matcha Latte",
+      "ru": "Матча латте манго",
+      "ar": "ماتشا لاتيه بالمانجو"
+    },
+    "cardName_i18n": {
+      "az": "Manqo Matcha Latte",
+      "en": "Mango Matcha Latte",
+      "ru": "Матча латте манго",
+      "ar": "ماتشا لاتيه بالمانجو"
     }
   },
   {
@@ -1285,6 +2264,18 @@ window.MENU_DATA = [
       "en": "Delicate matcha with ripe strawberry and silky milk – a fresh latte with balanced sweetness and a soft finish.",
       "ru": "Нежная матча со спелой клубникой и шелковистым молоком – свежий латте со сбалансированной сладостью.",
       "ar": "ماتشا رقيقة مع فراولة ناضجة وحليب حريري – لاتيه منعش بحلاوة متوازنة ونهاية ناعمة."
+    },
+    "name_i18n": {
+      "az": "Çiyələk Matcha Latte",
+      "en": "Strawberry Matcha Latte",
+      "ru": "Матча латте клубника",
+      "ar": "ماتشا لاتيه بالفراولة"
+    },
+    "cardName_i18n": {
+      "az": "Çiyələk Matcha Latte",
+      "en": "Strawberry Matcha Latte",
+      "ru": "Матча латте клубника",
+      "ar": "ماتشا لاتيه بالفراولة"
     }
   },
   {
@@ -1303,6 +2294,18 @@ window.MENU_DATA = [
       "en": "Elderflower syrup, freshly squeezed lime juice and fresh mint leaves, topped with soda water and served over ice.",
       "ru": "Сироп бузины, свежевыжатый сок лайма и листья свежей мяты, с содовой и льдом.",
       "ar": "شراب زهر البيلسان وعصير ليمون أخضر طازج وأوراق نعناع طازجة، مع ماء الصودا والثلج."
+    },
+    "name_i18n": {
+      "az": "Hugo Spritz",
+      "en": "Hugo Spritz",
+      "ru": "Хуго шприц",
+      "ar": "هوغو سبريتز"
+    },
+    "cardName_i18n": {
+      "az": "Hugo Spritz",
+      "en": "Hugo Spritz",
+      "ru": "Хуго шприц",
+      "ar": "هوغو سبريتز"
     }
   },
   {
@@ -1352,6 +2355,18 @@ window.MENU_DATA = [
         "تونيك شويبس",
         "ثلج"
       ]
+    },
+    "name_i18n": {
+      "az": "Mandarin Spritz",
+      "en": "Mandarin Spritz",
+      "ru": "Мандариновый шприц",
+      "ar": "سبريتز اليوسفي"
+    },
+    "cardName_i18n": {
+      "az": "Mandarin Spritz",
+      "en": "Mandarin Spritz",
+      "ru": "Мандариновый шприц",
+      "ar": "سبريتز اليوسفي"
     }
   },
   {
@@ -1370,6 +2385,18 @@ window.MENU_DATA = [
       "en": "Homemade lemonade, freshly squeezed lime juice and muddled mint, balanced with a creamy touch of condensed milk and plenty of ice.",
       "ru": "Домашний лимонад, свежевыжатый сок лайма и мятая мята со сливочной ноткой сгущённого молока и большим количеством льда.",
       "ar": "ليموناضة منزلية وعصير ليمون أخضر طازج ونعناع مهروس، مع لمسة كريمية من الحليب المكثّف وكثير من الثلج."
+    },
+    "name_i18n": {
+      "az": "Cool Lime Refresha",
+      "en": "Cool Lime Refresha",
+      "ru": "Cool Lime Refresha",
+      "ar": "كول لايم ريفريشا"
+    },
+    "cardName_i18n": {
+      "az": "Cool Lime Refresha",
+      "en": "Cool Lime Refresha",
+      "ru": "Cool Lime Refresha",
+      "ar": "كول لايم ريفريشا"
     }
   },
   {
@@ -1388,6 +2415,18 @@ window.MENU_DATA = [
       "en": "Iced tea based on tart hibiscus flowers, enriched with strawberry and red forest berry juice, served over ice.",
       "ru": "Холодный чай на основе кисловатого гибискуса с соком клубники и лесных ягод, подаётся со льдом.",
       "ar": "شاي مثلّج من أزهار الكركديه الحامضة مع عصير الفراولة وتوت الغابة الأحمر، يُقدَّم مع الثلج."
+    },
+    "name_i18n": {
+      "az": "Hibiscus Berry Refresha",
+      "en": "Hibiscus Berry Refresha",
+      "ru": "Hibiscus Berry Refresha",
+      "ar": "هيبسكس بيري ريفريشا"
+    },
+    "cardName_i18n": {
+      "az": "Hibiscus Berry Refresha",
+      "en": "Hibiscus Berry Refresha",
+      "ru": "Hibiscus Berry Refresha",
+      "ar": "هيبسكس بيري ريفريشا"
     }
   },
   {
@@ -1406,6 +2445,18 @@ window.MENU_DATA = [
       "en": "Natural watermelon mash with freshly squeezed lime juice, topped with tropical Red Bull Yellow Edition over ice.",
       "ru": "Натуральное пюре арбуза со свежевыжатым соком лайма и тропическим Red Bull Yellow Edition со льдом.",
       "ar": "هريس بطيخ طبيعي مع عصير ليمون أخضر طازج، يُكمَّل بريد بُل الإصدار الأصفر الاستوائي مع الثلج."
+    },
+    "name_i18n": {
+      "az": "Watermelon Cooler",
+      "en": "Watermelon Cooler",
+      "ru": "Арбузный кулер",
+      "ar": "كولر البطيخ"
+    },
+    "cardName_i18n": {
+      "az": "Watermelon Cooler",
+      "en": "Watermelon Cooler",
+      "ru": "Арбузный кулер",
+      "ar": "كولر البطيخ"
     }
   },
   {
@@ -1424,6 +2475,18 @@ window.MENU_DATA = [
       "en": "Milk, banana, vanilla ice cream, whipped cream",
       "ru": "Молоко, банан, ванильное мороженое, взбитые сливки",
       "ar": "حليب، موز، آيس كريم فانيليا، كريمة مخفوقة"
+    },
+    "name_i18n": {
+      "az": "Bananlı Milkşeyk",
+      "en": "Banana Milkshake",
+      "ru": "Банановый милкшейк",
+      "ar": "ميلك شيك الموز"
+    },
+    "cardName_i18n": {
+      "az": "Bananlı Milkşeyk",
+      "en": "Banana Milkshake",
+      "ru": "Банановый милкшейк",
+      "ar": "ميلك شيك الموز"
     }
   },
   {
@@ -1442,6 +2505,18 @@ window.MENU_DATA = [
       "en": "Milk, chocolate, vanilla ice cream, whipped cream",
       "ru": "Молоко, шоколад, ванильное мороженое, взбитые сливки",
       "ar": "حليب، شوكولاتة، آيس كريم فانيليا، كريمة مخفوقة"
+    },
+    "name_i18n": {
+      "az": "Şokoladlı Milkşeyk",
+      "en": "Chocolate Milkshake",
+      "ru": "Шоколадный милкшейк",
+      "ar": "ميلك شيك الشوكولاتة"
+    },
+    "cardName_i18n": {
+      "az": "Şokoladlı Milkşeyk",
+      "en": "Chocolate Milkshake",
+      "ru": "Шоколадный милкшейк",
+      "ar": "ميلك شيك الشوكولاتة"
     }
   },
   {
@@ -1460,6 +2535,18 @@ window.MENU_DATA = [
       "en": "Milk, strawberry, vanilla ice cream, whipped cream",
       "ru": "Молоко, клубника, ванильное мороженое, взбитые сливки",
       "ar": "حليب، فراولة، آيس كريم فانيليا، كريمة مخفوقة"
+    },
+    "name_i18n": {
+      "az": "Çiyələkli Milkşeyk",
+      "en": "Strawberry Milkshake",
+      "ru": "Клубничный милкшейк",
+      "ar": "ميلك شيك الفراولة"
+    },
+    "cardName_i18n": {
+      "az": "Çiyələkli Milkşeyk",
+      "en": "Strawberry Milkshake",
+      "ru": "Клубничный милкшейк",
+      "ar": "ميلك شيك الفراولة"
     }
   },
   {
@@ -1478,6 +2565,18 @@ window.MENU_DATA = [
       "en": "Milk, salted caramel, vanilla ice cream, whipped cream",
       "ru": "Молоко, солёная карамель, ванильное мороженое, взбитые сливки",
       "ar": "حليب، كراميل مملّح، آيس كريم فانيليا، كريمة مخفوقة"
+    },
+    "name_i18n": {
+      "az": "Duzlu Karamelli Milkşeyk",
+      "en": "Salted Caramel Milkshake",
+      "ru": "Милкшейк солёная карамель",
+      "ar": "ميلك شيك الكراميل المملّح"
+    },
+    "cardName_i18n": {
+      "az": "Duzlu Karamelli Milkşeyk",
+      "en": "Salted Caramel Milkshake",
+      "ru": "Милкшейк солёная карамель",
+      "ar": "ميلك شيك الكراميل المملّح"
     }
   },
   {
@@ -1496,6 +2595,18 @@ window.MENU_DATA = [
       "en": "* 50 g protein powder\n* 1/2 banana\n* 200 ml milk\n* 20 ml honey\n* 5 ice cubes\n36 g protein",
       "ru": "* 50 г протеина\n* 1/2 банана\n* 200 мл молока\n* 20 мл мёда\n* 5 кубиков льда\n36 г белка",
       "ar": "* 50 غ مسحوق بروتين\n* نصف موزة\n* 200 مل حليب\n* 20 مل عسل\n* 5 مكعبات ثلج\n36 غ بروتين"
+    },
+    "name_i18n": {
+      "az": "Protein Banana Shake",
+      "en": "Protein Banana Shake",
+      "ru": "Протеиновый шейк банан",
+      "ar": "شيك بروتين بالموز"
+    },
+    "cardName_i18n": {
+      "az": "Protein Banana Shake",
+      "en": "Protein Banana Shake",
+      "ru": "Протеиновый шейк банан",
+      "ar": "شيك بروتين بالموز"
     }
   },
   {
@@ -1514,6 +2625,18 @@ window.MENU_DATA = [
       "en": "* 50 g protein powder\n* 25 g oats\n* 250 ml milk\n* 20 ml honey\n* 5 ice cubes",
       "ru": "* 50 г протеина\n* 25 г овсянки\n* 250 мл молока\n* 20 мл мёда\n* 5 кубиков льда",
       "ar": "* 50 غ مسحوق بروتين\n* 25 غ شوفان\n* 250 مل حليب\n* 20 مل عسل\n* 5 مكعبات ثلج"
+    },
+    "name_i18n": {
+      "az": "Protein Vanilla Shake",
+      "en": "Protein Vanilla Shake",
+      "ru": "Протеиновый шейк ваниль",
+      "ar": "شيك بروتين بالفانيليا"
+    },
+    "cardName_i18n": {
+      "az": "Protein Vanilla Shake",
+      "en": "Protein Vanilla Shake",
+      "ru": "Протеиновый шейк ваниль",
+      "ar": "شيك بروتين بالفانيليا"
     }
   },
   {
@@ -1532,6 +2655,18 @@ window.MENU_DATA = [
       "en": "* 50 g protein powder\n* 25 g blueberries\n* 200 ml milk\n* 20 ml honey\n* 5 ice cubes",
       "ru": "* 50 г протеина\n* 25 г черники\n* 200 мл молока\n* 20 мл мёда\n* 5 кубиков льда",
       "ar": "* 50 غ مسحوق بروتين\n* 25 غ توت أزرق\n* 200 مل حليب\n* 20 مل عسل\n* 5 مكعبات ثلج"
+    },
+    "name_i18n": {
+      "az": "Protein Berries Shake",
+      "en": "Protein Berries Shake",
+      "ru": "Протеиновый шейк ягоды",
+      "ar": "شيك بروتين بالتوت"
+    },
+    "cardName_i18n": {
+      "az": "Protein Berries Shake",
+      "en": "Protein Berries Shake",
+      "ru": "Протеиновый шейк ягоды",
+      "ar": "شيك بروتين بالتوت"
     }
   },
   {
@@ -1550,6 +2685,18 @@ window.MENU_DATA = [
       "en": "Freshly squeezed apple juice, naturally sweet and invigorating.",
       "ru": "Свежевыжатый яблочный сок, натурально сладкий и бодрящий.",
       "ar": "عصير تفاح طازج، حلو بطبيعته ومنعش."
+    },
+    "name_i18n": {
+      "az": "Alma Fresh",
+      "en": "Apple Fresh",
+      "ru": "Яблочный фреш",
+      "ar": "عصير تفاح طازج"
+    },
+    "cardName_i18n": {
+      "az": "Alma Fresh",
+      "en": "Apple Fresh",
+      "ru": "Яблочный фреш",
+      "ar": "عصير تفاح طازج"
     }
   },
   {
@@ -1568,6 +2715,18 @@ window.MENU_DATA = [
       "en": "Freshly squeezed carrot juice – naturally sweet and refreshing.",
       "ru": "Свежевыжатый морковный сок – натурально сладкий и освежающий.",
       "ar": "عصير جزر طازج – حلو بطبيعته ومنعش."
+    },
+    "name_i18n": {
+      "az": "Kök Fresh",
+      "en": "Carrot Fresh",
+      "ru": "Морковный фреш",
+      "ar": "عصير جزر طازج"
+    },
+    "cardName_i18n": {
+      "az": "Kök Fresh",
+      "en": "Carrot Fresh",
+      "ru": "Морковный фреш",
+      "ar": "عصير جزر طازج"
     }
   },
   {
@@ -1586,6 +2745,18 @@ window.MENU_DATA = [
       "en": "Freshly squeezed orange juice with natural sweetness and lively acidity. Rich in vitamins.",
       "ru": "Свежевыжатый апельсиновый сок с натуральной сладостью и живой кислинкой. Богат витаминами.",
       "ar": "عصير برتقال طازج بحلاوة طبيعية وحموضة منعشة. غني بالفيتامينات."
+    },
+    "name_i18n": {
+      "az": "Portağal Fresh",
+      "en": "Orange Fresh",
+      "ru": "Апельсиновый фреш",
+      "ar": "عصير برتقال طازج"
+    },
+    "cardName_i18n": {
+      "az": "Portağal Fresh",
+      "en": "Orange Fresh",
+      "ru": "Апельсиновый фреш",
+      "ar": "عصير برتقال طازج"
     }
   },
   {
@@ -1604,6 +2775,18 @@ window.MENU_DATA = [
       "en": "Freshly squeezed grapefruit juice with natural tartness and delicate sweetness.",
       "ru": "Свежевыжатый грейпфрутовый сок с натуральной кислинкой и нежной сладостью.",
       "ar": "عصير جريب فروت طازج بحموضة طبيعية وحلاوة رقيقة."
+    },
+    "name_i18n": {
+      "az": "Qreypfrut Fresh",
+      "en": "Grapefruit Fresh",
+      "ru": "Грейпфрутовый фреш",
+      "ar": "عصير جريب فروت طازج"
+    },
+    "cardName_i18n": {
+      "az": "Qreypfrut Fresh",
+      "en": "Grapefruit Fresh",
+      "ru": "Грейпфрутовый фреш",
+      "ar": "عصير جريب فروت طازج"
     }
   },
   {
@@ -1622,6 +2805,18 @@ window.MENU_DATA = [
       "en": "A lively mix of freshly squeezed seasonal fruits, full of natural sweetness.",
       "ru": "Яркий микс свежевыжатых сезонных фруктов, полный натуральной сладости.",
       "ar": "مزيج حيوي من عصير الفواكه الموسمية الطازجة، مليء بالحلاوة الطبيعية."
+    },
+    "name_i18n": {
+      "az": "Qarışıq Fresh",
+      "en": "Mixed Fresh",
+      "ru": "Микс фреш",
+      "ar": "عصير مشكّل طازج"
+    },
+    "cardName_i18n": {
+      "az": "Qarışıq Fresh",
+      "en": "Mixed Fresh",
+      "ru": "Микс фреш",
+      "ar": "عصير مشكّل طازج"
     }
   },
   {
@@ -1640,6 +2835,18 @@ window.MENU_DATA = [
       "en": "Freshly squeezed pineapple juice with natural sweetness and a tart taste. An energising, refreshing choice.",
       "ru": "Свежевыжатый ананасовый сок с натуральной сладостью и кислинкой. Бодрящий освежающий выбор.",
       "ar": "عصير أناناس طازج بحلاوة طبيعية وطعم حامض. خيار منعش يمنح الطاقة."
+    },
+    "name_i18n": {
+      "az": "Ananas Fresh",
+      "en": "Pineapple Fresh",
+      "ru": "Ананасовый фреш",
+      "ar": "عصير أناناس طازج"
+    },
+    "cardName_i18n": {
+      "az": "Ananas Fresh",
+      "en": "Pineapple Fresh",
+      "ru": "Ананасовый фреш",
+      "ar": "عصير أناناس طازج"
     }
   },
   {
@@ -1658,6 +2865,18 @@ window.MENU_DATA = [
       "en": "Bright red freshly squeezed pomegranate juice with a sweet-and-sour balance.",
       "ru": "Ярко-красный свежевыжатый гранатовый сок с кисло-сладким балансом.",
       "ar": "عصير رمان طازج أحمر زاهٍ بتوازن بين الحلو والحامض."
+    },
+    "name_i18n": {
+      "az": "NAR FRESH",
+      "en": "Pomegranate Fresh",
+      "ru": "Гранатовый фреш",
+      "ar": "عصير رمان طازج"
+    },
+    "cardName_i18n": {
+      "az": "NAR FRESH",
+      "en": "Pomegranate Fresh",
+      "ru": "Гранатовый фреш",
+      "ar": "عصير رمان طازج"
     }
   },
   {
@@ -1676,6 +2895,18 @@ window.MENU_DATA = [
       "en": "Pure Sirab water, sparkling or still. Rich in natural minerals.",
       "ru": "Чистая вода Sirab, газированная или негазированная. Богата природными минералами.",
       "ar": "مياه سيراب النقية، فوّارة أو عادية. غنية بالمعادن الطبيعية."
+    },
+    "name_i18n": {
+      "az": "Sirab (Qazlı & Qazsız 330ml)",
+      "en": "Sirab (Sparkling & Still 330ml)",
+      "ru": "Sirab (газ. и негаз. 330 мл)",
+      "ar": "سيراب (فوّار وعادي 330 مل)"
+    },
+    "cardName_i18n": {
+      "az": "Sirab (Qazlı & Qazsız 330ml)",
+      "en": "Sirab (Sparkling & Still 330ml)",
+      "ru": "Sirab (газ. и негаз. 330 мл)",
+      "ar": "سيراب (فوّار وعادي 330 مل)"
     }
   },
   {
@@ -1694,6 +2925,18 @@ window.MENU_DATA = [
       "en": "Natural sparkling mineral water from the Istisu springs. Clean, refreshing and goes with any meal.",
       "ru": "Натуральная газированная минеральная вода из источников Истису. Чистая, освежающая, подходит к любому блюду.",
       "ar": "مياه معدنية فوّارة طبيعية من ينابيع إستيسو. نقية ومنعشة وتناسب أي وجبة."
+    },
+    "name_i18n": {
+      "az": "İstisu",
+      "en": "Istisu",
+      "ru": "Истису",
+      "ar": "إستيسو"
+    },
+    "cardName_i18n": {
+      "az": "İstisu",
+      "en": "Istisu",
+      "ru": "Истису",
+      "ar": "إستيسو"
     }
   },
   {
@@ -1712,6 +2955,18 @@ window.MENU_DATA = [
       "en": "Natural mineral water with crystal purity and invigorating freshness.",
       "ru": "Натуральная минеральная вода кристальной чистоты.",
       "ar": "مياه معدنية طبيعية بنقاء الكريستال وانتعاش حيوي."
+    },
+    "name_i18n": {
+      "az": "Sarıkız",
+      "en": "Sarıkız",
+      "ru": "Сарыкыз",
+      "ar": "ساريكيز"
+    },
+    "cardName_i18n": {
+      "az": "Sarıkız",
+      "en": "Sarıkız",
+      "ru": "Сарыкыз",
+      "ar": "ساريكيز"
     }
   },
   {
@@ -1730,6 +2985,18 @@ window.MENU_DATA = [
       "en": "Refreshing mineral water with its own distinctive mineral taste.",
       "ru": "Освежающая минеральная вода с характерным минеральным вкусом.",
       "ar": "مياه معدنية منعشة بطعم معدني مميز."
+    },
+    "name_i18n": {
+      "az": "Borjomi",
+      "en": "Borjomi",
+      "ru": "Боржоми",
+      "ar": "بورجومي"
+    },
+    "cardName_i18n": {
+      "az": "Borjomi",
+      "en": "Borjomi",
+      "ru": "Боржоми",
+      "ar": "بورجومي"
     }
   },
   {
@@ -1748,6 +3015,18 @@ window.MENU_DATA = [
       "en": "The iconic ice-cold fizzy drink – classic Coca-Cola or sugar-free Zero.",
       "ru": "Культовый ледяной газированный напиток – классическая Coca-Cola или Zero без сахара.",
       "ar": "المشروب الغازي الشهير المثلّج – كوكاكولا الكلاسيكية أو زيرو بدون سكر."
+    },
+    "name_i18n": {
+      "az": "Coca-Cola (Classic & Zero)",
+      "en": "Coca-Cola (Classic & Zero)",
+      "ru": "Coca-Cola (Classic и Zero)",
+      "ar": "كوكاكولا (كلاسيك وزيرو)"
+    },
+    "cardName_i18n": {
+      "az": "Coca-Cola (Classic & Zero)",
+      "en": "Coca-Cola (Classic & Zero)",
+      "ru": "Coca-Cola (Classic и Zero)",
+      "ar": "كوكاكولا (كلاسيك وزيرو)"
     }
   },
   {
@@ -1766,6 +3045,18 @@ window.MENU_DATA = [
       "en": "Sparkling orange-flavoured soft drink, light and refreshing.",
       "ru": "Газированный напиток со вкусом апельсина, лёгкий и освежающий.",
       "ar": "مشروب غازي بنكهة البرتقال، خفيف ومنعش."
+    },
+    "name_i18n": {
+      "az": "Fanta",
+      "en": "Fanta",
+      "ru": "Фанта",
+      "ar": "فانتا"
+    },
+    "cardName_i18n": {
+      "az": "Fanta",
+      "en": "Fanta",
+      "ru": "Фанта",
+      "ar": "فانتا"
     }
   },
   {
@@ -1784,6 +3075,18 @@ window.MENU_DATA = [
       "en": "A refreshing lemon-lime fizzy drink with a balance of tart citrus and light sweetness.",
       "ru": "Освежающий газированный напиток лимон-лайм с балансом цитрусовой кислинки и лёгкой сладости.",
       "ar": "مشروب غازي منعش بنكهة الليمون والليمون الأخضر بتوازن بين الحموضة والحلاوة الخفيفة."
+    },
+    "name_i18n": {
+      "az": "Sprite",
+      "en": "Sprite",
+      "ru": "Спрайт",
+      "ar": "سبرايت"
+    },
+    "cardName_i18n": {
+      "az": "Sprite",
+      "en": "Sprite",
+      "ru": "Спрайт",
+      "ar": "سبرايت"
     }
   },
   {
@@ -1802,6 +3105,18 @@ window.MENU_DATA = [
       "en": "Fresh orange and lemon juice with sparkling water, lightly sweetened.",
       "ru": "Свежий апельсиновый и лимонный сок с газированной водой, слегка подслащённый.",
       "ar": "عصير برتقال وليمون طازج مع ماء فوّار، مُحلّى قليلاً."
+    },
+    "name_i18n": {
+      "az": "Churchill",
+      "en": "Churchill",
+      "ru": "Черчилль",
+      "ar": "تشرشل"
+    },
+    "cardName_i18n": {
+      "az": "Churchill",
+      "en": "Churchill",
+      "ru": "Черчилль",
+      "ar": "تشرشل"
     }
   },
   {
@@ -1820,6 +3135,18 @@ window.MENU_DATA = [
       "en": "A fizzy drink with balanced sweetness and lively bubbles.",
       "ru": "Газированный напиток со сбалансированной сладостью и игривыми пузырьками.",
       "ar": "مشروب غازي بحلاوة متوازنة وفقاعات حيوية."
+    },
+    "name_i18n": {
+      "az": "Schweppes",
+      "en": "Schweppes",
+      "ru": "Швепс",
+      "ar": "شويبس"
+    },
+    "cardName_i18n": {
+      "az": "Schweppes",
+      "en": "Schweppes",
+      "ru": "Швепс",
+      "ar": "شويبس"
     }
   },
   {
@@ -1838,6 +3165,18 @@ window.MENU_DATA = [
       "en": "Soft, clean-tasting still water that complements food perfectly.",
       "ru": "Мягкая вода с чистым вкусом, идеально дополняет блюда.",
       "ar": "مياه ناعمة بطعم نقي تكمّل الطعام بشكل مثالي."
+    },
+    "name_i18n": {
+      "az": "Acqua Panna 250ml",
+      "en": "Acqua Panna 250ml",
+      "ru": "Acqua Panna 250 мл",
+      "ar": "أكوا بانا 250 مل"
+    },
+    "cardName_i18n": {
+      "az": "Acqua Panna 250ml",
+      "en": "Acqua Panna 250ml",
+      "ru": "Acqua Panna 250 мл",
+      "ar": "أكوا بانا 250 مل"
     }
   },
   {
@@ -1856,6 +3195,18 @@ window.MENU_DATA = [
       "en": "Naturally sparkling Italian mineral water with fine bubbles and a crisp taste.",
       "ru": "Природно газированная итальянская минеральная вода с мелкими пузырьками.",
       "ar": "مياه معدنية إيطالية فوّارة طبيعياً بفقاعات ناعمة وطعم منعش."
+    },
+    "name_i18n": {
+      "az": "San Pellegrino 250ml",
+      "en": "San Pellegrino 250ml",
+      "ru": "San Pellegrino 250 мл",
+      "ar": "سان بيليغرينو 250 مل"
+    },
+    "cardName_i18n": {
+      "az": "San Pellegrino 250ml",
+      "en": "San Pellegrino 250ml",
+      "ru": "San Pellegrino 250 мл",
+      "ar": "سان بيليغرينو 250 مل"
     }
   },
   {
@@ -1874,6 +3225,18 @@ window.MENU_DATA = [
       "en": "Red Bull energy drink, classic or sugar-free.",
       "ru": "Энергетический напиток Red Bull, классический или без сахара.",
       "ar": "مشروب الطاقة ريد بُل، كلاسيكي أو بدون سكر."
+    },
+    "name_i18n": {
+      "az": "Redbull (Classic & Sugar Free)",
+      "en": "Red Bull (Classic & Sugar Free)",
+      "ru": "Red Bull (классический и без сахара)",
+      "ar": "ريد بُل (كلاسيكي وبدون سكر)"
+    },
+    "cardName_i18n": {
+      "az": "Redbull (Classic & Sugar Free)",
+      "en": "Red Bull (Classic & Sugar Free)",
+      "ru": "Red Bull (классический и без сахара)",
+      "ar": "ريد بُل (كلاسيكي وبدون سكر)"
     }
   },
   {
@@ -1892,6 +3255,18 @@ window.MENU_DATA = [
       "en": "A sparkling energy drink with tropical fruit notes and balanced sweetness.",
       "ru": "Газированный энергетик с тропическими фруктовыми нотами и сбалансированной сладостью.",
       "ar": "مشروب طاقة فوّار بنفحات الفواكه الاستوائية وحلاوة متوازنة."
+    },
+    "name_i18n": {
+      "az": "Red Bull Yellow Edition(Tropik)",
+      "en": "Red Bull Yellow Edition (Tropical)",
+      "ru": "Red Bull Yellow Edition (тропик)",
+      "ar": "ريد بُل الإصدار الأصفر (استوائي)"
+    },
+    "cardName_i18n": {
+      "az": "Red Bull Yellow Edition(Tropik)",
+      "en": "Red Bull Yellow Edition (Tropical)",
+      "ru": "Red Bull Yellow Edition (тропик)",
+      "ar": "ريد بُل الإصدار الأصفر (استوائي)"
     }
   },
   {
@@ -1910,6 +3285,18 @@ window.MENU_DATA = [
       "en": "A multivitamin blend of freshly squeezed fruit and vegetables.",
       "ru": "Мультивитаминная смесь свежевыжатых фруктов и овощей.",
       "ar": "مزيج متعدد الفيتامينات من عصير الفواكه والخضروات الطازجة."
+    },
+    "name_i18n": {
+      "az": "Multivitamin suyu",
+      "en": "Multivitamin Juice",
+      "ru": "Мультивитаминный сок",
+      "ar": "عصير متعدد الفيتامينات"
+    },
+    "cardName_i18n": {
+      "az": "Multivitamin suyu",
+      "en": "Multivitamin Juice",
+      "ru": "Мультивитаминный сок",
+      "ar": "عصير متعدد الفيتامينات"
     }
   },
   {
@@ -1928,6 +3315,18 @@ window.MENU_DATA = [
       "en": "Fresh dates with a caramel-like natural sweetness and soft, chewy texture.",
       "ru": "Свежие финики с карамельной натуральной сладостью и мягкой текстурой.",
       "ar": "تمر طازج بحلاوة طبيعية تشبه الكراميل وقوام طري."
+    },
+    "name_i18n": {
+      "az": "Xurma (100 q)",
+      "en": "Dates (100 g)",
+      "ru": "Финики (100 г)",
+      "ar": "تمر (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "Xurma (100 q)",
+      "en": "Dates (100 g)",
+      "ru": "Финики (100 г)",
+      "ar": "تمر (100 غ)"
     }
   },
   {
@@ -1946,6 +3345,18 @@ window.MENU_DATA = [
       "en": "Naturally sweet sun-dried raisins with a pleasant chewy texture.",
       "ru": "Натурально сладкий изюм, высушенный на солнце.",
       "ar": "زبيب مجفف بالشمس حلو بطبيعته بقوام مطاطي لطيف."
+    },
+    "name_i18n": {
+      "az": "Kişmiş (100 q)",
+      "en": "Raisins (100 g)",
+      "ru": "Изюм (100 г)",
+      "ar": "زبيب (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "Kişmiş (100 q)",
+      "en": "Raisins (100 g)",
+      "ru": "Изюм (100 г)",
+      "ar": "زبيب (100 غ)"
     }
   },
   {
@@ -1964,6 +3375,18 @@ window.MENU_DATA = [
       "en": "Naturally dried, vitamin-rich assorted fruits. A light, healthy snack.",
       "ru": "Натурально высушенные фрукты, богатые витаминами. Лёгкая полезная закуска.",
       "ar": "تشكيلة فواكه مجففة طبيعياً غنية بالفيتامينات. وجبة خفيفة وصحية."
+    },
+    "name_i18n": {
+      "az": "Qurudulmuş Meyvələr (100 q)",
+      "en": "Dried Fruits (100 g)",
+      "ru": "Сухофрукты (100 г)",
+      "ar": "فواكه مجففة (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "Qurudulmuş Meyvələr (100 q)",
+      "en": "Dried Fruits (100 g)",
+      "ru": "Сухофрукты (100 г)",
+      "ar": "فواكه مجففة (100 غ)"
     }
   },
   {
@@ -1982,6 +3405,18 @@ window.MENU_DATA = [
       "en": "Freshly roasted walnuts, naturally oily and crunchy.",
       "ru": "Свежеобжаренные грецкие орехи, хрустящие и ароматные.",
       "ar": "جوز طازج محمّص، مقرمش وغني بزيته الطبيعي."
+    },
+    "name_i18n": {
+      "az": "Qovrulmuş Qoz (100 q)",
+      "en": "Roasted Walnuts (100 g)",
+      "ru": "Жареный грецкий орех (100 г)",
+      "ar": "جوز محمّص (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "Qovrulmuş Qoz (100 q)",
+      "en": "Roasted Walnuts (100 g)",
+      "ru": "Жареный грецкий орех (100 г)",
+      "ar": "جوز محمّص (100 غ)"
     }
   },
   {
@@ -2000,6 +3435,18 @@ window.MENU_DATA = [
       "en": "Selected shelled hazelnuts, roasted to bring out their natural oil and crunch.",
       "ru": "Отборный очищенный фундук, обжаренный до хруста.",
       "ar": "بندق مقشور مختار، محمّص لإبراز زيته الطبيعي وقرمشته."
+    },
+    "name_i18n": {
+      "az": "Qovrulmuş Fındıq (100 q)",
+      "en": "Roasted Hazelnuts (100 g)",
+      "ru": "Жареный фундук (100 г)",
+      "ar": "بندق محمّص (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "Qovrulmuş Fındıq (100 q)",
+      "en": "Roasted Hazelnuts (100 g)",
+      "ru": "Жареный фундук (100 г)",
+      "ar": "بندق محمّص (100 غ)"
     }
   },
   {
@@ -2018,6 +3465,18 @@ window.MENU_DATA = [
       "en": "Lightly roasted almonds with a crunchy texture and rich nutty taste.",
       "ru": "Слегка обжаренный миндаль с хрустящей текстурой и насыщенным ореховым вкусом.",
       "ar": "لوز محمّص قليلاً بقوام مقرمش وطعم غني."
+    },
+    "name_i18n": {
+      "az": "Qovrulmuş Badam (100 q)",
+      "en": "Roasted Almonds (100 g)",
+      "ru": "Жареный миндаль (100 г)",
+      "ar": "لوز محمّص (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "Qovrulmuş Badam (100 q)",
+      "en": "Roasted Almonds (100 g)",
+      "ru": "Жареный миндаль (100 г)",
+      "ar": "لوز محمّص (100 غ)"
     }
   },
   {
@@ -2036,6 +3495,18 @@ window.MENU_DATA = [
       "en": "Gently roasted cashews with a naturally sweet taste and crunchy texture.",
       "ru": "Слегка обжаренный кешью с натурально сладким вкусом.",
       "ar": "كاجو محمّص بلطف بطعم حلو طبيعي وقوام مقرمش."
+    },
+    "name_i18n": {
+      "az": "QOVRULMUŞ KEŞYU (100 q)",
+      "en": "Roasted Cashews (100 g)",
+      "ru": "Жареный кешью (100 г)",
+      "ar": "كاجو محمّص (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "QOVRULMUŞ KEŞYU (100 q)",
+      "en": "Roasted Cashews (100 g)",
+      "ru": "Жареный кешью (100 г)",
+      "ar": "كاجو محمّص (100 غ)"
     }
   },
   {
@@ -2054,6 +3525,18 @@ window.MENU_DATA = [
       "en": "Roasted pistachios – crunchy and lightly salted.",
       "ru": "Жареные фисташки – хрустящие и слегка солёные.",
       "ar": "فستق محمّص – مقرمش ومملّح قليلاً."
+    },
+    "name_i18n": {
+      "az": "Qovrulmuş Püstə (100 q)",
+      "en": "Roasted Pistachios (100 g)",
+      "ru": "Жареные фисташки (100 г)",
+      "ar": "فستق محمّص (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "Qovrulmuş Püstə (100 q)",
+      "en": "Roasted Pistachios (100 g)",
+      "ru": "Жареные фисташки (100 г)",
+      "ar": "فستق محمّص (100 غ)"
     }
   },
   {
@@ -2072,6 +3555,18 @@ window.MENU_DATA = [
       "en": "A balanced mix of freshly roasted selected nuts.",
       "ru": "Сбалансированная смесь свежеобжаренных отборных орехов.",
       "ar": "مزيج متوازن من المكسرات المختارة المحمّصة طازجاً."
+    },
+    "name_i18n": {
+      "az": "Premium Qarışıq Ləpə (100 q)",
+      "en": "Premium Mixed Nuts (100 g)",
+      "ru": "Премиум ореховый микс (100 г)",
+      "ar": "مكسرات مشكّلة فاخرة (100 غ)"
+    },
+    "cardName_i18n": {
+      "az": "Premium Qarışıq Ləpə (100 q)",
+      "en": "Premium Mixed Nuts (100 g)",
+      "ru": "Премиум ореховый микс (100 г)",
+      "ar": "مكسرات مشكّلة فاخرة (100 غ)"
     }
   },
   {
@@ -2090,6 +3585,18 @@ window.MENU_DATA = [
       "en": "Jam cooked from the freshest fruit, with a bright colour, rich aroma and natural sweetness.",
       "ru": "Варенье из самых свежих фруктов с ярким цветом, богатым ароматом и натуральной сладостью.",
       "ar": "مربى من أطزج الفواكه بلون زاهٍ ورائحة غنية وحلاوة طبيعية."
+    },
+    "name_i18n": {
+      "az": "145 Xüsusi Qarışıq",
+      "en": "145 Special Mix",
+      "ru": "Фирменное ассорти 145",
+      "ar": "تشكيلة 145 الخاصة"
+    },
+    "cardName_i18n": {
+      "az": "145 Xüsusi Qarışıq",
+      "en": "145 Special Mix",
+      "ru": "Фирменное ассорти 145",
+      "ar": "تشكيلة 145 الخاصة"
     }
   },
   {
@@ -2108,6 +3615,18 @@ window.MENU_DATA = [
       "en": "A rich spread with the flavours of Snickers – creamy caramel, roasted peanuts and smooth chocolate.",
       "ru": "Насыщенная паста со вкусом Snickers – сливочная карамель, жареный арахис и шоколад.",
       "ar": "دهن غني بنكهات سنيكرز – كراميل كريمي وفول سوداني محمّص وشوكولاتة ناعمة."
+    },
+    "name_i18n": {
+      "az": "Snickers",
+      "en": "Snickers",
+      "ru": "Сникерс",
+      "ar": "سنيكرز"
+    },
+    "cardName_i18n": {
+      "az": "Snickers",
+      "en": "Snickers",
+      "ru": "Сникерс",
+      "ar": "سنيكرز"
     }
   },
   {
@@ -2126,6 +3645,18 @@ window.MENU_DATA = [
       "en": "A silky jam with the delicate vanilla taste of classic plombir ice cream.",
       "ru": "Шелковистое варенье с нежным ванильным вкусом классического пломбира.",
       "ar": "مربى حريري بطعم الفانيليا الرقيق لآيس كريم البلومبير الكلاسيكي."
+    },
+    "name_i18n": {
+      "az": "Plombir",
+      "en": "Plombir",
+      "ru": "Пломбир",
+      "ar": "بلومبير"
+    },
+    "cardName_i18n": {
+      "az": "Plombir",
+      "en": "Plombir",
+      "ru": "Пломбир",
+      "ar": "بلومبير"
     }
   },
   {
@@ -2144,6 +3675,18 @@ window.MENU_DATA = [
       "en": "Fragrant white cherry jam with pieces of fruit.",
       "ru": "Ароматное варенье из белой черешни с кусочками ягод.",
       "ar": "مربى الكرز الأبيض العطري مع قطع الفاكهة."
+    },
+    "name_i18n": {
+      "az": "Ağ gilas",
+      "en": "White Cherry",
+      "ru": "Белая черешня",
+      "ar": "كرز أبيض"
+    },
+    "cardName_i18n": {
+      "az": "Ağ gilas",
+      "en": "White Cherry",
+      "ru": "Белая черешня",
+      "ar": "كرز أبيض"
     }
   },
   {
@@ -2162,6 +3705,18 @@ window.MENU_DATA = [
       "en": "Classic jam from sun-ripened strawberries with a lively taste and silky texture.",
       "ru": "Классическое варенье из спелой клубники с ярким вкусом и шелковистой текстурой.",
       "ar": "مربى كلاسيكي من الفراولة الناضجة بطعم حيوي وقوام حريري."
+    },
+    "name_i18n": {
+      "az": "Çiyələk",
+      "en": "Strawberry",
+      "ru": "Клубника",
+      "ar": "فراولة"
+    },
+    "cardName_i18n": {
+      "az": "Çiyələk",
+      "en": "Strawberry",
+      "ru": "Клубника",
+      "ar": "فراولة"
     }
   },
   {
@@ -2180,6 +3735,18 @@ window.MENU_DATA = [
       "en": "Bright raspberry jam – natural sweetness with a light tartness.",
       "ru": "Яркое малиновое варенье – натуральная сладость с лёгкой кислинкой.",
       "ar": "مربى التوت الأحمر الزاهي – حلاوة طبيعية مع حموضة خفيفة."
+    },
+    "name_i18n": {
+      "az": "Moruq",
+      "en": "Raspberry",
+      "ru": "Малина",
+      "ar": "توت أحمر"
+    },
+    "cardName_i18n": {
+      "az": "Moruq",
+      "en": "Raspberry",
+      "ru": "Малина",
+      "ar": "توت أحمر"
     }
   },
   {
@@ -2198,6 +3765,18 @@ window.MENU_DATA = [
       "en": "Sour cherry jam with a rich taste and perfect texture.",
       "ru": "Вишнёвое варенье с насыщенным вкусом и идеальной текстурой.",
       "ar": "مربى الكرز الحامض بطعم غني وقوام مثالي."
+    },
+    "name_i18n": {
+      "az": "Albalı",
+      "en": "Sour Cherry",
+      "ru": "Вишня",
+      "ar": "كرز حامض"
+    },
+    "cardName_i18n": {
+      "az": "Albalı",
+      "en": "Sour Cherry",
+      "ru": "Вишня",
+      "ar": "كرز حامض"
     }
   },
   {
@@ -2216,6 +3795,18 @@ window.MENU_DATA = [
       "en": "Natural cornelian cherry jam with an ideal balance of sweet and sour.",
       "ru": "Натуральное кизиловое варенье с идеальным балансом сладкого и кислого.",
       "ar": "مربى الزغال الطبيعي بتوازن مثالي بين الحلو والحامض."
+    },
+    "name_i18n": {
+      "az": "Zoğal",
+      "en": "Cornelian Cherry",
+      "ru": "Кизил",
+      "ar": "زغال"
+    },
+    "cardName_i18n": {
+      "az": "Zoğal",
+      "en": "Cornelian Cherry",
+      "ru": "Кизил",
+      "ar": "زغال"
     }
   },
   {
@@ -2234,6 +3825,18 @@ window.MENU_DATA = [
       "en": "Quince jam slowly cooked from ripe, fragrant fruit, with thick texture and fine quince pieces.",
       "ru": "Айвовое варенье из спелых ароматных плодов, медленно сваренное, с кусочками айвы.",
       "ar": "مربى السفرجل المطهو ببطء من فاكهة ناضجة عطرية، بقوام كثيف وقطع سفرجل."
+    },
+    "name_i18n": {
+      "az": "Heyva",
+      "en": "Quince",
+      "ru": "Айва",
+      "ar": "سفرجل"
+    },
+    "cardName_i18n": {
+      "az": "Heyva",
+      "en": "Quince",
+      "ru": "Айва",
+      "ar": "سفرجل"
     }
   },
   {
@@ -2252,6 +3855,18 @@ window.MENU_DATA = [
       "en": "Thick fig jam from sun-ripened figs, rich in natural sweetness.",
       "ru": "Густое инжирное варенье из спелого инжира, богатое натуральной сладостью.",
       "ar": "مربى تين كثيف من التين الناضج، غني بالحلاوة الطبيعية."
+    },
+    "name_i18n": {
+      "az": "Əncir",
+      "en": "Fig",
+      "ru": "Инжир",
+      "ar": "تين"
+    },
+    "cardName_i18n": {
+      "az": "Əncir",
+      "en": "Fig",
+      "ru": "Инжир",
+      "ar": "تين"
     }
   },
   {
@@ -2270,6 +3885,18 @@ window.MENU_DATA = [
       "en": "Sweet, fragrant jam made from young walnuts, slowly cooked.",
       "ru": "Сладкое ароматное варенье из молодых грецких орехов, медленно сваренное.",
       "ar": "مربى حلو وعطري من الجوز الأخضر، مطهو ببطء."
+    },
+    "name_i18n": {
+      "az": "Qoz",
+      "en": "Walnut",
+      "ru": "Грецкий орех",
+      "ar": "جوز"
+    },
+    "cardName_i18n": {
+      "az": "Qoz",
+      "en": "Walnut",
+      "ru": "Грецкий орех",
+      "ar": "جوز"
     }
   },
   {
@@ -2288,6 +3915,18 @@ window.MENU_DATA = [
       "en": "Bright apricot jam with soft pieces of fruit.",
       "ru": "Яркое абрикосовое варенье с мягкими кусочками фруктов.",
       "ar": "مربى المشمش الزاهي مع قطع فاكهة طرية."
+    },
+    "name_i18n": {
+      "az": "Ərik",
+      "en": "Apricot",
+      "ru": "Абрикос",
+      "ar": "مشمش"
+    },
+    "cardName_i18n": {
+      "az": "Ərik",
+      "en": "Apricot",
+      "ru": "Абрикос",
+      "ar": "مشمش"
     }
   },
   {
@@ -2306,6 +3945,18 @@ window.MENU_DATA = [
       "en": "Selected walnut kernels coated in a golden crunchy caramel layer.",
       "ru": "Отборные ядра грецкого ореха в золотистой хрустящей карамели.",
       "ar": "حبات جوز مختارة مغطاة بطبقة كراميل ذهبية مقرمشة."
+    },
+    "name_i18n": {
+      "az": "Şirin Qoz (5 ədəd)",
+      "en": "Candied Walnuts (5 pcs)",
+      "ru": "Орехи в карамели (5 шт.)",
+      "ar": "جوز بالكراميل (5 قطع)"
+    },
+    "cardName_i18n": {
+      "az": "Şirin Qoz (5 ədəd)",
+      "en": "Candied Walnuts (5 pcs)",
+      "ru": "Орехи в карамели (5 шт.)",
+      "ar": "جوز بالكراميل (5 قطع)"
     }
   },
   {
@@ -2324,6 +3975,18 @@ window.MENU_DATA = [
       "en": "Crispy thin wafer rolls with a delicate sweet filling.",
       "ru": "Хрустящие тонкие вафельные трубочки с нежной сладкой начинкой.",
       "ar": "لفائف ويفر رقيقة مقرمشة بحشوة حلوة رقيقة."
+    },
+    "name_i18n": {
+      "az": "Truboçki",
+      "en": "Wafer Rolls",
+      "ru": "Трубочки",
+      "ar": "لفائف الويفر"
+    },
+    "cardName_i18n": {
+      "az": "Truboçki",
+      "en": "Wafer Rolls",
+      "ru": "Трубочки",
+      "ar": "لفائف الويفر"
     }
   },
   {
@@ -2342,6 +4005,18 @@ window.MENU_DATA = [
       "en": "Soft honey sponge layers with a delicate cooked cream, topped with crumbs.",
       "ru": "Мягкие медовые коржи с нежным заварным кремом и крошкой сверху.",
       "ar": "طبقات كعك العسل الطرية مع كريمة مطبوخة رقيقة وفتات في الأعلى."
+    },
+    "name_i18n": {
+      "az": "Ballı Tort",
+      "en": "Honey Cake",
+      "ru": "Медовик",
+      "ar": "كعكة العسل"
+    },
+    "cardName_i18n": {
+      "az": "Ballı Tort",
+      "en": "Honey Cake",
+      "ru": "Медовик",
+      "ar": "كعكة العسل"
     }
   },
   {
@@ -2360,6 +4035,18 @@ window.MENU_DATA = [
       "en": "Thin pancake layers with fresh strawberry slices and delicate cream.",
       "ru": "Тонкие блинные слои со свежей клубникой и нежным кремом.",
       "ar": "طبقات بانكيك رقيقة مع شرائح فراولة طازجة وكريمة رقيقة."
+    },
+    "name_i18n": {
+      "az": "Blinnıy Tort",
+      "en": "Crepe Cake",
+      "ru": "Блинный торт",
+      "ar": "كعكة الكريب"
+    },
+    "cardName_i18n": {
+      "az": "Blinnıy Tort",
+      "en": "Crepe Cake",
+      "ru": "Блинный торт",
+      "ar": "كعكة الكريب"
     }
   },
   {
@@ -2378,6 +4065,18 @@ window.MENU_DATA = [
       "en": "San Sebastian cheesecake with a caramelised top and velvety creamy inside.",
       "ru": "Чизкейк Сан-Себастьян с карамелизированной корочкой и бархатистой серединой.",
       "ar": "تشيز كيك سان سيباستيان بسطح مكرمل وقلب كريمي مخملي."
+    },
+    "name_i18n": {
+      "az": "San Sebastian",
+      "en": "San Sebastian",
+      "ru": "Сан-Себастьян",
+      "ar": "سان سيباستيان"
+    },
+    "cardName_i18n": {
+      "az": "San Sebastian",
+      "en": "San Sebastian",
+      "ru": "Сан-Себастьян",
+      "ar": "سان سيباستيان"
     }
   },
   {
@@ -2396,6 +4095,18 @@ window.MENU_DATA = [
       "en": "Three scoops of smooth, creamy ice cream.",
       "ru": "Три шарика нежного сливочного мороженого.",
       "ar": "ثلاث كرات من الآيس كريم الكريمي الناعم."
+    },
+    "name_i18n": {
+      "az": "Dondurma (3 top)",
+      "en": "Ice Cream (3 scoops)",
+      "ru": "Мороженое (3 шарика)",
+      "ar": "آيس كريم (3 كرات)"
+    },
+    "cardName_i18n": {
+      "az": "Dondurma (3 top)",
+      "en": "Ice Cream (3 scoops)",
+      "ru": "Мороженое (3 шарика)",
+      "ar": "آيس كريم (3 كرات)"
     }
   },
   {
@@ -2414,6 +4125,18 @@ window.MENU_DATA = [
       "en": "Melted cheese between crispy kataifi threads, with sweet syrup and roasted pistachios. Served hot.",
       "ru": "Тающий сыр между хрустящими нитями катаифи со сладким сиропом и фисташками. Подаётся горячим.",
       "ar": "جبن ذائب بين خيوط الكنافة المقرمشة مع القطر والفستق المحمّص. تُقدَّم ساخنة."
+    },
+    "name_i18n": {
+      "az": "Künəfə",
+      "en": "Kunefe",
+      "ru": "Кюнефе",
+      "ar": "كنافة"
+    },
+    "cardName_i18n": {
+      "az": "Künəfə",
+      "en": "Kunefe",
+      "ru": "Кюнефе",
+      "ar": "كنافة"
     }
   },
   {
@@ -2426,7 +4149,19 @@ window.MENU_DATA = [
     "image": "assets/1781005669675-s07ojqa.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Mövsüm Meyvələri",
+      "en": "Seasonal Fruits",
+      "ru": "Сезонные фрукты",
+      "ar": "فواكه موسمية"
+    },
+    "cardName_i18n": {
+      "az": "Mövsüm Meyvələri",
+      "en": "Seasonal Fruits",
+      "ru": "Сезонные фрукты",
+      "ar": "فواكه موسمية"
+    }
   },
   {
     "id": 132,
@@ -2438,7 +4173,19 @@ window.MENU_DATA = [
     "image": "assets/1783363017195-vqgagbc.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Vulkan",
+      "en": "Volcano",
+      "ru": "Вулкан",
+      "ar": "فولكانو"
+    },
+    "cardName_i18n": {
+      "az": "Vulkan",
+      "en": "Volcano",
+      "ru": "Вулкан",
+      "ar": "فولكانو"
+    }
   },
   {
     "id": 133,
@@ -2456,6 +4203,18 @@ window.MENU_DATA = [
       "en": "Soft chocolate brownie with ripe banana slices.",
       "ru": "Мягкий шоколадный брауни с дольками спелого банана.",
       "ar": "براوني شوكولاتة طري مع شرائح موز ناضج."
+    },
+    "name_i18n": {
+      "az": "Bananlı Brauni",
+      "en": "Banana Brownie",
+      "ru": "Банановый брауни",
+      "ar": "براوني بالموز"
+    },
+    "cardName_i18n": {
+      "az": "Bananlı Brauni",
+      "en": "Banana Brownie",
+      "ru": "Банановый брауни",
+      "ar": "براوني بالموز"
     }
   },
   {
@@ -2468,7 +4227,19 @@ window.MENU_DATA = [
     "image": "assets/1786548608793-xfj0768.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1786548763664-sjz1w5z.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1786548763664-sjz1w5z.mp4",
+    "name_i18n": {
+      "az": "Lotus Stəkan",
+      "en": "Lotus Cup",
+      "ru": "Лотус в стакане",
+      "ar": "كوب لوتس"
+    },
+    "cardName_i18n": {
+      "az": "Lotus Stəkan",
+      "en": "Lotus Cup",
+      "ru": "Лотус в стакане",
+      "ar": "كوب لوتس"
+    }
   },
   {
     "id": 135,
@@ -2480,7 +4251,19 @@ window.MENU_DATA = [
     "image": "assets/1786815402941-xprbw54.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Milli Paxlava",
+      "en": "Traditional Baklava",
+      "ru": "Национальная пахлава",
+      "ar": "بقلاوة تقليدية"
+    },
+    "cardName_i18n": {
+      "az": "Milli Paxlava",
+      "en": "Traditional Baklava",
+      "ru": "Национальная пахлава",
+      "ar": "بقلاوة تقليدية"
+    }
   },
   {
     "id": 136,
@@ -2492,7 +4275,19 @@ window.MENU_DATA = [
     "image": "assets/1786815564998-oh0xcpn.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Südlü Paxlava",
+      "en": "Milk Baklava",
+      "ru": "Молочная пахлава",
+      "ar": "بقلاوة بالحليب"
+    },
+    "cardName_i18n": {
+      "az": "Südlü Paxlava",
+      "en": "Milk Baklava",
+      "ru": "Молочная пахлава",
+      "ar": "بقلاوة بالحليب"
+    }
   },
   {
     "id": 137,
@@ -2504,7 +4299,19 @@ window.MENU_DATA = [
     "image": "assets/1791836339741-068eals.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Qaz Pəncələri",
+      "en": "Goose Feet Cookies",
+      "ru": "Гусиные лапки",
+      "ar": "بسكويت أقدام الإوز"
+    },
+    "cardName_i18n": {
+      "az": "Qaz Pəncələri",
+      "en": "Goose Feet Cookies",
+      "ru": "Гусиные лапки",
+      "ar": "بسكويت أقدام الإوز"
+    }
   },
   {
     "id": 138,
@@ -2516,7 +4323,19 @@ window.MENU_DATA = [
     "image": "assets/1786815483765-zpptx9m.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Napoleon Tort",
+      "en": "Napoleon Cake",
+      "ru": "Торт Наполеон",
+      "ar": "كعكة نابليون"
+    },
+    "cardName_i18n": {
+      "az": "Napoleon Tort",
+      "en": "Napoleon Cake",
+      "ru": "Торт Наполеон",
+      "ar": "كعكة نابليون"
+    }
   },
   {
     "id": 139,
@@ -2528,7 +4347,19 @@ window.MENU_DATA = [
     "image": "assets/1786815521872-aw99dp6.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Dietik pankek",
+      "en": "Diet Pancake",
+      "ru": "Диетический панкейк",
+      "ar": "بانكيك دايت"
+    },
+    "cardName_i18n": {
+      "az": "Dietik pankek",
+      "en": "Diet Pancake",
+      "ru": "Диетический панкейк",
+      "ar": "بانكيك دايت"
+    }
   },
   {
     "id": 140,
@@ -2540,7 +4371,19 @@ window.MENU_DATA = [
     "image": "assets/1793876402289-agkzgl2.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Şokoladlı Quş Südü Tortu",
+      "en": "Chocolate Bird's Milk Cake",
+      "ru": "Шоколадный торт Птичье молоко",
+      "ar": "كعكة حليب الطير بالشوكولاتة"
+    },
+    "cardName_i18n": {
+      "az": "Şokoladlı Quş Südü Tortu",
+      "en": "Chocolate Bird's Milk Cake",
+      "ru": "Шоколадный торт Птичье молоко",
+      "ar": "كعكة حليب الطير بالشوكولاتة"
+    }
   },
   {
     "id": 141,
@@ -2588,6 +4431,18 @@ window.MENU_DATA = [
         "بصل",
         "عدس"
       ]
+    },
+    "name_i18n": {
+      "az": "Mərci Supu",
+      "en": "Lentil Soup",
+      "ru": "Чечевичный суп",
+      "ar": "شوربة العدس"
+    },
+    "cardName_i18n": {
+      "az": "Mərci Supu",
+      "en": "Lentil Soup",
+      "ru": "Чечевичный суп",
+      "ar": "شوربة العدس"
     }
   },
   {
@@ -2600,7 +4455,19 @@ window.MENU_DATA = [
     "image": "assets/1780739975573-r9p7ytu.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780743065463-ihrylrz__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780743065463-ihrylrz__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Tomat Supu",
+      "en": "Tomato Soup",
+      "ru": "Томатный суп",
+      "ar": "شوربة الطماطم"
+    },
+    "cardName_i18n": {
+      "az": "Tomat Supu",
+      "en": "Tomato Soup",
+      "ru": "Томатный суп",
+      "ar": "شوربة الطماطم"
+    }
   },
   {
     "id": 143,
@@ -2612,7 +4479,19 @@ window.MENU_DATA = [
     "image": "assets/1780740048122-xy8x93h.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780742743182-2kr74r1__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780742743182-2kr74r1__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Düşbərə",
+      "en": "Dushbara",
+      "ru": "Дюшбара",
+      "ar": "دوشبرة"
+    },
+    "cardName_i18n": {
+      "az": "Düşbərə",
+      "en": "Dushbara",
+      "ru": "Дюшбара",
+      "ar": "دوشبرة"
+    }
   },
   {
     "id": 144,
@@ -2624,7 +4503,19 @@ window.MENU_DATA = [
     "image": "assets/1793392602716-5ds8daj.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1793392681637-l97erjv.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1793392681637-l97erjv.mp4",
+    "name_i18n": {
+      "az": "Borş",
+      "en": "Borscht",
+      "ru": "Борщ",
+      "ar": "بورش"
+    },
+    "cardName_i18n": {
+      "az": "Borş",
+      "en": "Borscht",
+      "ru": "Борщ",
+      "ar": "بورش"
+    }
   },
   {
     "id": 145,
@@ -2636,7 +4527,19 @@ window.MENU_DATA = [
     "image": "assets/1780665274197-4nelid2.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780749950820-b8y5hi5__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780749950820-b8y5hi5__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Akroşka",
+      "en": "Okroshka",
+      "ru": "Окрошка",
+      "ar": "أوكروشكا"
+    },
+    "cardName_i18n": {
+      "az": "Akroşka",
+      "en": "Okroshka",
+      "ru": "Окрошка",
+      "ar": "أوكروشكا"
+    }
   },
   {
     "id": 146,
@@ -2648,7 +4551,19 @@ window.MENU_DATA = [
     "image": "assets/1780665627450-tw0k73h.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780692381564-9cci6qk__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780692381564-9cci6qk__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Çoban Salatı",
+      "en": "Shepherd's Salad",
+      "ru": "Пастуший салат",
+      "ar": "سلطة الراعي"
+    },
+    "cardName_i18n": {
+      "az": "Çoban Salatı",
+      "en": "Shepherd's Salad",
+      "ru": "Пастуший салат",
+      "ar": "سلطة الراعي"
+    }
   },
   {
     "id": 147,
@@ -2660,7 +4575,19 @@ window.MENU_DATA = [
     "image": "assets/1780666005975-4h0q835.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780692414878-0hwcsmf__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780692414878-0hwcsmf__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Xırçıldayan Badımcan",
+      "en": "Crispy Eggplant",
+      "ru": "Хрустящие баклажаны",
+      "ar": "باذنجان مقرمش"
+    },
+    "cardName_i18n": {
+      "az": "Xırçıldayan Badımcan",
+      "en": "Crispy Eggplant",
+      "ru": "Хрустящие баклажаны",
+      "ar": "باذنجان مقرمش"
+    }
   },
   {
     "id": 148,
@@ -2672,7 +4599,19 @@ window.MENU_DATA = [
     "image": "assets/1780666106106-gxbt10t.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780692684107-fkh8auk__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780692684107-fkh8auk__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Pomidor Salatı Fetta Mouse ilə",
+      "en": "Tomato Salad with Feta Mousse",
+      "ru": "Томатный салат с муссом фета",
+      "ar": "سلطة الطماطم مع موس الفيتا"
+    },
+    "cardName_i18n": {
+      "az": "Pomidor Salatı Fetta Mouse ilə",
+      "en": "Tomato Salad with Feta Mousse",
+      "ru": "Томатный салат с муссом фета",
+      "ar": "سلطة الطماطم مع موس الفيتا"
+    }
   },
   {
     "id": 149,
@@ -2684,7 +4623,19 @@ window.MENU_DATA = [
     "image": "assets/1780666307673-xpzhtnf.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780692735952-aexfqej__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780692735952-aexfqej__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Sitrus Salatı",
+      "en": "Citrus Salad",
+      "ru": "Цитрусовый салат",
+      "ar": "سلطة الحمضيات"
+    },
+    "cardName_i18n": {
+      "az": "Sitrus Salatı",
+      "en": "Citrus Salad",
+      "ru": "Цитрусовый салат",
+      "ar": "سلطة الحمضيات"
+    }
   },
   {
     "id": 150,
@@ -2696,7 +4647,19 @@ window.MENU_DATA = [
     "image": "assets/1780665818900-qsmrgkd.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780692769060-49dgai3__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780692769060-49dgai3__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Sezar Toyuq",
+      "en": "Caesar with Chicken",
+      "ru": "Цезарь с курицей",
+      "ar": "سيزر بالدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Sezar Toyuq",
+      "en": "Caesar with Chicken",
+      "ru": "Цезарь с курицей",
+      "ar": "سيزر بالدجاج"
+    }
   },
   {
     "id": 151,
@@ -2708,7 +4671,19 @@ window.MENU_DATA = [
     "image": "assets/1780665936585-3v55d4m.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780692864575-kzh15fa__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780692864575-kzh15fa__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Sezar Krevetka",
+      "en": "Caesar with Shrimp",
+      "ru": "Цезарь с креветками",
+      "ar": "سيزر بالروبيان"
+    },
+    "cardName_i18n": {
+      "az": "Sezar Krevetka",
+      "en": "Caesar with Shrimp",
+      "ru": "Цезарь с креветками",
+      "ar": "سيزر بالروبيان"
+    }
   },
   {
     "id": 152,
@@ -2720,7 +4695,19 @@ window.MENU_DATA = [
     "image": "assets/1780665694424-24f5g3t.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780692905470-n8wdvj3__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780692905470-n8wdvj3__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "İsti Ət Salatı",
+      "en": "Warm Beef Salad",
+      "ru": "Тёплый салат с мясом",
+      "ar": "سلطة لحم دافئة"
+    },
+    "cardName_i18n": {
+      "az": "İsti Ət Salatı",
+      "en": "Warm Beef Salad",
+      "ru": "Тёплый салат с мясом",
+      "ar": "سلطة لحم دافئة"
+    }
   },
   {
     "id": 153,
@@ -2732,7 +4719,19 @@ window.MENU_DATA = [
     "image": "assets/1793393351664-3hhur6v.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1793394108688-8ykuyvo.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1793394108688-8ykuyvo.mp4",
+    "name_i18n": {
+      "az": "Krab salat",
+      "en": "Crab Salad",
+      "ru": "Крабовый салат",
+      "ar": "سلطة السلطعون"
+    },
+    "cardName_i18n": {
+      "az": "Krab salat",
+      "en": "Crab Salad",
+      "ru": "Крабовый салат",
+      "ar": "سلطة السلطعون"
+    }
   },
   {
     "id": 230,
@@ -2810,6 +4809,24 @@ window.MENU_DATA = [
         "خيار",
         "فلفل ملوّن"
       ]
+    },
+    "name_i18n": {
+      "az": "Tuna Salatı",
+      "en": "Tuna Salad",
+      "ru": "Салат с тунцом",
+      "ar": "سلطة التونة"
+    },
+    "cardName_i18n": {
+      "az": "Tuna Salatı",
+      "en": "Tuna Salad",
+      "ru": "Салат с тунцом",
+      "ar": "سلطة التونة"
+    },
+    "subtitle_i18n": {
+      "az": "300 qr",
+      "en": "300 g",
+      "ru": "300 г",
+      "ar": "300 غ"
     }
   },
   {
@@ -2822,7 +4839,19 @@ window.MENU_DATA = [
     "image": "assets/1780667290461-fgucbqw.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780707567829-a1vbuum__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780707567829-a1vbuum__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Toyuq Karaage",
+      "en": "Chicken Karaage",
+      "ru": "Курица караагэ",
+      "ar": "دجاج كاراجي"
+    },
+    "cardName_i18n": {
+      "az": "Toyuq Karaage",
+      "en": "Chicken Karaage",
+      "ru": "Курица караагэ",
+      "ar": "دجاج كاراجي"
+    }
   },
   {
     "id": 155,
@@ -2834,7 +4863,19 @@ window.MENU_DATA = [
     "image": "assets/1780667246571-5q0fy7m.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780707601262-i8bxhck__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780707601262-i8bxhck__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Dinamit Krevetka",
+      "en": "Dynamite Shrimp",
+      "ru": "Креветки динамит",
+      "ar": "روبيان ديناميت"
+    },
+    "cardName_i18n": {
+      "az": "Dinamit Krevetka",
+      "en": "Dynamite Shrimp",
+      "ru": "Креветки динамит",
+      "ar": "روبيان ديناميت"
+    }
   },
   {
     "id": 156,
@@ -2846,7 +4887,19 @@ window.MENU_DATA = [
     "image": "assets/1780666875125-m33oxkf.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780707632796-cbhb40m__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780707632796-cbhb40m__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Mozzarella çubuqları",
+      "en": "Mozzarella Sticks",
+      "ru": "Палочки моцарелла",
+      "ar": "أصابع الموزاريلا"
+    },
+    "cardName_i18n": {
+      "az": "Mozzarella çubuqları",
+      "en": "Mozzarella Sticks",
+      "ru": "Палочки моцарелла",
+      "ar": "أصابع الموزاريلا"
+    }
   },
   {
     "id": 157,
@@ -2858,7 +4911,19 @@ window.MENU_DATA = [
     "image": "assets/1780666933732-awambek.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780707680416-xlcuylq__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780707680416-xlcuylq__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Toyuq Nagets",
+      "en": "Chicken Nuggets",
+      "ru": "Куриные наггетсы",
+      "ar": "ناغتس الدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Toyuq Nagets",
+      "en": "Chicken Nuggets",
+      "ru": "Куриные наггетсы",
+      "ar": "ناغتس الدجاج"
+    }
   },
   {
     "id": 158,
@@ -2870,7 +4935,19 @@ window.MENU_DATA = [
     "image": "assets/1780667144856-ldlro5p.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780707703640-awx9udn__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780707703640-awx9udn__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Toyuq Popkorn",
+      "en": "Popcorn Chicken",
+      "ru": "Куриный попкорн",
+      "ar": "فشار الدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Toyuq Popkorn",
+      "en": "Popcorn Chicken",
+      "ru": "Куриный попкорн",
+      "ar": "فشار الدجاج"
+    }
   },
   {
     "id": 159,
@@ -2882,7 +4959,19 @@ window.MENU_DATA = [
     "image": "assets/1780667029565-e03jt5e.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780707736500-6hhzgw3__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780707736500-6hhzgw3__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Sigara Böreği",
+      "en": "Sigara Böreği",
+      "ru": "Сигара бёрек",
+      "ar": "سيغارا بوريك"
+    },
+    "cardName_i18n": {
+      "az": "Sigara Böreği",
+      "en": "Sigara Böreği",
+      "ru": "Сигара бёрек",
+      "ar": "سيغارا بوريك"
+    }
   },
   {
     "id": 160,
@@ -2894,7 +4983,19 @@ window.MENU_DATA = [
     "image": "assets/1780670845131-tg1qa4i.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780692992559-6rqtc48__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780692992559-6rqtc48__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Toyuq Boul",
+      "en": "Chicken Bowl",
+      "ru": "Боул с курицей",
+      "ar": "بول الدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Toyuq Boul",
+      "en": "Chicken Bowl",
+      "ru": "Боул с курицей",
+      "ar": "بول الدجاج"
+    }
   },
   {
     "id": 161,
@@ -2906,7 +5007,19 @@ window.MENU_DATA = [
     "image": "assets/1780670724624-03ly91m.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780693028310-axgrxtj__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780693028310-axgrxtj__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Can Əti Boul",
+      "en": "Veal Bowl",
+      "ru": "Боул с телятиной",
+      "ar": "بول لحم العجل"
+    },
+    "cardName_i18n": {
+      "az": "Can Əti Boul",
+      "en": "Veal Bowl",
+      "ru": "Боул с телятиной",
+      "ar": "بول لحم العجل"
+    }
   },
   {
     "id": 162,
@@ -2918,7 +5031,19 @@ window.MENU_DATA = [
     "image": "assets/1780670890825-iv4qn54.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780693069772-h405732__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780693069772-h405732__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Vegan Boul",
+      "en": "Vegan Bowl",
+      "ru": "Веган боул",
+      "ar": "بول نباتي"
+    },
+    "cardName_i18n": {
+      "az": "Vegan Boul",
+      "en": "Vegan Bowl",
+      "ru": "Веган боул",
+      "ar": "بول نباتي"
+    }
   },
   {
     "id": 163,
@@ -2930,7 +5055,19 @@ window.MENU_DATA = [
     "image": "assets/1780670940189-lyj4t2h.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780693097337-7wg1g24__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780693097337-7wg1g24__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Hisə Verilmiş Balıq Boul",
+      "en": "Smoked Fish Bowl",
+      "ru": "Боул с копчёной рыбой",
+      "ar": "بول السمك المدخّن"
+    },
+    "cardName_i18n": {
+      "az": "Hisə Verilmiş Balıq Boul",
+      "en": "Smoked Fish Bowl",
+      "ru": "Боул с копчёной рыбой",
+      "ar": "بول السمك المدخّن"
+    }
   },
   {
     "id": 164,
@@ -2942,7 +5079,19 @@ window.MENU_DATA = [
     "image": "assets/1780666524411-gqagyfw.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780693134971-b6zliq6__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780693134971-b6zliq6__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Filadelfiya Roll",
+      "en": "Philadelphia Roll",
+      "ru": "Филадельфия ролл",
+      "ar": "رول فيلادلفيا"
+    },
+    "cardName_i18n": {
+      "az": "Filadelfiya Roll",
+      "en": "Philadelphia Roll",
+      "ru": "Филадельфия ролл",
+      "ar": "رول فيلادلفيا"
+    }
   },
   {
     "id": 165,
@@ -2954,7 +5103,19 @@ window.MENU_DATA = [
     "image": "assets/1780666576830-qfa6mgu.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780693166531-bk90n7t__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780693166531-bk90n7t__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Kaliforniya Roll",
+      "en": "California Roll",
+      "ru": "Калифорния ролл",
+      "ar": "رول كاليفورنيا"
+    },
+    "cardName_i18n": {
+      "az": "Kaliforniya Roll",
+      "en": "California Roll",
+      "ru": "Калифорния ролл",
+      "ar": "رول كاليفورنيا"
+    }
   },
   {
     "id": 166,
@@ -2966,7 +5127,19 @@ window.MENU_DATA = [
     "image": "assets/1780666638789-dtg3zvm.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780762766921-az0cz3m__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780762766921-az0cz3m__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Vegetable Maki",
+      "en": "Vegetable Maki",
+      "ru": "Овощной маки",
+      "ar": "ماكي الخضار"
+    },
+    "cardName_i18n": {
+      "az": "Vegetable Maki",
+      "en": "Vegetable Maki",
+      "ru": "Овощной маки",
+      "ar": "ماكي الخضار"
+    }
   },
   {
     "id": 167,
@@ -2978,7 +5151,19 @@ window.MENU_DATA = [
     "image": "assets/1780666699464-b4z371d.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780693685965-wr92979__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780693685965-wr92979__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Hot Roll",
+      "en": "Hot Roll",
+      "ru": "Горячий ролл",
+      "ar": "رول ساخن"
+    },
+    "cardName_i18n": {
+      "az": "Hot Roll",
+      "en": "Hot Roll",
+      "ru": "Горячий ролл",
+      "ar": "رول ساخن"
+    }
   },
   {
     "id": 168,
@@ -2990,7 +5175,19 @@ window.MENU_DATA = [
     "image": "assets/1780668581586-ozrw4sw.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780707832557-yvzdrvl__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780707832557-yvzdrvl__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Bruschetta Krevetka",
+      "en": "Shrimp Bruschetta",
+      "ru": "Брускетта с креветками",
+      "ar": "بروسكيتا الروبيان"
+    },
+    "cardName_i18n": {
+      "az": "Bruschetta Krevetka",
+      "en": "Shrimp Bruschetta",
+      "ru": "Брускетта с креветками",
+      "ar": "بروسكيتا الروبيان"
+    }
   },
   {
     "id": 169,
@@ -3002,7 +5199,19 @@ window.MENU_DATA = [
     "image": "assets/1780669211613-s3fnzqp.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780707881685-4vouahj__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780707881685-4vouahj__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Bruschetta Qızıl Balıq",
+      "en": "Salmon Bruschetta",
+      "ru": "Брускетта с лососем",
+      "ar": "بروسكيتا السلمون"
+    },
+    "cardName_i18n": {
+      "az": "Bruschetta Qızıl Balıq",
+      "en": "Salmon Bruschetta",
+      "ru": "Брускетта с лососем",
+      "ar": "بروسكيتا السلمون"
+    }
   },
   {
     "id": 170,
@@ -3014,7 +5223,19 @@ window.MENU_DATA = [
     "image": "assets/1780669311813-y0f1kkb.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780708042607-rh8s4yv__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780708042607-rh8s4yv__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Bruschetta Stracciatella",
+      "en": "Stracciatella Bruschetta",
+      "ru": "Брускетта со страчателлой",
+      "ar": "بروسكيتا ستراتشياتيلا"
+    },
+    "cardName_i18n": {
+      "az": "Bruschetta Stracciatella",
+      "en": "Stracciatella Bruschetta",
+      "ru": "Брускетта со страчателлой",
+      "ar": "بروسكيتا ستراتشياتيلا"
+    }
   },
   {
     "id": 171,
@@ -3026,7 +5247,19 @@ window.MENU_DATA = [
     "image": "assets/1780669468799-no6b2ap.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Bruschetta Set",
+      "en": "Bruschetta Set",
+      "ru": "Сет брускетт",
+      "ar": "طقم بروسكيتا"
+    },
+    "cardName_i18n": {
+      "az": "Bruschetta Set",
+      "en": "Bruschetta Set",
+      "ru": "Сет брускетт",
+      "ar": "طقم بروسكيتا"
+    }
   },
   {
     "id": 172,
@@ -3038,7 +5271,19 @@ window.MENU_DATA = [
     "image": "assets/1780669539420-y071oik.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780708276412-rnwwvhk__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780708276412-rnwwvhk__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Klab Sendviç",
+      "en": "Club Sandwich",
+      "ru": "Клаб сэндвич",
+      "ar": "كلوب ساندويتش"
+    },
+    "cardName_i18n": {
+      "az": "Klab Sendviç",
+      "en": "Club Sandwich",
+      "ru": "Клаб сэндвич",
+      "ar": "كلوب ساندويتش"
+    }
   },
   {
     "id": 173,
@@ -3050,7 +5295,19 @@ window.MENU_DATA = [
     "image": "assets/1780669623248-11mwpgd.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780711126166-gat996t__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780711126166-gat996t__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Çiabatta Toyuq",
+      "en": "Chicken Ciabatta",
+      "ru": "Чиабатта с курицей",
+      "ar": "تشاباتا الدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Çiabatta Toyuq",
+      "en": "Chicken Ciabatta",
+      "ru": "Чиабатта с курицей",
+      "ar": "تشاباتا الدجاج"
+    }
   },
   {
     "id": 174,
@@ -3062,7 +5319,19 @@ window.MENU_DATA = [
     "image": "assets/1780669709511-8pe50pq.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780711154861-kzpysdg__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780711154861-kzpysdg__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Çiabatta Ət",
+      "en": "Beef Ciabatta",
+      "ru": "Чиабатта с мясом",
+      "ar": "تشاباتا اللحم"
+    },
+    "cardName_i18n": {
+      "az": "Çiabatta Ət",
+      "en": "Beef Ciabatta",
+      "ru": "Чиабатта с мясом",
+      "ar": "تشاباتا اللحم"
+    }
   },
   {
     "id": 175,
@@ -3074,7 +5343,19 @@ window.MENU_DATA = [
     "image": "assets/1793393158876-4f53njw.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1793393195496-q7208z3.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1793393195496-q7208z3.mp4",
+    "name_i18n": {
+      "az": "Chef’s Special Brisket Sandwich",
+      "en": "Chef's Special Brisket Sandwich",
+      "ru": "Фирменный сэндвич с брискетом",
+      "ar": "ساندويتش البريسكت الخاص بالشيف"
+    },
+    "cardName_i18n": {
+      "az": "Chef’s Special Brisket Sandwich",
+      "en": "Chef's Special Brisket Sandwich",
+      "ru": "Фирменный сэндвич с брискетом",
+      "ar": "ساندويتش البريسكت الخاص بالشيف"
+    }
   },
   {
     "id": 176,
@@ -3086,7 +5367,19 @@ window.MENU_DATA = [
     "image": "assets/1780667481204-rnf338e.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780744734839-n6jg65d__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780744734839-n6jg65d__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Burger Ət",
+      "en": "Beef Burger",
+      "ru": "Бургер с говядиной",
+      "ar": "برغر لحم"
+    },
+    "cardName_i18n": {
+      "az": "Burger Ət",
+      "en": "Beef Burger",
+      "ru": "Бургер с говядиной",
+      "ar": "برغر لحم"
+    }
   },
   {
     "id": 177,
@@ -3098,7 +5391,19 @@ window.MENU_DATA = [
     "image": "assets/1780667597235-8vjcq7t.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780744617602-h3lyobe__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780744617602-h3lyobe__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Kaliforniya Burger",
+      "en": "California Burger",
+      "ru": "Калифорния бургер",
+      "ar": "برغر كاليفورنيا"
+    },
+    "cardName_i18n": {
+      "az": "Kaliforniya Burger",
+      "en": "California Burger",
+      "ru": "Калифорния бургер",
+      "ar": "برغر كاليفورنيا"
+    }
   },
   {
     "id": 178,
@@ -3110,7 +5415,19 @@ window.MENU_DATA = [
     "image": "assets/1780667646771-s6m9l27.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780744668988-zd4wczh__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780744668988-zd4wczh__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Texas Burger",
+      "en": "Texas Burger",
+      "ru": "Техас бургер",
+      "ar": "برغر تكساس"
+    },
+    "cardName_i18n": {
+      "az": "Texas Burger",
+      "en": "Texas Burger",
+      "ru": "Техас бургер",
+      "ar": "برغر تكساس"
+    }
   },
   {
     "id": 179,
@@ -3122,7 +5439,19 @@ window.MENU_DATA = [
     "image": "assets/1780667725772-c6cztb9.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1781002651785-cdjp76x.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1781002651785-cdjp76x.mp4",
+    "name_i18n": {
+      "az": "Krispi Burger",
+      "en": "Crispy Burger",
+      "ru": "Криспи бургер",
+      "ar": "برغر مقرمش"
+    },
+    "cardName_i18n": {
+      "az": "Krispi Burger",
+      "en": "Crispy Burger",
+      "ru": "Криспи бургер",
+      "ar": "برغر مقرمش"
+    }
   },
   {
     "id": 180,
@@ -3134,7 +5463,19 @@ window.MENU_DATA = [
     "image": "assets/1780667797923-3a02gnb.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780708496189-i8av10k__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780708496189-i8av10k__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Meksika Sayağı Toyuq Dürüm",
+      "en": "Mexican Chicken Wrap",
+      "ru": "Дюрюм с курицей по-мексикански",
+      "ar": "لفافة دجاج على الطريقة المكسيكية"
+    },
+    "cardName_i18n": {
+      "az": "Meksika Sayağı Toyuq Dürüm",
+      "en": "Mexican Chicken Wrap",
+      "ru": "Дюрюм с курицей по-мексикански",
+      "ar": "لفافة دجاج على الطريقة المكسيكية"
+    }
   },
   {
     "id": 181,
@@ -3146,7 +5487,19 @@ window.MENU_DATA = [
     "image": "assets/1780667921978-lrq6fs5.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780708550595-2twud35__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780708550595-2twud35__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Meksika Sayağı Ət Dürüm",
+      "en": "Mexican Beef Wrap",
+      "ru": "Дюрюм с мясом по-мексикански",
+      "ar": "لفافة لحم على الطريقة المكسيكية"
+    },
+    "cardName_i18n": {
+      "az": "Meksika Sayağı Ət Dürüm",
+      "en": "Mexican Beef Wrap",
+      "ru": "Дюрюм с мясом по-мексикански",
+      "ar": "لفافة لحم على الطريقة المكسيكية"
+    }
   },
   {
     "id": 182,
@@ -3158,7 +5511,19 @@ window.MENU_DATA = [
     "image": "assets/1780668010929-9siyey7.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780708578020-gc13yln__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780708578020-gc13yln__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Tempura Toyuq Roll",
+      "en": "Tempura Chicken Roll",
+      "ru": "Ролл с курицей темпура",
+      "ar": "رول دجاج تمبورا"
+    },
+    "cardName_i18n": {
+      "az": "Tempura Toyuq Roll",
+      "en": "Tempura Chicken Roll",
+      "ru": "Ролл с курицей темпура",
+      "ar": "رول دجاج تمبورا"
+    }
   },
   {
     "id": 183,
@@ -3170,7 +5535,19 @@ window.MENU_DATA = [
     "image": "assets/1780667964315-qhplffz.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780708602820-d73u864__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780708602820-d73u864__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Sezar Roll",
+      "en": "Caesar Roll",
+      "ru": "Цезарь ролл",
+      "ar": "رول سيزر"
+    },
+    "cardName_i18n": {
+      "az": "Sezar Roll",
+      "en": "Caesar Roll",
+      "ru": "Цезарь ролл",
+      "ar": "رول سيزر"
+    }
   },
   {
     "id": 184,
@@ -3182,7 +5559,19 @@ window.MENU_DATA = [
     "image": "assets/1780671160510-ibnc84d.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709577823-tjkmiay__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709577823-tjkmiay__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Fettuccine Alfredo&Toyuq",
+      "en": "Fettuccine Alfredo & Chicken",
+      "ru": "Феттучини Альфредо с курицей",
+      "ar": "فيتوتشيني ألفريدو بالدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Fettuccine Alfredo&Toyuq",
+      "en": "Fettuccine Alfredo & Chicken",
+      "ru": "Феттучини Альфредо с курицей",
+      "ar": "فيتوتشيني ألفريدو بالدجاج"
+    }
   },
   {
     "id": 185,
@@ -3194,7 +5583,19 @@ window.MENU_DATA = [
     "image": "assets/1780673663094-29ti8li.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709592777-49btvrr__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709592777-49btvrr__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Spagetti Bolonez",
+      "en": "Spaghetti Bolognese",
+      "ru": "Спагетти болоньезе",
+      "ar": "سباغيتي بولونيز"
+    },
+    "cardName_i18n": {
+      "az": "Spagetti Bolonez",
+      "en": "Spaghetti Bolognese",
+      "ru": "Спагетти болоньезе",
+      "ar": "سباغيتي بولونيز"
+    }
   },
   {
     "id": 186,
@@ -3206,7 +5607,19 @@ window.MENU_DATA = [
     "image": "assets/1780673579970-rz97ery.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709601969-eznxfjx__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709601969-eznxfjx__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Penne Arrabbiata",
+      "en": "Penne Arrabbiata",
+      "ru": "Пенне арраббьята",
+      "ar": "بيني أرابياتا"
+    },
+    "cardName_i18n": {
+      "az": "Penne Arrabbiata",
+      "en": "Penne Arrabbiata",
+      "ru": "Пенне арраббьята",
+      "ar": "بيني أرابياتا"
+    }
   },
   {
     "id": 187,
@@ -3218,7 +5631,19 @@ window.MENU_DATA = [
     "image": "assets/1780673622370-tzmnyoc.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780738718855-xnwhfs0__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780738718855-xnwhfs0__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Pesto Penne",
+      "en": "Pesto Penne",
+      "ru": "Пенне песто",
+      "ar": "بيني بيستو"
+    },
+    "cardName_i18n": {
+      "az": "Pesto Penne",
+      "en": "Pesto Penne",
+      "ru": "Пенне песто",
+      "ar": "بيني بيستو"
+    }
   },
   {
     "id": 188,
@@ -3230,7 +5655,19 @@ window.MENU_DATA = [
     "image": "assets/1780673715418-zurfa5w.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709614681-z0441g7__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709614681-z0441g7__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Rigatoni",
+      "en": "Rigatoni",
+      "ru": "Ригатони",
+      "ar": "ريغاتوني"
+    },
+    "cardName_i18n": {
+      "az": "Rigatoni",
+      "en": "Rigatoni",
+      "ru": "Ригатони",
+      "ar": "ريغاتوني"
+    }
   },
   {
     "id": 189,
@@ -3242,7 +5679,19 @@ window.MENU_DATA = [
     "image": "assets/1793393278899-ldcuvxx.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1793393308185-8c9zlia.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1793393308185-8c9zlia.mp4",
+    "name_i18n": {
+      "az": "Linguini & Prawn Bisque",
+      "en": "Linguini & Prawn Bisque",
+      "ru": "Лингвини с биском из креветок",
+      "ar": "لينغويني مع بيسك الروبيان"
+    },
+    "cardName_i18n": {
+      "az": "Linguini & Prawn Bisque",
+      "en": "Linguini & Prawn Bisque",
+      "ru": "Лингвини с биском из креветок",
+      "ar": "لينغويني مع بيسك الروبيان"
+    }
   },
   {
     "id": 190,
@@ -3254,7 +5703,19 @@ window.MENU_DATA = [
     "image": "assets/placeholder.svg",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Yarpaq xəngəli",
+      "en": "Leaf Khingal",
+      "ru": "Хингал (листовой)",
+      "ar": "خينكال الورق"
+    },
+    "cardName_i18n": {
+      "az": "Yarpaq xəngəli",
+      "en": "Leaf Khingal",
+      "ru": "Хингал (листовой)",
+      "ar": "خينكال الورق"
+    }
   },
   {
     "id": 191,
@@ -3266,7 +5727,19 @@ window.MENU_DATA = [
     "image": "assets/placeholder.svg",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Gürcü xəngəli",
+      "en": "Georgian Khinkali",
+      "ru": "Грузинские хинкали",
+      "ar": "خينكالي جورجي"
+    },
+    "cardName_i18n": {
+      "az": "Gürcü xəngəli",
+      "en": "Georgian Khinkali",
+      "ru": "Грузинские хинкали",
+      "ar": "خينكالي جورجي"
+    }
   },
   {
     "id": 192,
@@ -3278,7 +5751,19 @@ window.MENU_DATA = [
     "image": "assets/1780670279564-lx7bfh5.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709058121-yxt8eim__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709058121-yxt8eim__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Margarita Pizza",
+      "en": "Margherita Pizza",
+      "ru": "Пицца Маргарита",
+      "ar": "بيتزا مارغريتا"
+    },
+    "cardName_i18n": {
+      "az": "Margarita Pizza",
+      "en": "Margherita Pizza",
+      "ru": "Пицца Маргарита",
+      "ar": "بيتزا مارغريتا"
+    }
   },
   {
     "id": 193,
@@ -3290,7 +5775,19 @@ window.MENU_DATA = [
     "image": "assets/1780670414404-unjvjyl.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709082935-ikvpgw8__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709082935-ikvpgw8__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "4 Pendir Pizza",
+      "en": "4 Cheese Pizza",
+      "ru": "Пицца 4 сыра",
+      "ar": "بيتزا 4 أجبان"
+    },
+    "cardName_i18n": {
+      "az": "4 Pendir Pizza",
+      "en": "4 Cheese Pizza",
+      "ru": "Пицца 4 сыра",
+      "ar": "بيتزا 4 أجبان"
+    }
   },
   {
     "id": 194,
@@ -3302,7 +5799,19 @@ window.MENU_DATA = [
     "image": "assets/1780670323735-kdgy9pg.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780743164489-g2md4wm__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780743164489-g2md4wm__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Polo Fungi Pizza",
+      "en": "Pollo Funghi Pizza",
+      "ru": "Пицца Полло фунги",
+      "ar": "بيتزا بولو فونغي"
+    },
+    "cardName_i18n": {
+      "az": "Polo Fungi Pizza",
+      "en": "Pollo Funghi Pizza",
+      "ru": "Пицца Полло фунги",
+      "ar": "بيتزا بولو فونغي"
+    }
   },
   {
     "id": 195,
@@ -3314,7 +5823,19 @@ window.MENU_DATA = [
     "image": "assets/1780670503725-zuxgefw.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1781002496743-lm2ys6w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1781002496743-lm2ys6w.mp4",
+    "name_i18n": {
+      "az": "BBQ Pizza",
+      "en": "BBQ Pizza",
+      "ru": "Пицца BBQ",
+      "ar": "بيتزا باربكيو"
+    },
+    "cardName_i18n": {
+      "az": "BBQ Pizza",
+      "en": "BBQ Pizza",
+      "ru": "Пицца BBQ",
+      "ar": "بيتزا باربكيو"
+    }
   },
   {
     "id": 196,
@@ -3326,7 +5847,19 @@ window.MENU_DATA = [
     "image": "assets/1780670194624-hg503sc.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780744119567-bokdw6u__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780744119567-bokdw6u__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Qarışıq Pizza",
+      "en": "Mixed Pizza",
+      "ru": "Пицца ассорти",
+      "ar": "بيتزا مشكّلة"
+    },
+    "cardName_i18n": {
+      "az": "Qarışıq Pizza",
+      "en": "Mixed Pizza",
+      "ru": "Пицца ассорти",
+      "ar": "بيتزا مشكّلة"
+    }
   },
   {
     "id": 197,
@@ -3338,7 +5871,19 @@ window.MENU_DATA = [
     "image": "assets/1780670456589-hg6zd39.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709518640-35l22wh__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709518640-35l22wh__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Pepperoni Pizza",
+      "en": "Pepperoni Pizza",
+      "ru": "Пицца пепперони",
+      "ar": "بيتزا بيبروني"
+    },
+    "cardName_i18n": {
+      "az": "Pepperoni Pizza",
+      "en": "Pepperoni Pizza",
+      "ru": "Пицца пепперони",
+      "ar": "بيتزا بيبروني"
+    }
   },
   {
     "id": 198,
@@ -3350,7 +5895,19 @@ window.MENU_DATA = [
     "image": "assets/1780670529795-1nlh7rf.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709534900-2d5q5i4__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709534900-2d5q5i4__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "New York Pizza",
+      "en": "New York Pizza",
+      "ru": "Пицца Нью-Йорк",
+      "ar": "بيتزا نيويورك"
+    },
+    "cardName_i18n": {
+      "az": "New York Pizza",
+      "en": "New York Pizza",
+      "ru": "Пицца Нью-Йорк",
+      "ar": "بيتزا نيويورك"
+    }
   },
   {
     "id": 199,
@@ -3362,7 +5919,19 @@ window.MENU_DATA = [
     "image": "assets/1780670237616-9e7b32p.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1781002452653-5zr6nz4.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1781002452653-5zr6nz4.mp4",
+    "name_i18n": {
+      "az": "Sezar Pizza",
+      "en": "Caesar Pizza",
+      "ru": "Пицца Цезарь",
+      "ar": "بيتزا سيزر"
+    },
+    "cardName_i18n": {
+      "az": "Sezar Pizza",
+      "en": "Caesar Pizza",
+      "ru": "Пицца Цезарь",
+      "ar": "بيتزا سيزر"
+    }
   },
   {
     "id": 200,
@@ -3374,7 +5943,19 @@ window.MENU_DATA = [
     "image": "assets/1780674286034-b789a8r.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709682342-a26cpso__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709682342-a26cpso__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Langet Toyuq",
+      "en": "Chicken Langet",
+      "ru": "Лангет из курицы",
+      "ar": "لانغيت الدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Langet Toyuq",
+      "en": "Chicken Langet",
+      "ru": "Лангет из курицы",
+      "ar": "لانغيت الدجاج"
+    }
   },
   {
     "id": 201,
@@ -3386,7 +5967,19 @@ window.MENU_DATA = [
     "image": "assets/1780674510462-kf4pmqu.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709697316-h1a8ej7__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709697316-h1a8ej7__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Langet Ət",
+      "en": "Beef Langet",
+      "ru": "Лангет из говядины",
+      "ar": "لانغيت اللحم"
+    },
+    "cardName_i18n": {
+      "az": "Langet Ət",
+      "en": "Beef Langet",
+      "ru": "Лангет из говядины",
+      "ar": "لانغيت اللحم"
+    }
   },
   {
     "id": 202,
@@ -3398,7 +5991,19 @@ window.MENU_DATA = [
     "image": "assets/1780674042169-go194rk.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709715287-9jkx8fo__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709715287-9jkx8fo__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Rizzoto Toyuq",
+      "en": "Chicken Risotto",
+      "ru": "Ризотто с курицей",
+      "ar": "ريزوتو بالدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Rizzoto Toyuq",
+      "en": "Chicken Risotto",
+      "ru": "Ризотто с курицей",
+      "ar": "ريزوتو بالدجاج"
+    }
   },
   {
     "id": 203,
@@ -3410,7 +6015,19 @@ window.MENU_DATA = [
     "image": "assets/1780675107353-7hjs9ss.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709750889-2orllht__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709750889-2orllht__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Toyuq & Limon sous",
+      "en": "Chicken with Lemon Sauce",
+      "ru": "Курица с лимонным соусом",
+      "ar": "دجاج بصلصة الليمون"
+    },
+    "cardName_i18n": {
+      "az": "Toyuq & Limon sous",
+      "en": "Chicken with Lemon Sauce",
+      "ru": "Курица с лимонным соусом",
+      "ar": "دجاج بصلصة الليمون"
+    }
   },
   {
     "id": 204,
@@ -3422,7 +6039,19 @@ window.MENU_DATA = [
     "image": "assets/1780674103938-v25t5po.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709728055-w7d2ep5__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709728055-w7d2ep5__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Rizotto Can Əti",
+      "en": "Veal Risotto",
+      "ru": "Ризотто с телятиной",
+      "ar": "ريزوتو بلحم العجل"
+    },
+    "cardName_i18n": {
+      "az": "Rizotto Can Əti",
+      "en": "Veal Risotto",
+      "ru": "Ризотто с телятиной",
+      "ar": "ريزوتو بلحم العجل"
+    }
   },
   {
     "id": 205,
@@ -3434,7 +6063,19 @@ window.MENU_DATA = [
     "image": "assets/1780675208657-sz0t4a8.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709830944-kbm7m67__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709830944-kbm7m67__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Toyuq Tərəvəz ilə",
+      "en": "Chicken with Vegetables",
+      "ru": "Курица с овощами",
+      "ar": "دجاج بالخضار"
+    },
+    "cardName_i18n": {
+      "az": "Toyuq Tərəvəz ilə",
+      "en": "Chicken with Vegetables",
+      "ru": "Курица с овощами",
+      "ar": "دجاج بالخضار"
+    }
   },
   {
     "id": 206,
@@ -3446,7 +6087,19 @@ window.MENU_DATA = [
     "image": "assets/1780673973563-3usy9ax.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709841238-hj84tig__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709841238-hj84tig__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Frikase Toyuq",
+      "en": "Chicken Fricassee",
+      "ru": "Фрикасе из курицы",
+      "ar": "فريكاسيه الدجاج"
+    },
+    "cardName_i18n": {
+      "az": "Frikase Toyuq",
+      "en": "Chicken Fricassee",
+      "ru": "Фрикасе из курицы",
+      "ar": "فريكاسيه الدجاج"
+    }
   },
   {
     "id": 207,
@@ -3458,7 +6111,19 @@ window.MENU_DATA = [
     "image": "assets/1780673919721-kqgtkfx.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709856541-imzzres__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709856541-imzzres__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Asiya Sayağı Toyuq & Düyü",
+      "en": "Asian-Style Chicken & Rice",
+      "ru": "Курица с рисом по-азиатски",
+      "ar": "دجاج وأرز على الطريقة الآسيوية"
+    },
+    "cardName_i18n": {
+      "az": "Asiya Sayağı Toyuq & Düyü",
+      "en": "Asian-Style Chicken & Rice",
+      "ru": "Курица с рисом по-азиатски",
+      "ar": "دجاج وأرز على الطريقة الآسيوية"
+    }
   },
   {
     "id": 208,
@@ -3470,7 +6135,19 @@ window.MENU_DATA = [
     "image": "assets/1780674566493-z89f8pl.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709870180-8hgsti3__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709870180-8hgsti3__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Can Əti Steyk",
+      "en": "Veal Steak",
+      "ru": "Стейк из телятины",
+      "ar": "ستيك لحم العجل"
+    },
+    "cardName_i18n": {
+      "az": "Can Əti Steyk",
+      "en": "Veal Steak",
+      "ru": "Стейк из телятины",
+      "ar": "ستيك لحم العجل"
+    }
   },
   {
     "id": 209,
@@ -3482,7 +6159,19 @@ window.MENU_DATA = [
     "image": "assets/1780675255047-43s2s6k.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780709892654-nkpeu80__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780709892654-nkpeu80__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Riabey Steyk",
+      "en": "Ribeye Steak",
+      "ru": "Стейк рибай",
+      "ar": "ستيك ريب آي"
+    },
+    "cardName_i18n": {
+      "az": "Riabey Steyk",
+      "en": "Ribeye Steak",
+      "ru": "Стейк рибай",
+      "ar": "ستيك ريب آي"
+    }
   },
   {
     "id": 210,
@@ -3494,7 +6183,19 @@ window.MENU_DATA = [
     "image": "assets/1780675151712-fsh1e6o.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780710088098-pp1jjnv__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780710088098-pp1jjnv__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Toyuq Teryaki",
+      "en": "Chicken Teriyaki",
+      "ru": "Курица терияки",
+      "ar": "دجاج ترياكي"
+    },
+    "cardName_i18n": {
+      "az": "Toyuq Teryaki",
+      "en": "Chicken Teriyaki",
+      "ru": "Курица терияки",
+      "ar": "دجاج ترياكي"
+    }
   },
   {
     "id": 211,
@@ -3506,7 +6207,19 @@ window.MENU_DATA = [
     "image": "assets/1780675052045-ybo6as3.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780710870320-nz42b00__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780710870320-nz42b00__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Qızıl Balıq & Tərəvəz",
+      "en": "Salmon & Vegetables",
+      "ru": "Лосось с овощами",
+      "ar": "سلمون مع الخضار"
+    },
+    "cardName_i18n": {
+      "az": "Qızıl Balıq & Tərəvəz",
+      "en": "Salmon & Vegetables",
+      "ru": "Лосось с овощами",
+      "ar": "سلمون مع الخضار"
+    }
   },
   {
     "id": 212,
@@ -3518,7 +6231,19 @@ window.MENU_DATA = [
     "image": "assets/1780996845694-ihovc0q.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780998948165-62entv2.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780998948165-62entv2.mp4",
+    "name_i18n": {
+      "az": "Şnitsel",
+      "en": "Schnitzel",
+      "ru": "Шницель",
+      "ar": "شنيتزل"
+    },
+    "cardName_i18n": {
+      "az": "Şnitsel",
+      "en": "Schnitzel",
+      "ru": "Шницель",
+      "ar": "شنيتزل"
+    }
   },
   {
     "id": 213,
@@ -3530,7 +6255,19 @@ window.MENU_DATA = [
     "image": "assets/1780674772517-oxzym4u.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780710278738-6kt2fv0__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780710278738-6kt2fv0__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Albalı & Can Əti",
+      "en": "Sour Cherry & Veal",
+      "ru": "Телятина с вишней",
+      "ar": "لحم العجل بالكرز الحامض"
+    },
+    "cardName_i18n": {
+      "az": "Albalı & Can Əti",
+      "en": "Sour Cherry & Veal",
+      "ru": "Телятина с вишней",
+      "ar": "لحم العجل بالكرز الحامض"
+    }
   },
   {
     "id": 214,
@@ -3542,7 +6279,19 @@ window.MENU_DATA = [
     "image": "assets/1780675295444-dgpfcxn.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1781004219042-5ool2ln.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1781004219042-5ool2ln.mp4",
+    "name_i18n": {
+      "az": "Çoban Qovurma",
+      "en": "Shepherd's Qovurma",
+      "ru": "Чобан говурма",
+      "ar": "قورمة الراعي"
+    },
+    "cardName_i18n": {
+      "az": "Çoban Qovurma",
+      "en": "Shepherd's Qovurma",
+      "ru": "Чобан говурма",
+      "ar": "قورمة الراعي"
+    }
   },
   {
     "id": 215,
@@ -3554,7 +6303,19 @@ window.MENU_DATA = [
     "image": "assets/1780674627902-dfzf0p9.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1780710328818-c6xn9x3__opt-video-640w.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1780710328818-c6xn9x3__opt-video-640w.mp4",
+    "name_i18n": {
+      "az": "Can Əti Lokum",
+      "en": "Veal Lokum",
+      "ru": "Телятина локум",
+      "ar": "لوكوم لحم العجل"
+    },
+    "cardName_i18n": {
+      "az": "Can Əti Lokum",
+      "en": "Veal Lokum",
+      "ru": "Телятина локум",
+      "ar": "لوكوم لحم العجل"
+    }
   },
   {
     "id": 216,
@@ -3566,7 +6327,19 @@ window.MENU_DATA = [
     "image": "assets/1793392796880-dhforhl.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1793392824262-e1eqo9p.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1793392824262-e1eqo9p.mp4",
+    "name_i18n": {
+      "az": "Yarpaq dolması",
+      "en": "Grape Leaf Dolma",
+      "ru": "Долма в виноградных листьях",
+      "ar": "دولمة ورق العنب"
+    },
+    "cardName_i18n": {
+      "az": "Yarpaq dolması",
+      "en": "Grape Leaf Dolma",
+      "ru": "Долма в виноградных листьях",
+      "ar": "دولمة ورق العنب"
+    }
   },
   {
     "id": 217,
@@ -3578,7 +6351,19 @@ window.MENU_DATA = [
     "image": "assets/1793393065269-ho422yl.webp",
     "description": "",
     "ingredients": [],
-    "video": "https://menu.mmg.az/metropol/uploads/1793393237079-k0y23vc.mp4"
+    "video": "https://menu.mmg.az/metropol/uploads/1793393237079-k0y23vc.mp4",
+    "name_i18n": {
+      "az": "Beef Brisket à la Demi-Glace with Creamy Orzo",
+      "en": "Beef Brisket à la Demi-Glace with Creamy Orzo",
+      "ru": "Брискет с соусом демиглас и сливочным орзо",
+      "ar": "بريسكت لحم بصلصة الديمي غلاس مع أورزو كريمي"
+    },
+    "cardName_i18n": {
+      "az": "Beef Brisket à la Demi-Glace with Creamy Orzo",
+      "en": "Beef Brisket à la Demi-Glace with Creamy Orzo",
+      "ru": "Брискет с соусом демиглас и сливочным орзо",
+      "ar": "بريسكت لحم بصلصة الديمي غلاس مع أورزو كريمي"
+    }
   },
   {
     "id": 218,
@@ -3596,6 +6381,18 @@ window.MENU_DATA = [
       "en": "Slow-cooked piti with lamb, chickpeas and herbs, served with its broth.",
       "ru": "Пити, томлённый с бараниной, нутом и зеленью, подаётся с бульоном.",
       "ar": "بيتي مطهو ببطء مع لحم الضأن والحمص والأعشاب، يُقدَّم مع مرقه."
+    },
+    "name_i18n": {
+      "az": "Piti",
+      "en": "Piti",
+      "ru": "Пити",
+      "ar": "بيتي"
+    },
+    "cardName_i18n": {
+      "az": "Piti",
+      "en": "Piti",
+      "ru": "Пити",
+      "ar": "بيتي"
     }
   },
   {
@@ -3608,7 +6405,19 @@ window.MENU_DATA = [
     "image": "assets/1780675802823-dcq755q.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Kartof Fri",
+      "en": "French Fries",
+      "ru": "Картофель фри",
+      "ar": "بطاطس مقلية"
+    },
+    "cardName_i18n": {
+      "az": "Kartof Fri",
+      "en": "French Fries",
+      "ru": "Картофель фри",
+      "ar": "بطاطس مقلية"
+    }
   },
   {
     "id": 220,
@@ -3620,7 +6429,19 @@ window.MENU_DATA = [
     "image": "assets/1780675755484-slmg5db.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Ev Sayağı Kartof",
+      "en": "Homestyle Potatoes",
+      "ru": "Картофель по-домашнему",
+      "ar": "بطاطس على الطريقة المنزلية"
+    },
+    "cardName_i18n": {
+      "az": "Ev Sayağı Kartof",
+      "en": "Homestyle Potatoes",
+      "ru": "Картофель по-домашнему",
+      "ar": "بطاطس على الطريقة المنزلية"
+    }
   },
   {
     "id": 221,
@@ -3632,7 +6453,19 @@ window.MENU_DATA = [
     "image": "assets/1780675874630-0hnmqrj.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Qrildə Tərəvəz",
+      "en": "Grilled Vegetables",
+      "ru": "Овощи на гриле",
+      "ar": "خضار مشوية"
+    },
+    "cardName_i18n": {
+      "az": "Qrildə Tərəvəz",
+      "en": "Grilled Vegetables",
+      "ru": "Овощи на гриле",
+      "ar": "خضار مشوية"
+    }
   },
   {
     "id": 222,
@@ -3644,7 +6477,19 @@ window.MENU_DATA = [
     "image": "assets/1780675909633-fnfqexe.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Sadə Düyü",
+      "en": "Plain Rice",
+      "ru": "Отварной рис",
+      "ar": "أرز أبيض"
+    },
+    "cardName_i18n": {
+      "az": "Sadə Düyü",
+      "en": "Plain Rice",
+      "ru": "Отварной рис",
+      "ar": "أرز أبيض"
+    }
   },
   {
     "id": 223,
@@ -3656,7 +6501,19 @@ window.MENU_DATA = [
     "image": "assets/1780675840346-8rj7dst.webp",
     "description": "",
     "ingredients": [],
-    "video": ""
+    "video": "",
+    "name_i18n": {
+      "az": "Püre",
+      "en": "Mashed Potatoes",
+      "ru": "Картофельное пюре",
+      "ar": "بطاطس مهروسة"
+    },
+    "cardName_i18n": {
+      "az": "Püre",
+      "en": "Mashed Potatoes",
+      "ru": "Картофельное пюре",
+      "ar": "بطاطس مهروسة"
+    }
   },
   {
     "id": 224,
@@ -3674,6 +6531,18 @@ window.MENU_DATA = [
       "en": "Premium WTO tobacco made from original cigar leaves, in a ceramic bowl.",
       "ru": "Премиальный табак WTO из оригинальных сигарных листьев, в керамической чаше.",
       "ar": "تبغ WTO الفاخر من أوراق السيجار الأصلية، في رأس خزفي."
+    },
+    "name_i18n": {
+      "az": "WTO KERAMIKA",
+      "en": "WTO Ceramic",
+      "ru": "WTO керамика",
+      "ar": "WTO خزفي"
+    },
+    "cardName_i18n": {
+      "az": "WTO KERAMIKA",
+      "en": "WTO Ceramic",
+      "ru": "WTO керамика",
+      "ar": "WTO خزفي"
     }
   },
   {
@@ -3692,6 +6561,18 @@ window.MENU_DATA = [
       "en": "Premium Tangiers tobacco in a ceramic bowl. 4 flavours: Cashmere, Tropical, Citrus, Berry.",
       "ru": "Премиальный табак Tangiers в керамической чаше. 4 вкуса: кашмир, тропик, цитрус, ягоды.",
       "ar": "تبغ تانجيرز الفاخر في رأس خزفي. 4 نكهات: كشمير، استوائي، حمضيات، توت."
+    },
+    "name_i18n": {
+      "az": "TANGIERS KERAMIKA",
+      "en": "Tangiers Ceramic",
+      "ru": "Tangiers керамика",
+      "ar": "تانجيرز خزفي"
+    },
+    "cardName_i18n": {
+      "az": "TANGIERS KERAMIKA",
+      "en": "Tangiers Ceramic",
+      "ru": "Tangiers керамика",
+      "ar": "تانجيرز خزفي"
     }
   },
   {
@@ -3710,6 +6591,18 @@ window.MENU_DATA = [
       "en": "Hookah with a double fresh pineapple bowl and an intense fruity aroma.",
       "ru": "Кальян на двойном свежем ананасе с насыщенным фруктовым ароматом.",
       "ar": "شيشة برأس أناناس طازج مزدوج ورائحة فاكهية قوية."
+    },
+    "name_i18n": {
+      "az": "Double Ananas",
+      "en": "Double Pineapple",
+      "ru": "Двойной ананас",
+      "ar": "أناناس مزدوج"
+    },
+    "cardName_i18n": {
+      "az": "Double Ananas",
+      "en": "Double Pineapple",
+      "ru": "Двойной ананас",
+      "ar": "أناناس مزدوج"
     }
   },
   {
@@ -3728,6 +6621,18 @@ window.MENU_DATA = [
       "en": "Hookah with a whole fresh pineapple bowl and a unique fruity aroma.",
       "ru": "Кальян на цельном свежем ананасе с уникальным фруктовым ароматом.",
       "ar": "شيشة برأس أناناس طازج كامل ورائحة فاكهية فريدة."
+    },
+    "name_i18n": {
+      "az": "Ananas",
+      "en": "Pineapple",
+      "ru": "Ананас",
+      "ar": "أناناس"
+    },
+    "cardName_i18n": {
+      "az": "Ananas",
+      "en": "Pineapple",
+      "ru": "Ананас",
+      "ar": "أناناس"
     }
   },
   {
@@ -3746,6 +6651,18 @@ window.MENU_DATA = [
       "en": "Hookah with a whole fresh grapefruit bowl and a light citrus aroma.",
       "ru": "Кальян на цельном свежем грейпфруте с лёгким цитрусовым ароматом.",
       "ar": "شيشة برأس جريب فروت طازج كامل ورائحة حمضيات خفيفة."
+    },
+    "name_i18n": {
+      "az": "Qreypfrut",
+      "en": "Grapefruit",
+      "ru": "Грейпфрут",
+      "ar": "جريب فروت"
+    },
+    "cardName_i18n": {
+      "az": "Qreypfrut",
+      "en": "Grapefruit",
+      "ru": "Грейпфрут",
+      "ar": "جريب فروت"
     }
   },
   {
@@ -3764,6 +6681,18 @@ window.MENU_DATA = [
       "en": "Hookah with a classic ceramic bowl, prepared the traditional way.",
       "ru": "Кальян с классической керамической чашей, приготовленный традиционным способом.",
       "ar": "شيشة برأس خزفي كلاسيكي، محضّرة بالطريقة التقليدية."
+    },
+    "name_i18n": {
+      "az": "Keramika",
+      "en": "Ceramic",
+      "ru": "Керамика",
+      "ar": "خزفي"
+    },
+    "cardName_i18n": {
+      "az": "Keramika",
+      "en": "Ceramic",
+      "ru": "Керамика",
+      "ar": "خزفي"
     }
   }
 ];

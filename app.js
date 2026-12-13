@@ -45,6 +45,11 @@
   const countOf = c => products.filter(p=>p.category===c).length;
   const money = value => Number(value).toFixed(2) + ' ₼';
   const ingOf = p => (p.ingredients_i18n&&p.ingredients_i18n[language])||p.ingredients;
+  const pick = (obj,fb) => (obj&&obj[language])||fb;
+  const nameOf = p => pick(p.name_i18n,p.name);
+  const cardOf = p => pick(p.cardName_i18n,p.cardName);
+  const subOf = p => pick(p.subtitle_i18n,p.subtitle);
+  const catOf = c => (language!=='az'&&config.categoryNames&&config.categoryNames[c]&&config.categoryNames[c][language])||c;
   const descOf = p => (p.description_i18n&&p.description_i18n[language])||p.description;
   const slug = category => 'category-' + categories.indexOf(category);
   function renderHubs() {
@@ -53,23 +58,23 @@
   }
   function renderCategories() {
     $('#category-picker').hidden = !chosenGroup;
-    $('#category-picker').innerHTML = categories.filter(c=>groupOf(c)===chosenGroup).map(c=>`<button data-category="${esc(c)}">${esc(c)}</button>`).join('');
-    $('#sticky-categories').innerHTML = categories.map(c=>`<button data-category="${esc(c)}" class="${c===activeCategory?'active':''}"><img src="${(products.find(p=>p.category===c)||{}).image||'assets/placeholder.svg'}" alt="">${esc(c)}</button>`).join('');
+    $('#category-picker').innerHTML = categories.filter(c=>groupOf(c)===chosenGroup).map(c=>`<button data-category="${esc(c)}">${esc(catOf(c))}</button>`).join('');
+    $('#sticky-categories').innerHTML = categories.map(c=>`<button data-category="${esc(c)}" class="${c===activeCategory?'active':''}"><img src="${(products.find(p=>p.category===c)||{}).image||'assets/placeholder.svg'}" alt="">${esc(catOf(c))}</button>`).join('');
   }
   function renderProducts() {
-    $('#dish-grid').innerHTML = categories.map(c=>`<div class="section-divider" id="${slug(c)}" data-section="${esc(c)}"><h2>${esc(c)}</h2></div>` + products.filter(p=>p.category===c).map(p=>`<button class="dish" data-product="${p.id}" aria-label="${esc(p.name)}, ${money(p.price)}"><img src="${p.image}" alt="${esc(p.name)}" loading="lazy" decoding="async"><span class="dish-copy"><h3>${esc(p.cardName)}</h3>${p.subtitle?`<span class="dish-subtitle">${esc(p.subtitle)}</span>`:''}<span class="dish-price" style="display:block">${money(p.price)}</span></span></button>`).join('')).join('');
+    $('#dish-grid').innerHTML = categories.map(c=>`<div class="section-divider" id="${slug(c)}" data-section="${esc(c)}"><h2>${esc(catOf(c))}</h2></div>` + products.filter(p=>p.category===c).map(p=>`<button class="dish" data-product="${p.id}" aria-label="${esc(nameOf(p))}, ${money(p.price)}"><img src="${p.image}" alt="${esc(nameOf(p))}" loading="lazy" decoding="async"><span class="dish-copy"><h3>${esc(cardOf(p))}</h3>${p.subtitle?`<span class="dish-subtitle">${esc(subOf(p))}</span>`:''}<span class="dish-price" style="display:block">${money(p.price)}</span></span></button>`).join('')).join('');
   }
   function renderSidebar() {
     const side=$('#wide-sidebar'); if(!side) return;
     const logo=$('.hero-logo img');
-    side.innerHTML=`${logo?`<img class="side-logo" src="${logo.getAttribute('src')}" alt="${esc(logo.alt)}">`:''}<div class="side-actions"><button data-action="wifi" aria-label="Wi-Fi">${icon('wifi')}</button><button data-action="language" aria-label="${t('language')}">${icon('globe')}</button><button data-action="location" aria-label="${t('location')}">${icon('pin')}</button><a href="tel:${config.phone}" aria-label="${t('call')}">${icon('phone')}</a></div><button class="side-search" data-action="search">${icon('search')}<span>${t('searchPlaceholder')}</span></button><div class="side-groups">${hubs.map(h=>`<button data-side-group="${h.key}" class="${sideGroup===h.key?'active':''}">${t(h.key)}</button>`).join('')}</div><nav class="side-categories" aria-label="${t('menu')}">${categories.filter(c=>groupOf(c)===sideGroup).map(c=>`<button data-category="${esc(c)}" class="${c===activeCategory?'active':''}"><span>${esc(c)}</span><span>${countOf(c)}</span></button>`).join('')}</nav>`;
+    side.innerHTML=`${logo?`<img class="side-logo" src="${logo.getAttribute('src')}" alt="${esc(logo.alt)}">`:''}<div class="side-actions"><button data-action="wifi" aria-label="Wi-Fi">${icon('wifi')}</button><button data-action="language" aria-label="${t('language')}">${icon('globe')}</button><button data-action="location" aria-label="${t('location')}">${icon('pin')}</button><a href="tel:${config.phone}" aria-label="${t('call')}">${icon('phone')}</a></div><button class="side-search" data-action="search">${icon('search')}<span>${t('searchPlaceholder')}</span></button><div class="side-groups">${hubs.map(h=>`<button data-side-group="${h.key}" class="${sideGroup===h.key?'active':''}">${t(h.key)}</button>`).join('')}</div><nav class="side-categories" aria-label="${t('menu')}">${categories.filter(c=>groupOf(c)===sideGroup).map(c=>`<button data-category="${esc(c)}" class="${c===activeCategory?'active':''}"><span>${esc(catOf(c))}</span><span>${countOf(c)}</span></button>`).join('')}</nav>`;
   }
   function setLanguage(code) {
     language=code; try{localStorage.setItem('metropol-language',code)}catch(_){}
     document.documentElement.lang=code;
     document.documentElement.dir=code==='ar'?'rtl':'ltr';
     document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));
-    renderHubs(); renderCategories(); renderSidebar();
+    renderHubs(); renderCategories(); renderSidebar(); renderProducts();
   }
   function chooseGroup(group) {
     chosenGroup=group;renderHubs();renderCategories();
@@ -100,8 +105,8 @@
   const normalize = text => text.toLocaleLowerCase('az').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/ə/g,'e');
   function search(query) {
     const q=normalize(query.trim());
-    const found=products.filter(p=>normalize(p.name+' '+p.category).includes(q));
-    $('#search-results').innerHTML=found.length?found.map(p=>`<button class="search-result" data-product="${p.id}"><img src="${p.image}" alt="" loading="lazy"><span>${esc(p.name)}<strong>${money(p.price)}</strong></span></button>`).join(''):`<p>${t('empty')}</p>`;
+    const found=products.filter(p=>normalize(p.name+' '+Object.values(p.name_i18n||{}).join(' ')+' '+p.category+' '+catOf(p.category)).includes(q));
+    $('#search-results').innerHTML=found.length?found.map(p=>`<button class="search-result" data-product="${p.id}"><img src="${p.image}" alt="" loading="lazy"><span>${esc(nameOf(p))}<strong>${money(p.price)}</strong></span></button>`).join(''):`<p>${t('empty')}</p>`;
   }
   function closeDialog(dialog) {
     dialog.querySelectorAll('video').forEach(v=>v.pause());
@@ -115,7 +120,7 @@
     if(d.open)d.querySelectorAll('video').forEach(v=>v.pause());
     opener=document.activeElement;
     const hasExtra=p.video||p.ingredients.length;
-    $('#product-content').innerHTML=`<div class="product-media"><img src="${p.image}" alt="${esc(p.name)}">${p.video?`<video src="${esc(p.video)}" poster="${p.image}" muted playsinline loop preload="metadata" hidden aria-label="${esc(p.name)} videosu"></video><div class="swipe-hint" aria-hidden="true">${icon('chevron')}</div><button class="media-play" data-toggle-ingredients aria-expanded="false">${icon('play')}<span>${t('viewIngredients')}</span></button>`:''}</div><button class="product-close" data-close aria-label="${t('close')}"><span class="icon-back">${icon('back')}</span><span class="icon-close">${icon('close')}</span></button><div class="product-sheet"><div class="sheet-handle"></div>${hasExtra?`<button class="ingredients-toggle" data-toggle-ingredients aria-expanded="false">${t('viewIngredients')}${icon('chevron')}</button>`:''}<div class="product-category">${esc(p.category)}</div><div class="product-card"><h2>${esc(p.name)}</h2><strong class="price-pill">${money(p.price)}</strong></div>${p.ingredients.length?`<div class="ingredients-panel" hidden><h3 class="related-title">${t('ingredients')}</h3><ul class="ingredient-list">${ingOf(p).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${p.description?`<p class="product-description">${esc(descOf(p))}</p>`:''}${related.length?`<div class="related-block"><h3 class="related-title">${t('related')}</h3><div class="related-list">${related.map(x=>`<button class="related-item" data-product="${x.id}"><img src="${x.image}" alt="" loading="lazy">${esc(x.name)}<strong>${money(x.price)}</strong></button>`).join('')}</div></div>`:''}<a class="sheet-call" href="tel:${config.phone}">${t('call')}</a><div class="product-meta"><span class="kcal">${icon('flame')}${p.kcal?`${esc(p.kcal)} ${t('kcal')}`:'—'}</span><button class="complaint" data-action="complaint">${icon('flag')}${t('complaint')}</button></div></div>`;
+    $('#product-content').innerHTML=`<div class="product-media"><img src="${p.image}" alt="${esc(nameOf(p))}">${p.video?`<video src="${esc(p.video)}" poster="${p.image}" muted playsinline loop preload="metadata" hidden aria-label="${esc(nameOf(p))} videosu"></video><div class="swipe-hint" aria-hidden="true">${icon('chevron')}</div><button class="media-play" data-toggle-ingredients aria-expanded="false">${icon('play')}<span>${t('viewIngredients')}</span></button>`:''}</div><button class="product-close" data-close aria-label="${t('close')}"><span class="icon-back">${icon('back')}</span><span class="icon-close">${icon('close')}</span></button><div class="product-sheet"><div class="sheet-handle"></div>${hasExtra?`<button class="ingredients-toggle" data-toggle-ingredients aria-expanded="false">${t('viewIngredients')}${icon('chevron')}</button>`:''}<div class="product-category">${esc(catOf(p.category))}</div><div class="product-card"><h2>${esc(nameOf(p))}</h2><strong class="price-pill">${money(p.price)}</strong></div>${p.ingredients.length?`<div class="ingredients-panel" hidden><h3 class="related-title">${t('ingredients')}</h3><ul class="ingredient-list">${ingOf(p).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${p.description?`<p class="product-description">${esc(descOf(p))}</p>`:''}${related.length?`<div class="related-block"><h3 class="related-title">${t('related')}</h3><div class="related-list">${related.map(x=>`<button class="related-item" data-product="${x.id}"><img src="${x.image}" alt="" loading="lazy">${esc(nameOf(x))}<strong>${money(x.price)}</strong></button>`).join('')}</div></div>`:''}<a class="sheet-call" href="tel:${config.phone}">${t('call')}</a><div class="product-meta"><span class="kcal">${icon('flame')}${p.kcal?`${esc(p.kcal)} ${t('kcal')}`:'—'}</span><button class="complaint" data-action="complaint">${icon('flag')}${t('complaint')}</button></div></div>`;
     d.classList.remove('video-mode');
     if(!d.open)d.showModal();d.scrollTop=0;document.body.classList.add('modal-open');
     history.replaceState(null,'','#product-'+p.id);
