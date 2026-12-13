@@ -58,7 +58,7 @@ window.MENU_DATA = [
     "category": "SALATLAR",
     "subtitle": "300 qr",
     "price": 9.9,
-    "image": "assets/tuna-salad.jpg",
+    "image": "assets/tuna-salad.jpg?v=2",
     "description": "",
     "ingredients": [
       "Konservləşdirilmiş tuna balığı",
