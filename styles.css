@@ -4,26 +4,68 @@
 
 .hero h1.hero-logo{margin:0 auto 16px;width:190px;line-height:0}.hero-logo img{width:100%;height:auto;display:block;border-radius:18px;background:#fff;box-shadow:0 6px 20px #0006}
 .hero{margin-bottom:24px}
-/* Desktop layout */
+/* Product page (as in the original) */
+.icon-close{display:none}
+.product-close{left:max(16px,calc((100vw - 416px)/2));right:auto;background:#000c;border-color:#ffffff1f}
+.product-category{display:none}
+.ingredients-toggle{display:flex;align-items:center;justify-content:center;gap:8px;margin:-6px auto 18px;padding:4px 10px;font-size:14px;letter-spacing:.14em;color:var(--gold-light)}
+.ingredients-toggle svg{width:17px;height:17px;transition:transform .2s}
+.ingredients-toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+.product-card{border:1px solid #ffffff1c;border-radius:20px;padding:20px 22px;background:#0a0a09}
+.product-card h2{margin:0;font-size:27px;line-height:1.25;font-weight:400;color:#f1e6c8}
+.price-pill{display:inline-block;margin-top:14px;padding:8px 16px;border:1px solid #d1b45266;border-radius:22px;background:#d1b45212;color:var(--gold-light);font-size:15px;font-weight:700}
+.ingredients-panel .related-title{margin-top:22px}
+.product-sheet .product-description{margin:20px 0 0;font-size:15px;line-height:1.75;color:#b9b4a5}
+.product-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;padding-top:18px;border-top:1px solid #ffffff14}
+.kcal{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid #ffffff1c;border-radius:10px;font-size:13px;color:#ddd8c8}
+.kcal svg,.complaint svg{width:16px;height:16px}
+.kcal svg{color:var(--gold)}
+.complaint{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border:1px solid #d0505a;border-radius:22px;background:#8e1f27;color:#fff;font-size:13px;font-weight:600}
+.product-media>video[hidden]{display:none}
+.wide-sidebar{display:none}
+/* Desktop layout (as in the original: left sidebar + card grid) */
 @media(min-width:1024px){
-.shell{width:min(100%,1180px);padding:32px 28px 110px}
-.hero{padding:30px 28px 24px}
-.hero h1.hero-logo{width:230px}
-.quick-actions{max-width:460px;margin:0 auto}
-.menu-panel{margin:0;padding:24px 28px 32px}
-.hubs{max-width:520px;margin:0 auto 32px}
-.category-picker{justify-content:center}
-.dish-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.dish h3{font-size:16px}.dish-price{font-size:15px}
-.sticky-categories{width:min(calc(100% - 54px),1124px)}
-.bottom-nav{width:min(100%,640px);border:1px solid #a8923d5f;border-bottom:0;border-radius:22px 22px 0 0}
-.back-top{right:max(24px,calc((100vw - 1180px)/2 + 24px))}
-.product-dialog{width:min(calc(100% - 64px),1040px);height:min(88dvh,680px);max-height:88dvh;margin:auto;border:1px solid var(--border);border-radius:28px;overflow:hidden}
-#product-content{display:grid;grid-template-columns:1.05fr 1fr;height:100%}
+.wide-sidebar{display:flex;flex-direction:column;gap:14px;position:fixed;inset:0 auto 0 0;width:312px;padding:24px 18px 30px;border-right:1px solid var(--border);background:#0b0b0a;overflow-y:auto;z-index:15;scrollbar-width:thin}
+.side-logo{display:block;width:190px;margin:0 auto 6px;border-radius:16px;background:#fff}
+.side-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.side-actions>*{display:grid;place-items:center;height:46px;padding:0;border:1px solid #d1b45250;border-radius:12px;background:#ffffff09;color:var(--gold)}
+.side-actions svg{width:21px;height:21px}
+.side-search{display:flex;align-items:center;gap:10px;width:100%;padding:12px 14px;border:1px solid #d1b45270;border-radius:12px;background:#080807;color:#8f8a76;font-size:13px;text-align:left}
+.side-search svg{width:18px;height:18px;color:var(--gold)}
+.side-groups{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.side-groups button{padding:8px 12px;border:1px solid transparent;border-radius:20px;font-size:12px;font-weight:600;color:var(--gold-light)}
+.side-groups button.active{background:#b3973324;border-color:#d1b45280}
+.side-categories{display:flex;flex-direction:column;gap:3px}
+.side-categories button{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border:1px solid transparent;border-radius:12px;font-size:12px;font-weight:600;letter-spacing:.03em;color:#e8e2cc;text-align:left}
+.side-categories button span:last-child{color:#8f8a76;font-size:11px}
+.side-categories button:hover{background:#ffffff08}
+.side-categories button.active{background:#b3973324;border-color:#d1b45280;color:var(--gold-light)}
+.shell{width:auto;margin:0 0 0 312px;padding:28px 36px 60px}
+.hero,.menu-title,.hubs,.category-picker,.sticky-categories,.bottom-nav{display:none!important}
+.menu-panel{margin:0;padding:0;border:0;background:none;box-shadow:none}
+.service{margin-bottom:10px}
+.dish-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}
+.dish h3{font-size:15px}.dish-price{font-size:14px}
+.back-top{bottom:28px;right:28px}
+.product-dialog{width:min(calc(100% - 96px),1100px);height:min(86dvh,720px);max-height:86dvh;margin:auto;border:1px solid var(--border);border-radius:28px;overflow:hidden}
+#product-content{display:grid;grid-template-columns:1.1fr 1fr;height:100%}
 .product-media{height:100%}
-.product-close{position:absolute;right:16px;top:16px}
-.product-sheet{margin-top:0;border:0;border-left:1px solid var(--border);border-radius:0;min-height:0;overflow-y:auto;padding:36px 32px}
+.product-close{position:absolute;left:auto;right:18px;top:18px;width:38px;height:38px;background:#111c}
+.icon-back{display:none}.icon-close{display:block}
+.product-sheet{margin-top:0;border:0;border-radius:0;min-height:0;overflow-y:auto;padding:40px 34px 32px;background:#0b0b0a}
 .sheet-handle{display:none}
-.product-heading h2{font-size:30px}
+.product-category{display:block;font-size:11px;letter-spacing:.16em;color:var(--gold);margin-bottom:12px;padding-right:44px}
+.ingredients-toggle{order:5;margin:0 0 18px;padding:0;justify-content:flex-start}
+.product-sheet{display:flex;flex-direction:column}
+.product-sheet>.ingredients-toggle{order:3}
+.product-sheet>.product-category{order:1}
+.product-sheet>.product-card{order:2}
+.product-sheet>.ingredients-panel{order:4}
+.product-sheet>.product-description{order:5}
+.product-sheet>.product-meta{order:6}
+.product-card{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;border:0;padding:0 0 20px;margin-bottom:18px;border-bottom:1px solid #ffffff14;border-radius:0;background:none}
+.product-card h2{font-size:30px}
+.price-pill{margin-top:4px;white-space:nowrap;font-size:13px;padding:7px 13px}
+.product-meta{border-top:0;margin-top:auto;justify-content:space-between}
+.complaint{background:none;border:0;padding:0;color:#9c9680;font-weight:500;font-size:12px}
 }
-@media(min-width:1280px){.dish-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
