@@ -371,3 +371,7 @@ html{color-scheme:light}
 .ml-r i{background:linear-gradient(270deg,#ffffffcc,#ffffff55)}
 .ml i:after{background:#c0392b}
 .ml-pt{background:#fffffff0;border:0;color:#1d1a17}
+/* Demo version badge */
+.demo-badge{display:inline-block;padding:3px 9px;border-radius:20px;background:#c0392b;color:#fff;font:700 9px/1.3 Arial,Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.hero-logo .demo-badge{display:block;width:max-content;margin-top:2px}
+@media(min-width:1024px){.wide-sidebar>.demo-badge{align-self:center;margin:-8px 0 4px}}

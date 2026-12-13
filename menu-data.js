@@ -1,7 +1,7 @@
 window.MENU_CONFIG = {
   "name": "NarHub",
   "phone": "+994555551991",
-  "address": "İnşaatçılar filialı: A. Şərifzadə 75A · Həzi Aslanov filialı: M. Hadi 23/24 · Çatdırılma: *4939",
+  "address": "İnşaatçılar filialı: A. Şərifzadə 75A · Həzi Aslanov filialı: M. Hadi 23/24",
   "servicePercent": 10,
   "mapUrl": "https://www.google.com/maps/search/?api=1&query=%C5%9Eanl%C4%B1urfa%20Restaurant%2C%20M.%20Hadi%2023/24%2C%20Bak%C4%B1",
   "loyaltyUrl": "",
