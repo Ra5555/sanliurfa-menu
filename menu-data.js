@@ -697,7 +697,10 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777721021830-4wtdaup.webp",
     "description": "Verbena və təzə limonun incə aroması hər qurtuma sakitlik və təravət bəxş edir. Gün boyu enerji verən, aromatik və həssas dad.",
-    "ingredients": [],
+    "ingredients": [
+      "Limon",
+      "Verbena"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287164822-8t1130q__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Verbena və təzə limonun incə aroması hər qurtuma sakitlik və təravət bəxş edir. Gün boyu enerji verən, aromatik və həssas dad.",
@@ -716,7 +719,29 @@ window.MENU_DATA = [
       "en": "Verveine (Ronnefeldt)",
       "ru": "Вербена (Ronnefeldt)",
       "ar": "رعي الحمام (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Lemon",
+        "Verbena"
+      ],
+      "ru": [
+        "Лимон",
+        "Вербена"
+      ],
+      "ar": [
+        "ليمون",
+        "رعي الحمام"
+      ]
+    },
+    "labels": [
+      {
+        "y": 24
+      },
+      {
+        "y": 47
+      }
+    ]
   },
   {
     "id": 18,
@@ -727,7 +752,13 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754588014-5l5tf62.webp",
     "description": "Ananas parçaları, itburnu qabığı və limon otunun enerjili harmoniyası… \nYüngül ədviyyə notları, çiyələk və gülqənd çiçəkləri ilə zənginləşən bu xüsusi qarışım həm təravət verir, həm də gün boyu dinamika qazandırır. Meyvəli, ətirli və motivasiya dolu seçim.",
-    "ingredients": [],
+    "ingredients": [
+      "Gül qönçəsi",
+      "Çiyələk",
+      "Limon otu",
+      "İtburnu",
+      "Ananas"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287072999-z9zm6kb__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Ananas parçaları, itburnu qabığı və limon otunun enerjili harmoniyası… \nYüngül ədviyyə notları, çiyələk və gülqənd çiçəkləri ilə zənginləşən bu xüsusi qarışım həm təravət verir, həm də gün boyu dinamika qazandırır. Meyvəli, ətirli və motivasiya dolu seçim.",
@@ -746,7 +777,47 @@ window.MENU_DATA = [
       "en": "Sport Cup (Ronnefeldt)",
       "ru": "Sport Cup (Ronnefeldt)",
       "ar": "سبورت كب (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Rosebuds",
+        "Strawberry",
+        "Lemongrass",
+        "Rosehip",
+        "Pineapple"
+      ],
+      "ru": [
+        "Бутоны роз",
+        "Клубника",
+        "Лемонграсс",
+        "Шиповник",
+        "Ананас"
+      ],
+      "ar": [
+        "براعم الورد",
+        "فراولة",
+        "عشبة الليمون",
+        "ثمر الورد",
+        "أناناس"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 25
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 50
+      },
+      {
+        "y": 62
+      }
+    ]
   },
   {
     "id": 19,
@@ -757,7 +828,11 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754619484-j5al4ow.webp",
     "description": "Saf ağ çayın incəliyi, ləzzətli yemişlər və aromatik ətiriyat ilə hər qurtumda zəriflik və təravət… \nHəssas, yüngül və ruhu oyadan unudulmaz dad.",
-    "ingredients": [],
+    "ingredients": [
+      "Meyvə parçaları",
+      "Ağ çay",
+      "Çay yarpaqları"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287237970-brjp9sk__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Saf ağ çayın incəliyi, ləzzətli yemişlər və aromatik ətiriyat ilə hər qurtumda zəriflik və təravət… \nHəssas, yüngül və ruhu oyadan unudulmaz dad.",
@@ -776,7 +851,35 @@ window.MENU_DATA = [
       "en": "Pai Mu Tan (Ronnefeldt)",
       "ru": "Пай Му Тань (Ronnefeldt)",
       "ar": "باي مو تان (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Fruit pieces",
+        "White tea",
+        "Tea leaves"
+      ],
+      "ru": [
+        "Кусочки фруктов",
+        "Белый чай",
+        "Чайные листья"
+      ],
+      "ar": [
+        "قطع فواكه",
+        "شاي أبيض",
+        "أوراق الشاي"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 20,
@@ -787,7 +890,15 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754642181-s2j9gqk.webp",
     "description": "Harmoniya və enerji bir fincanda… \nRooibos və balbuşu bazası, ədviyyatlar, şüyüd və razyana toxumları ilə zənginləşdirilmişdir. Çobanyas çiçəkləri, ədriça və şirin böyürtken yarpaqları ilə birləşərək hər qurtuma sakitlik və balans gətirir. Jinseng notları enerji və canlılıq əlavə edir. Sağlamlıq və zərif dad üçün mükəmməl seçim.",
-    "ingredients": [],
+    "ingredients": [
+      "Çobanyastığı",
+      "Melissa",
+      "Böyürtkən yarpağı",
+      "Razyana",
+      "Şüyüd",
+      "Balbuşu",
+      "Rooibos"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287281869-wb179m8__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Harmoniya və enerji bir fincanda… \nRooibos və balbuşu bazası, ədviyyatlar, şüyüd və razyana toxumları ilə zənginləşdirilmişdir. Çobanyas çiçəkləri, ədriça və şirin böyürtken yarpaqları ilə birləşərək hər qurtuma sakitlik və balans gətirir. Jinseng notları enerji və canlılıq əlavə edir. Sağlamlıq və zərif dad üçün mükəmməl seçim.",
@@ -806,7 +917,59 @@ window.MENU_DATA = [
       "en": "Equilibrium (Ronnefeldt)",
       "ru": "Equilibrium (Ronnefeldt)",
       "ar": "إكويليبريوم (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Chamomile",
+        "Lemon balm",
+        "Blackberry leaves",
+        "Fennel",
+        "Dill",
+        "Honeybush",
+        "Rooibos"
+      ],
+      "ru": [
+        "Ромашка",
+        "Мелисса",
+        "Листья ежевики",
+        "Фенхель",
+        "Укроп",
+        "Ханибуш",
+        "Ройбуш"
+      ],
+      "ar": [
+        "بابونج",
+        "بلسم الليمون",
+        "أوراق العليق",
+        "شمر",
+        "شبت",
+        "هانيبوش",
+        "رويبوس"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 55
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 21,
@@ -817,7 +980,13 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754677968-x1dbboh.webp",
     "description": "Yaşıl çay və aromatik bitkilərin zərif harmoniyası, gül ləçəkləri, gülqənd və gökbaş çiçəkləri ilə tamamlanır. Hər qurtum ruhu oyadır, günə enerjili və ətirli başlanğıc bəxş edir. Həssas, təbii və unudulmaz dad.",
-    "ingredients": [],
+    "ingredients": [
+      "Gül ləçəkləri",
+      "Göybaş çiçəyi",
+      "Çiçək ləçəkləri",
+      "Limon otu",
+      "Yaşıl çay"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287335104-c9adtk3__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Yaşıl çay və aromatik bitkilərin zərif harmoniyası, gül ləçəkləri, gülqənd və gökbaş çiçəkləri ilə tamamlanır. Hər qurtum ruhu oyadır, günə enerjili və ətirli başlanğıc bəxş edir. Həssas, təbii və unudulmaz dad.",
@@ -836,7 +1005,47 @@ window.MENU_DATA = [
       "en": "Morgentau (Ronnefeldt)",
       "ru": "Моргентау (Ronnefeldt)",
       "ar": "مورغنتاو (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Rose petals",
+        "Cornflower",
+        "Flower petals",
+        "Lemongrass",
+        "Green tea"
+      ],
+      "ru": [
+        "Лепестки роз",
+        "Василёк",
+        "Лепестки цветов",
+        "Лемонграсс",
+        "Зелёный чай"
+      ],
+      "ar": [
+        "بتلات الورد",
+        "قنطريون",
+        "بتلات الزهور",
+        "عشبة الليمون",
+        "شاي أخضر"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 27
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 47
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 22,
@@ -847,7 +1056,11 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754695244-7gd7f1k.webp",
     "description": "Zərif yasemin çiçəkləri ilə bəzədilmiş qızıl çay yarpaqları ruhu sakitləşdirir, hər qurtumda təravət və harmoniya bəxş edir. Həssas, aromatik və unudulmaz dad.",
-    "ingredients": [],
+    "ingredients": [
+      "Yasəmən",
+      "Qızılı çay yarpağı",
+      "Qara çay"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287388817-f277slc__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Zərif yasemin çiçəkləri ilə bəzədilmiş qızıl çay yarpaqları ruhu sakitləşdirir, hər qurtumda təravət və harmoniya bəxş edir. Həssas, aromatik və unudulmaz dad.",
@@ -866,7 +1079,35 @@ window.MENU_DATA = [
       "en": "Jasmine Gold (Ronnefeldt)",
       "ru": "Жасмин Голд (Ronnefeldt)",
       "ar": "ياسمين غولد (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Jasmine",
+        "Golden tea leaves",
+        "Black tea"
+      ],
+      "ru": [
+        "Жасмин",
+        "Золотые чайные листья",
+        "Чёрный чай"
+      ],
+      "ar": [
+        "ياسمين",
+        "أوراق شاي ذهبية",
+        "شاي أسود"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 48
+      }
+    ]
   },
   {
     "id": 23,
@@ -877,7 +1118,10 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754947505-iy3ezya.webp",
     "description": "Zərif yaşıl çay və təzə nanənin sərin toxunuşu ilə həm ruhu sakitləşdirir, həm də günə təravət qatır. Yüngül, ətirli və unudulmaz dad.",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Yaşıl çay"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287531962-86ms939__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Zərif yaşıl çay və təzə nanənin sərin toxunuşu ilə həm ruhu sakitləşdirir, həm də günə təravət qatır. Yüngül, ətirli və unudulmaz dad.",
@@ -896,7 +1140,29 @@ window.MENU_DATA = [
       "en": "Moroccan Mint (Ronnefeldt)",
       "ru": "Марокканская мята (Ronnefeldt)",
       "ar": "النعناع المغربي (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Green tea"
+      ],
+      "ru": [
+        "Мята",
+        "Зелёный чай"
+      ],
+      "ar": [
+        "نعناع",
+        "شاي أخضر"
+      ]
+    },
+    "labels": [
+      {
+        "y": 20
+      },
+      {
+        "y": 48
+      }
+    ]
   },
   {
     "id": 24,
@@ -907,7 +1173,10 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754960376-l7wqabp.webp",
     "description": "Seçilmiş çobanyastığı çiçəkləri və ətirli portağal qabığı ilə hazırlanmış Fruity Camomile həm rahatladıcı, həm də zərif meyvə notları ilə zəngin bir çay təcrübəsi təqdim edir. Təbii sakitlik və meyvəli təravətin mükəmməl harmoniyası",
-    "ingredients": [],
+    "ingredients": [
+      "Portağal qabığı",
+      "Çobanyastığı"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287612974-hxokiw5__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Seçilmiş çobanyastığı çiçəkləri və ətirli portağal qabığı ilə hazırlanmış Fruity Camomile həm rahatladıcı, həm də zərif meyvə notları ilə zəngin bir çay təcrübəsi təqdim edir. Təbii sakitlik və meyvəli təravətin mükəmməl harmoniyası",
@@ -926,7 +1195,29 @@ window.MENU_DATA = [
       "en": "Fruity Camomile (Ronnefeldt)",
       "ru": "Фруктовая ромашка (Ronnefeldt)",
       "ar": "بابونج بالفواكه (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Orange peel",
+        "Chamomile"
+      ],
+      "ru": [
+        "Апельсиновая цедра",
+        "Ромашка"
+      ],
+      "ar": [
+        "قشر البرتقال",
+        "بابونج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 16
+      },
+      {
+        "y": 46
+      }
+    ]
   },
   {
     "id": 25,
@@ -937,7 +1228,11 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754983751-xcu9gzr.webp",
     "description": "Qara çayın dərin və dolğun dadı, zərif ədviyyə notları və kakao qabığının isti aroması ilə zəngin harmoniya… \nGüclü, ətirli və hər qurtumda istilik bəxş edən xüsusi seçim.",
-    "ingredients": [],
+    "ingredients": [
+      "Kakao qabığı",
+      "Ədviyyat",
+      "Qara çay"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287650161-9agxjxg__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Qara çayın dərin və dolğun dadı, zərif ədviyyə notları və kakao qabığının isti aroması ilə zəngin harmoniya… \nGüclü, ətirli və hər qurtumda istilik bəxş edən xüsusi seçim.",
@@ -956,7 +1251,35 @@ window.MENU_DATA = [
       "en": "Irish Whiskey Cream (Ronnefeldt)",
       "ru": "Irish Whiskey Cream (Ronnefeldt)",
       "ar": "آيريش ويسكي كريم (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cocoa shells",
+        "Spices",
+        "Black tea"
+      ],
+      "ru": [
+        "Какао-шелуха",
+        "Специи",
+        "Чёрный чай"
+      ],
+      "ar": [
+        "قشور الكاكاو",
+        "توابل",
+        "شاي أسود"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 45
+      }
+    ]
   },
   {
     "id": 26,
@@ -967,7 +1290,16 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777754998224-ws1nck1.webp",
     "description": "Təbii güc və təravət bir fincanda… \nZəncəfilin istiliyi, şüyüd, razyana və biyan kökünün aroması, limon otu və darçın notları ilə birləşərək ruhu oyadır. Çobanyas çiçəkləri, şirin böyürtken və gül ləçəkləri hər qurtuma incə, ətirli və harmonik dad qatır. Sağlamlıq və enerji dolu xüsusi seçim.",
-    "ingredients": [],
+    "ingredients": [
+      "Gül ləçəkləri",
+      "Çobanyastığı",
+      "Darçın",
+      "Biyan kökü",
+      "Böyürtkən yarpağı",
+      "Razyana",
+      "Limon otu",
+      "Zəncəfil"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779287680611-wkcrejv__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təbii güc və təravət bir fincanda… \nZəncəfilin istiliyi, şüyüd, razyana və biyan kökünün aroması, limon otu və darçın notları ilə birləşərək ruhu oyadır. Çobanyas çiçəkləri, şirin böyürtken və gül ləçəkləri hər qurtuma incə, ətirli və harmonik dad qatır. Sağlamlıq və enerji dolu xüsusi seçim.",
@@ -986,7 +1318,65 @@ window.MENU_DATA = [
       "en": "Ayurveda Herbs & Ginger (Ronnefeldt)",
       "ru": "Аюрведа травы и имбирь (Ronnefeldt)",
       "ar": "أعشاب الأيورفيدا والزنجبيل (Ronnefeldt)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Rose petals",
+        "Chamomile",
+        "Cinnamon",
+        "Liquorice root",
+        "Blackberry leaves",
+        "Fennel",
+        "Lemongrass",
+        "Ginger"
+      ],
+      "ru": [
+        "Лепестки роз",
+        "Ромашка",
+        "Корица",
+        "Корень солодки",
+        "Листья ежевики",
+        "Фенхель",
+        "Лемонграсс",
+        "Имбирь"
+      ],
+      "ar": [
+        "بتلات الورد",
+        "بابونج",
+        "قرفة",
+        "جذر عرق السوس",
+        "أوراق العليق",
+        "شمر",
+        "عشبة الليمون",
+        "زنجبيل"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 18
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 35
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 59
+      },
+      {
+        "y": 68
+      }
+    ]
   },
   {
     "id": 27,
@@ -997,7 +1387,9 @@ window.MENU_DATA = [
     "price": 5.0,
     "image": "assets/1784994188551-hywpoz5.webp",
     "description": "İpək kimi kreması olan, zəngin ətirli qatı qəhvə. Dərin dadı və hamar sonluğu ilə klassik zövq.",
-    "ingredients": [],
+    "ingredients": [
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1784398044080-ea9urwe.mp4",
     "description_i18n": {
       "az": "İpək kimi kreması olan, zəngin ətirli qatı qəhvə. Dərin dadı və hamar sonluğu ilə klassik zövq.",
@@ -1016,7 +1408,23 @@ window.MENU_DATA = [
       "en": "Espresso",
       "ru": "Эспрессо",
       "ar": "إسبريسو"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Espresso"
+      ],
+      "ru": [
+        "Эспрессо"
+      ],
+      "ar": [
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 22
+      }
+    ]
   },
   {
     "id": 28,
@@ -1027,7 +1435,10 @@ window.MENU_DATA = [
     "price": 8.0,
     "image": "assets/1777638865255-xijzqzv.webp",
     "description": "Espresso və isti su ilə hazırlanmış klassik qəhvə. Zəngin dadı yumşaq teksturalı, balanslı bir içim təqdim edir.",
-    "ingredients": [],
+    "ingredients": [
+      "Espresso",
+      "İsti su"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778797594650-pkbolq7__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Espresso və isti su ilə hazırlanmış klassik qəhvə. Zəngin dadı yumşaq teksturalı, balanslı bir içim təqdim edir.",
@@ -1046,7 +1457,29 @@ window.MENU_DATA = [
       "en": "Americano",
       "ru": "Американо",
       "ar": "أمريكانو"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Espresso",
+        "Hot water"
+      ],
+      "ru": [
+        "Эспрессо",
+        "Горячая вода"
+      ],
+      "ar": [
+        "إسبريسو",
+        "ماء ساخن"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 40
+      }
+    ]
   },
   {
     "id": 29,
@@ -1057,7 +1490,11 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777601029167-mwfq36f.webp",
     "description": "Zərif espresso, qaymaqlı buxar südü və ipək kimi köpükün mükəmməl nisbəti.",
-    "ingredients": [],
+    "ingredients": [
+      "Süd köpüyü",
+      "Espresso",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778683675203-j4u82c6__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Zərif espresso, qaymaqlı buxar südü və ipək kimi köpükün mükəmməl nisbəti.",
@@ -1076,7 +1513,35 @@ window.MENU_DATA = [
       "en": "Cappuccino",
       "ru": "Капучино",
       "ar": "كابتشينو"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Milk foam",
+        "Espresso",
+        "Milk"
+      ],
+      "ru": [
+        "Молочная пена",
+        "Эспрессо",
+        "Молоко"
+      ],
+      "ar": [
+        "رغوة الحليب",
+        "إسبريسو",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 48
+      }
+    ]
   },
   {
     "id": 30,
@@ -1087,7 +1552,11 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777640462389-thnqtcp.webp",
     "description": "İpək kimi hamar südlə balanslaşdırılmış zəngin espresso. Sadə, qaymaqlı və yumşaq dadlı klassik qəhvə.",
-    "ingredients": [],
+    "ingredients": [
+      "Süd köpüyü",
+      "Espresso",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778801650051-f1ot15m__opt-video-640w.mp4",
     "description_i18n": {
       "az": "İpək kimi hamar südlə balanslaşdırılmış zəngin espresso. Sadə, qaymaqlı və yumşaq dadlı klassik qəhvə.",
@@ -1106,7 +1575,35 @@ window.MENU_DATA = [
       "en": "Flat White",
       "ru": "Флэт уайт",
       "ar": "فلات وايت"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Milk foam",
+        "Espresso",
+        "Milk"
+      ],
+      "ru": [
+        "Молочная пена",
+        "Эспрессо",
+        "Молоко"
+      ],
+      "ar": [
+        "رغوة الحليب",
+        "إسبريسو",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 43
+      }
+    ]
   },
   {
     "id": 31,
@@ -1117,7 +1614,11 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777601858395-m8wwdir.webp",
     "description": "Espresso və buğlanmış südün qarışımından hazırlanmış, kremli və yumşaq teksturalı klassik kofe içkisi. Qatı kofe dadı ilə ipək köpük arasında mükəmməl tarazlıq.",
-    "ingredients": [],
+    "ingredients": [
+      "Süd köpüyü",
+      "Espresso",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778624823649-lhc0x3k__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Espresso və buğlanmış südün qarışımından hazırlanmış, kremli və yumşaq teksturalı klassik kofe içkisi. Qatı kofe dadı ilə ipək köpük arasında mükəmməl tarazlıq.",
@@ -1136,7 +1637,35 @@ window.MENU_DATA = [
       "en": "Caffe Latte",
       "ru": "Кофе латте",
       "ar": "كافيه لاتيه"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Milk foam",
+        "Espresso",
+        "Milk"
+      ],
+      "ru": [
+        "Молочная пена",
+        "Эспрессо",
+        "Молоко"
+      ],
+      "ar": [
+        "رغوة الحليب",
+        "إسبريسو",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 32,
@@ -1147,7 +1676,11 @@ window.MENU_DATA = [
     "price": 10.0,
     "image": "assets/1777638833040-cfju9ma.webp",
     "description": "Dərin qəhvə ləzzəti ilə yumşaq şokoladın və buxarda hazırlanmış südün ləzzəti, üzərində zərif qaymaq təbəqəsi. İlıq, doyurucu bir içki, balanslı kakao və qəhvə dadı ilə.",
-    "ingredients": [],
+    "ingredients": [
+      "Espresso",
+      "Qaymaq",
+      "Şokolad"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778624784840-gmswll3__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Dərin qəhvə ləzzəti ilə yumşaq şokoladın və buxarda hazırlanmış südün ləzzəti, üzərində zərif qaymaq təbəqəsi. İlıq, doyurucu bir içki, balanslı kakao və qəhvə dadı ilə.",
@@ -1166,7 +1699,35 @@ window.MENU_DATA = [
       "en": "Caffe Mocha",
       "ru": "Кофе мокко",
       "ar": "كافيه موكا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Espresso",
+        "Cream",
+        "Chocolate"
+      ],
+      "ru": [
+        "Эспрессо",
+        "Сливки",
+        "Шоколад"
+      ],
+      "ar": [
+        "إسبريسو",
+        "قشطة",
+        "شوكولاتة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 20
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 48
+      }
+    ]
   },
   {
     "id": 33,
@@ -1177,7 +1738,10 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777639910081-zrl2a4m.webp",
     "description": "Təmiz, ətirli damcılama qəhvə, təbii parlaqlıq və hamar forması ilə seçilir. Balanslı və incə dad üçün təzə hazırlanır.",
-    "ingredients": [],
+    "ingredients": [
+      "Üyüdülmüş qəhvə",
+      "Su"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778625150698-krped1h__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təmiz, ətirli damcılama qəhvə, təbii parlaqlıq və hamar forması ilə seçilir. Balanslı və incə dad üçün təzə hazırlanır.",
@@ -1196,7 +1760,29 @@ window.MENU_DATA = [
       "en": "Filter Coffee (V60)",
       "ru": "Фильтр-кофе (V60)",
       "ar": "قهوة مقطّرة (V60)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Ground coffee",
+        "Water"
+      ],
+      "ru": [
+        "Молотый кофе",
+        "Вода"
+      ],
+      "ar": [
+        "قهوة مطحونة",
+        "ماء"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 32
+      }
+    ]
   },
   {
     "id": 34,
@@ -1207,7 +1793,11 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777641904396-icv4jd1.webp",
     "description": "Vam odda əridilmiş qatı isti şokolad və üzərində qızardılaraq içi yumşaldılmış zərif marşmelou tikələri. Zəngin və dolğun şirniyyat dadı.",
-    "ingredients": [],
+    "ingredients": [
+      "Marşmelou",
+      "Süd",
+      "İsti şokolad"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778625226182-gignsgj__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Vam odda əridilmiş qatı isti şokolad və üzərində qızardılaraq içi yumşaldılmış zərif marşmelou tikələri. Zəngin və dolğun şirniyyat dadı.",
@@ -1226,7 +1816,35 @@ window.MENU_DATA = [
       "en": "Hot Chocolate (Marshmallow)",
       "ru": "Горячий шоколад (маршмеллоу)",
       "ar": "شوكولاتة ساخنة (مارشميلو)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Marshmallow",
+        "Milk",
+        "Hot chocolate"
+      ],
+      "ru": [
+        "Маршмеллоу",
+        "Молоко",
+        "Горячий шоколад"
+      ],
+      "ar": [
+        "مارشميلو",
+        "حليب",
+        "شوكولاتة ساخنة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 42
+      }
+    ]
   },
   {
     "id": 35,
@@ -1237,7 +1855,10 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777642076342-s6sfymr.webp",
     "description": "İncə üyüdülmüş qəhvə dənəciklərinin mis cezvedə, vam odda ağır-ağır dəmlənməsi ilə hazırlanan gələnəksəl ləzzət. Bol köpüklü təqdimatda, yanında bir stəkan soyuq su ilə servis edilir.",
-    "ingredients": [],
+    "ingredients": [
+      "Üyüdülmüş qəhvə",
+      "Su"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779308161951-708hop7__opt-video-640w.mp4",
     "description_i18n": {
       "az": "İncə üyüdülmüş qəhvə dənəciklərinin mis cezvedə, vam odda ağır-ağır dəmlənməsi ilə hazırlanan gələnəksəl ləzzət. Bol köpüklü təqdimatda, yanında bir stəkan soyuq su ilə servis edilir.",
@@ -1256,7 +1877,29 @@ window.MENU_DATA = [
       "en": "Turkish Coffee",
       "ru": "Кофе по-турецки",
       "ar": "قهوة تركية"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Ground coffee",
+        "Water"
+      ],
+      "ru": [
+        "Молотый кофе",
+        "Вода"
+      ],
+      "ar": [
+        "قهوة مطحونة",
+        "ماء"
+      ]
+    },
+    "labels": [
+      {
+        "y": 22
+      },
+      {
+        "y": 36
+      }
+    ]
   },
   {
     "id": 36,
@@ -1267,7 +1910,11 @@ window.MENU_DATA = [
     "price": 2.0,
     "image": "assets/1780989025684-7rdn7zr.webp",
     "description": "Karamel, vanil, fındıq, badam və s.",
-    "ingredients": [],
+    "ingredients": [
+      "Qaymaq",
+      "Süd",
+      "Sirop"
+    ],
     "video": "",
     "description_i18n": {
       "az": "Karamel, vanil, fındıq, badam və s.",
@@ -1286,7 +1933,35 @@ window.MENU_DATA = [
       "en": "Extra Syrup",
       "ru": "Дополнительный сироп",
       "ar": "شراب إضافي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cream",
+        "Milk",
+        "Syrup"
+      ],
+      "ru": [
+        "Сливки",
+        "Молоко",
+        "Сироп"
+      ],
+      "ar": [
+        "قشطة",
+        "حليب",
+        "شراب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 42
+      }
+    ]
   },
   {
     "id": 37,
@@ -1357,7 +2032,12 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777755165879-7ueszuz.webp",
     "description": "Kremli qəhvə makadamiya qozu ləzzəti ilə zənginləşdirilmişdir. Hamar tekstura və zərif şirinlik  yaradır.",
-    "ingredients": [],
+    "ingredients": [
+      "Qaymaq",
+      "Süd",
+      "Makadamiya siropu",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778628805719-0pi8fa3__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Kremli qəhvə makadamiya qozu ləzzəti ilə zənginləşdirilmişdir. Hamar tekstura və zərif şirinlik  yaradır.",
@@ -1376,7 +2056,41 @@ window.MENU_DATA = [
       "en": "Raf Macadamia",
       "ru": "Раф макадамия",
       "ar": "راف مكاديميا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cream",
+        "Milk",
+        "Macadamia syrup",
+        "Espresso"
+      ],
+      "ru": [
+        "Сливки",
+        "Молоко",
+        "Сироп макадамия",
+        "Эспрессо"
+      ],
+      "ar": [
+        "قشطة",
+        "حليب",
+        "شراب المكاديميا",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 40,
@@ -1387,7 +2101,11 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777755232809-l6tfu9s.webp",
     "description": "İspan lattesi: espresso, qatılaşdırılmış süd və buxarda köpükləndirilmiş südün zəngin dadı. Kremli və mülayim şirin dadı ilə mükəmməl balans.",
-    "ingredients": [],
+    "ingredients": [
+      "Qatılaşdırılmış süd",
+      "Süd",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778628775523-h661xlh__opt-video-640w.mp4",
     "description_i18n": {
       "az": "İspan lattesi: espresso, qatılaşdırılmış süd və buxarda köpükləndirilmiş südün zəngin dadı. Kremli və mülayim şirin dadı ilə mükəmməl balans.",
@@ -1406,7 +2124,35 @@ window.MENU_DATA = [
       "en": "Spanish Latte",
       "ru": "Испанский латте",
       "ar": "لاتيه إسباني"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Condensed milk",
+        "Milk",
+        "Espresso"
+      ],
+      "ru": [
+        "Сгущённое молоко",
+        "Молоко",
+        "Эспрессо"
+      ],
+      "ar": [
+        "حليب مكثّف",
+        "حليب",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 40
+      }
+    ]
   },
   {
     "id": 41,
@@ -1417,7 +2163,11 @@ window.MENU_DATA = [
     "price": 10.0,
     "image": "assets/1777755191847-o0syw90.webp",
     "description": "İsti, kremli lattə, fıstıq dadı və halvanın şirinliyiylə zənginləşdirilmiş, balanslı bir ləzzət təqdim edir.",
-    "ingredients": [],
+    "ingredients": [
+      "Halva və fıstıq",
+      "Süd",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778628716227-5e5aaii__opt-video-640w.mp4",
     "description_i18n": {
       "az": "İsti, kremli lattə, fıstıq dadı və halvanın şirinliyiylə zənginləşdirilmiş, balanslı bir ləzzət təqdim edir.",
@@ -1436,7 +2186,35 @@ window.MENU_DATA = [
       "en": "Peanut & Halva Latte",
       "ru": "Латте арахис и халва",
       "ar": "لاتيه الفول السوداني والحلاوة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Halva & peanuts",
+        "Milk",
+        "Espresso"
+      ],
+      "ru": [
+        "Халва и арахис",
+        "Молоко",
+        "Эспрессо"
+      ],
+      "ar": [
+        "حلاوة وفول سوداني",
+        "حليب",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 42
+      }
+    ]
   },
   {
     "id": 42,
@@ -1447,7 +2225,12 @@ window.MENU_DATA = [
     "price": 10.0,
     "image": "assets/1777755427732-5i20y7h.webp",
     "description": "Vafli və kərə yağlı popkornu ilə zənginləşdirilmiş latte. İsti və ləzzətli bir dad balansı.",
-    "ingredients": [],
+    "ingredients": [
+      "Vafli ovuntusu",
+      "Popkorn",
+      "Süd",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778628645293-v8sxq7v__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Vafli və kərə yağlı popkornu ilə zənginləşdirilmiş latte. İsti və ləzzətli bir dad balansı.",
@@ -1466,7 +2249,41 @@ window.MENU_DATA = [
       "en": "Waffle & Popcorn Latte",
       "ru": "Латте вафли и попкорн",
       "ar": "لاتيه الوافل والفشار"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Waffle crumbs",
+        "Popcorn",
+        "Milk",
+        "Espresso"
+      ],
+      "ru": [
+        "Вафельная крошка",
+        "Попкорн",
+        "Молоко",
+        "Эспрессо"
+      ],
+      "ar": [
+        "فتات الوافل",
+        "فشار",
+        "حليب",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 54
+      }
+    ]
   },
   {
     "id": 43,
@@ -1477,7 +2294,11 @@ window.MENU_DATA = [
     "price": 10.0,
     "image": "assets/1777754826346-aoukpl5.webp",
     "description": "Turş moruq və kremli kokos ilə hazırlanmış ipək kimi latte. Meyvə təravəti və hamar espressonun möhtəşəm balansı.",
-    "ingredients": [],
+    "ingredients": [
+      "Moruq",
+      "Kokos",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778628566501-fw8e25l__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Turş moruq və kremli kokos ilə hazırlanmış ipək kimi latte. Meyvə təravəti və hamar espressonun möhtəşəm balansı.",
@@ -1496,7 +2317,35 @@ window.MENU_DATA = [
       "en": "Raspberry & Coconut Latte",
       "ru": "Латте малина и кокос",
       "ar": "لاتيه التوت الأحمر وجوز الهند"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Raspberry",
+        "Coconut",
+        "Espresso"
+      ],
+      "ru": [
+        "Малина",
+        "Кокос",
+        "Эспрессо"
+      ],
+      "ar": [
+        "توت أحمر",
+        "جوز الهند",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 45
+      }
+    ]
   },
   {
     "id": 44,
@@ -1507,7 +2356,12 @@ window.MENU_DATA = [
     "price": 10.0,
     "image": "assets/1777754891193-m8xqik6.webp",
     "description": "Bananın təbii şirinliyi və duzlu karamel ilə zənginləşdirilmiş ipək kimi latte. İçkinin balanslı dadı qaymaqlı tekstura ilə tamamlanır.",
-    "ingredients": [],
+    "ingredients": [
+      "Banan",
+      "Süd",
+      "Duzlu karamel",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778628524875-xglu33m__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Bananın təbii şirinliyi və duzlu karamel ilə zənginləşdirilmiş ipək kimi latte. İçkinin balanslı dadı qaymaqlı tekstura ilə tamamlanır.",
@@ -1526,7 +2380,41 @@ window.MENU_DATA = [
       "en": "Banana & Salted Caramel Latte",
       "ru": "Латте банан и солёная карамель",
       "ar": "لاتيه الموز والكراميل المملّح"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Banana",
+        "Milk",
+        "Salted caramel",
+        "Espresso"
+      ],
+      "ru": [
+        "Банан",
+        "Молоко",
+        "Солёная карамель",
+        "Эспрессо"
+      ],
+      "ar": [
+        "موز",
+        "حليب",
+        "كراميل مملّح",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 52
+      }
+    ]
   },
   {
     "id": 45,
@@ -1537,7 +2425,12 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1793826534728-zjgp9ut.webp",
     "description": "Coffee, Milk, Cream, Lavender Syrup",
-    "ingredients": [],
+    "ingredients": [
+      "Qaymaq",
+      "Süd",
+      "Lavanda siropu",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793990566020-45hlg1h.mp4",
     "description_i18n": {
       "az": "Qəhvə, süd, qaymaq, lavanda siropu",
@@ -1556,7 +2449,41 @@ window.MENU_DATA = [
       "en": "Raf Lavender",
       "ru": "Раф лавандовый",
       "ar": "راف لافندر"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cream",
+        "Milk",
+        "Lavender syrup",
+        "Espresso"
+      ],
+      "ru": [
+        "Сливки",
+        "Молоко",
+        "Лавандовый сироп",
+        "Эспрессо"
+      ],
+      "ar": [
+        "قشطة",
+        "حليب",
+        "شراب اللافندر",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 46,
@@ -1567,7 +2494,11 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1793795958239-4thcpxr.webp",
     "description": "Milk, Chai Tea Latte Mix.",
-    "ingredients": [],
+    "ingredients": [
+      "Darçın",
+      "Süd köpüyü",
+      "Çay qarışığı"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793990314375-efifilb.mp4",
     "description_i18n": {
       "az": "Süd, chai tea latte qarışığı",
@@ -1586,7 +2517,35 @@ window.MENU_DATA = [
       "en": "Chai Tea Latte",
       "ru": "Чай латте",
       "ar": "تشاي لاتيه"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cinnamon",
+        "Milk foam",
+        "Tea blend"
+      ],
+      "ru": [
+        "Корица",
+        "Молочная пена",
+        "Чайная смесь"
+      ],
+      "ar": [
+        "قرفة",
+        "رغوة الحليب",
+        "خليط الشاي"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 46
+      }
+    ]
   },
   {
     "id": 47,
@@ -1597,7 +2556,11 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1793826488284-s3jho4b.webp",
     "description": "Coffee, Milk, Pistachio Cream",
-    "ingredients": [],
+    "ingredients": [
+      "Püstə kremi",
+      "Süd",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793990144721-iwwd96s.mp4",
     "description_i18n": {
       "az": "Qəhvə, süd, püstə kremi",
@@ -1616,7 +2579,35 @@ window.MENU_DATA = [
       "en": "Pistachio Cream Latte",
       "ru": "Латте с фисташковым кремом",
       "ar": "لاتيه كريمة الفستق"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Pistachio cream",
+        "Milk",
+        "Espresso"
+      ],
+      "ru": [
+        "Фисташковый крем",
+        "Молоко",
+        "Эспрессо"
+      ],
+      "ar": [
+        "كريمة الفستق",
+        "حليب",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 46
+      }
+    ]
   },
   {
     "id": 48,
@@ -1627,7 +2618,12 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1793826518229-yqsxz3c.webp",
     "description": "Coffee, Milk, Biscoff Cream",
-    "ingredients": [],
+    "ingredients": [
+      "Biscoff peçenyesi",
+      "Biscoff kremi",
+      "Süd",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793990418745-vcvskt6.mp4",
     "description_i18n": {
       "az": "Qəhvə, süd, Biscoff kremi",
@@ -1646,7 +2642,41 @@ window.MENU_DATA = [
       "en": "Biscoff Cream Latte",
       "ru": "Латте с кремом Biscoff",
       "ar": "لاتيه كريمة بيسكوف"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Biscoff biscuit",
+        "Biscoff cream",
+        "Milk",
+        "Espresso"
+      ],
+      "ru": [
+        "Печенье Biscoff",
+        "Крем Biscoff",
+        "Молоко",
+        "Эспрессо"
+      ],
+      "ar": [
+        "بسكويت بيسكوف",
+        "كريمة بيسكوف",
+        "حليب",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 48
+      }
+    ]
   },
   {
     "id": 49,
@@ -1657,7 +2687,13 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1793795914709-7rye6mm.webp",
     "description": "Coffee, Milk, Honey, Cinnamon",
-    "ingredients": [],
+    "ingredients": [
+      "Darçın",
+      "Süd köpüyü",
+      "Süd",
+      "Bal",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793989351438-gn9gl7m.mp4",
     "description_i18n": {
       "az": "Qəhvə, süd, bal, darçın",
@@ -1676,7 +2712,47 @@ window.MENU_DATA = [
       "en": "Cafe con Miel",
       "ru": "Кафе кон мьель",
       "ar": "كافيه كون ميل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cinnamon",
+        "Milk foam",
+        "Milk",
+        "Honey",
+        "Espresso"
+      ],
+      "ru": [
+        "Корица",
+        "Молочная пена",
+        "Молоко",
+        "Мёд",
+        "Эспрессо"
+      ],
+      "ar": [
+        "قرفة",
+        "رغوة الحليب",
+        "حليب",
+        "عسل",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 48
+      }
+    ]
   },
   {
     "id": 50,
@@ -1687,7 +2763,12 @@ window.MENU_DATA = [
     "price": 11.0,
     "image": "assets/1777585114429-iqseqdv.webp",
     "description": "Kremli espresso vanil şəkəri ilə qarışdırılaraq buz üzərində təqdim edilir. Zərif vanil dadı ilə hamar və sərinləşdirici soyuq qəhvə.",
-    "ingredients": [],
+    "ingredients": [
+      "Qaymaq",
+      "Vanil şəkəri",
+      "Espresso",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778632445643-99ck3y7__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Kremli espresso vanil şəkəri ilə qarışdırılaraq buz üzərində təqdim edilir. Zərif vanil dadı ilə hamar və sərinləşdirici soyuq qəhvə.",
@@ -1706,7 +2787,41 @@ window.MENU_DATA = [
       "en": "Iced Raf",
       "ru": "Айс раф",
       "ar": "راف مثلّج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cream",
+        "Vanilla sugar",
+        "Espresso",
+        "Ice"
+      ],
+      "ru": [
+        "Сливки",
+        "Ванильный сахар",
+        "Эспрессо",
+        "Лёд"
+      ],
+      "ar": [
+        "قشطة",
+        "سكر الفانيليا",
+        "إسبريسو",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 52
+      }
+    ]
   },
   {
     "id": 51,
@@ -1717,7 +2832,11 @@ window.MENU_DATA = [
     "price": 10.0,
     "image": "assets/1777584760341-n7k6ei0.webp",
     "description": "Klassik espresso və soyuq südün buzlu qədəhdəki zərif birləşməsi. Yumşaq dadı ilə gün boyu mükəmməl sərinlik bəxş edir.",
-    "ingredients": [],
+    "ingredients": [
+      "Süd",
+      "Buz",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778632652624-xifo025__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Klassik espresso və soyuq südün buzlu qədəhdəki zərif birləşməsi. Yumşaq dadı ilə gün boyu mükəmməl sərinlik bəxş edir.",
@@ -1736,7 +2855,35 @@ window.MENU_DATA = [
       "en": "Iced Latte",
       "ru": "Айс латте",
       "ar": "لاتيه مثلّج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Milk",
+        "Ice",
+        "Espresso"
+      ],
+      "ru": [
+        "Молоко",
+        "Лёд",
+        "Эспрессо"
+      ],
+      "ar": [
+        "حليب",
+        "ثلج",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 22
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 44
+      }
+    ]
   },
   {
     "id": 52,
@@ -1747,7 +2894,11 @@ window.MENU_DATA = [
     "price": 10.0,
     "image": "assets/1777586620088-0uhgor8.webp",
     "description": "Zəngin espresso şotunun soyuq su və bol buzla birləşməsi. Qəhvənin dolğun dadını və sertliyini hiss etmək istəyənlər üçün klassik sərinlik.",
-    "ingredients": [],
+    "ingredients": [
+      "Soyuq su",
+      "Espresso",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778632621271-ushvvv8__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Zəngin espresso şotunun soyuq su və bol buzla birləşməsi. Qəhvənin dolğun dadını və sertliyini hiss etmək istəyənlər üçün klassik sərinlik.",
@@ -1766,7 +2917,35 @@ window.MENU_DATA = [
       "en": "Iced Americano",
       "ru": "Айс американо",
       "ar": "أمريكانو مثلّج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cold water",
+        "Espresso",
+        "Ice"
+      ],
+      "ru": [
+        "Холодная вода",
+        "Эспрессо",
+        "Лёд"
+      ],
+      "ar": [
+        "ماء بارد",
+        "إسبريسو",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 42
+      }
+    ]
   },
   {
     "id": 53,
@@ -1777,7 +2956,12 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777586307240-x47a0nk.webp",
     "description": "Güclü espressonun dolğun dadı və Schweppes Tonik-in acıtəhər qazlılığı. Buzlu qədəhdə təzə laym dilimi ilə servis edilən sərinləşdirici qəhvə ləzzəti.",
-    "ingredients": [],
+    "ingredients": [
+      "Laym",
+      "Buz",
+      "Tonik",
+      "Espresso"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778801775587-mtd6hix__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Güclü espressonun dolğun dadı və Schweppes Tonik-in acıtəhər qazlılığı. Buzlu qədəhdə təzə laym dilimi ilə servis edilən sərinləşdirici qəhvə ləzzəti.",
@@ -1796,7 +2980,41 @@ window.MENU_DATA = [
       "en": "Espresso & Tonic",
       "ru": "Эспрессо тоник",
       "ar": "إسبريسو وتونيك"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Lime",
+        "Ice",
+        "Tonic",
+        "Espresso"
+      ],
+      "ru": [
+        "Лайм",
+        "Лёд",
+        "Тоник",
+        "Эспрессо"
+      ],
+      "ar": [
+        "ليمون أخضر",
+        "ثلج",
+        "تونيك",
+        "إسبريسو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 40
+      }
+    ]
   },
   {
     "id": 54,
@@ -1807,7 +3025,12 @@ window.MENU_DATA = [
     "price": 14.0,
     "image": "assets/1777586191971-l200dq6.webp",
     "description": "Buzlu təbii portoğal şirəsinin üzərinə əlavə edilən tünd espressonun kəskin dadı. İki fərqli qatın və sitrus təravətinin gətirdiyi qısa və güclü sərinlik.",
-    "ingredients": [],
+    "ingredients": [
+      "Portağal",
+      "Portağal şirəsi",
+      "Espresso",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778632873830-vko3zjg__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Buzlu təbii portoğal şirəsinin üzərinə əlavə edilən tünd espressonun kəskin dadı. İki fərqli qatın və sitrus təravətinin gətirdiyi qısa və güclü sərinlik.",
@@ -1826,7 +3049,41 @@ window.MENU_DATA = [
       "en": "Espresso & Orange",
       "ru": "Эспрессо с апельсином",
       "ar": "إسبريسو وبرتقال"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Orange",
+        "Orange juice",
+        "Espresso",
+        "Ice"
+      ],
+      "ru": [
+        "Апельсин",
+        "Апельсиновый сок",
+        "Эспрессо",
+        "Лёд"
+      ],
+      "ar": [
+        "برتقال",
+        "عصير برتقال",
+        "إسبريسو",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 48
+      }
+    ]
   },
   {
     "id": 55,
@@ -1837,7 +3094,11 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777891571967-w24x8ys.webp",
     "description": "Şirin və turş qarışımı, yaşıl alma, sitrus qarışığı",
-    "ingredients": [],
+    "ingredients": [
+      "Köpük",
+      "Yaşıl alma",
+      "Sitrus qarışığı"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778620801757-u6qz08n__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Şirin və turş qarışımı, yaşıl alma, sitrus qarışığı",
@@ -1856,7 +3117,35 @@ window.MENU_DATA = [
       "en": "Picasso",
       "ru": "Пикассо",
       "ar": "بيكاسو"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Foam",
+        "Green apple",
+        "Citrus mix"
+      ],
+      "ru": [
+        "Пена",
+        "Зелёное яблоко",
+        "Цитрусовый микс"
+      ],
+      "ar": [
+        "رغوة",
+        "تفاح أخضر",
+        "خليط حمضيات"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 44
+      }
+    ]
   },
   {
     "id": 56,
@@ -1867,7 +3156,13 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777891532051-e25wpei.webp",
     "description": "Ananas şirəsi, kokos kremi, süd",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Ananas",
+      "Kokos kremi",
+      "Ananas şirəsi",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778620840252-etku96b__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Ananas şirəsi, kokos kremi, süd",
@@ -1886,7 +3181,47 @@ window.MENU_DATA = [
       "en": "Pina Colada",
       "ru": "Пина колада",
       "ar": "بينا كولادا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Pineapple",
+        "Coconut cream",
+        "Pineapple juice",
+        "Milk"
+      ],
+      "ru": [
+        "Мята",
+        "Ананас",
+        "Кокосовые сливки",
+        "Ананасовый сок",
+        "Молоко"
+      ],
+      "ar": [
+        "نعناع",
+        "أناناس",
+        "كريمة جوز الهند",
+        "عصير أناناس",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 15
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 46
+      }
+    ]
   },
   {
     "id": 57,
@@ -1897,7 +3232,13 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777893568172-4vhn5rb.webp",
     "description": "Şaftalı / Çiyələk / Moruq / Manqo / Marakuya",
-    "ingredients": [],
+    "ingredients": [
+      "Laym",
+      "Meyvə parçaları",
+      "Marakuya",
+      "Manqo",
+      "Soda"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778621298602-a0y74za__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Şaftalı / Çiyələk / Moruq / Manqo / Marakuya",
@@ -1916,7 +3257,47 @@ window.MENU_DATA = [
       "en": "Tiki Mango & Passion Fruit",
       "ru": "Тики манго и маракуйя",
       "ar": "تيكي مانجو وفاكهة العاطفة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Lime",
+        "Fruit pieces",
+        "Passion fruit",
+        "Mango",
+        "Soda water"
+      ],
+      "ru": [
+        "Лайм",
+        "Кусочки фруктов",
+        "Маракуйя",
+        "Манго",
+        "Содовая"
+      ],
+      "ar": [
+        "ليمون أخضر",
+        "قطع فواكه",
+        "فاكهة العاطفة",
+        "مانجو",
+        "ماء صودا"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 52
+      }
+    ]
   },
   {
     "id": 58,
@@ -1927,7 +3308,12 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1777893425529-o7spy9e.webp",
     "description": "Klassik / Çiyələkli / Moruqlu / Manqolu / Marakuyalı",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Buz",
+      "Giləmeyvə",
+      "Çiyələk"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778621345437-15cflwu__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Klassik / Çiyələkli / Moruqlu / Manqolu / Marakuyalı",
@@ -1946,7 +3332,41 @@ window.MENU_DATA = [
       "en": "Dragon Fruit & Acai Smoothie",
       "ru": "Смузи питахайя и асаи",
       "ar": "سموذي فاكهة التنين والأساي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Ice",
+        "Berries",
+        "Strawberry"
+      ],
+      "ru": [
+        "Мята",
+        "Лёд",
+        "Ягоды",
+        "Клубника"
+      ],
+      "ar": [
+        "نعناع",
+        "ثلج",
+        "توت",
+        "فراولة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 44
+      }
+    ]
   },
   {
     "id": 59,
@@ -1957,7 +3377,13 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1778449714167-z1ir9yp.webp",
     "description": "Təzə sıxılmış laym suyu, nanə və yüngül şəkərlə qazlı suda sərinləşdirici balans. Təmiz, soyuq və canlandırıcı dad.",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Laym şirəsi",
+      "Əzilmiş nanə",
+      "Soda",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778629366170-acf4b1o__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə sıxılmış laym suyu, nanə və yüngül şəkərlə qazlı suda sərinləşdirici balans. Təmiz, soyuq və canlandırıcı dad.",
@@ -1976,7 +3402,47 @@ window.MENU_DATA = [
       "en": "Classic Mojito",
       "ru": "Классический мохито",
       "ar": "موهيتو كلاسيكي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Lime juice",
+        "Muddled mint",
+        "Soda water",
+        "Ice"
+      ],
+      "ru": [
+        "Мята",
+        "Сок лайма",
+        "Мятая мята",
+        "Содовая",
+        "Лёд"
+      ],
+      "ar": [
+        "نعناع",
+        "عصير الليمون الأخضر",
+        "نعناع مهروس",
+        "ماء صودا",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 46
+      }
+    ]
   },
   {
     "id": 60,
@@ -1987,7 +3453,13 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1778449731065-xn30w65.webp",
     "description": "Təzə çiyələk, əzilmiş nanə və laymın turş dadının sodalı su ilə balanslaşdığı sərinləşdirici içki. Təbii şirinlik və təravətli ətir.",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Laym",
+      "Çiyələk",
+      "Soda",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778629259663-aapnxt9__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə çiyələk, əzilmiş nanə və laymın turş dadının sodalı su ilə balanslaşdığı sərinləşdirici içki. Təbii şirinlik və təravətli ətir.",
@@ -2006,7 +3478,47 @@ window.MENU_DATA = [
       "en": "Strawberry Mojito",
       "ru": "Клубничный мохито",
       "ar": "موهيتو الفراولة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Lime",
+        "Strawberry",
+        "Soda water",
+        "Ice"
+      ],
+      "ru": [
+        "Мята",
+        "Лайм",
+        "Клубника",
+        "Содовая",
+        "Лёд"
+      ],
+      "ar": [
+        "نعناع",
+        "ليمون أخضر",
+        "فراولة",
+        "ماء صودا",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 27
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 46
+      }
+    ]
   },
   {
     "id": 61,
@@ -2017,7 +3529,12 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1778449748827-xt9yxsi.webp",
     "description": "Turş marakuya, təzə limon və nanənin parlaq, tropik dadlarını birləşdirən sərinləşdirici içki. Qazlı su ilə tamamlanır, mükəmməl tarazlıqda.",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Limon",
+      "Marakuya",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778629444049-cbsyi7t__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Turş marakuya, təzə limon və nanənin parlaq, tropik dadlarını birləşdirən sərinləşdirici içki. Qazlı su ilə tamamlanır, mükəmməl tarazlıqda.",
@@ -2036,7 +3553,41 @@ window.MENU_DATA = [
       "en": "Passion Fruit Mojito",
       "ru": "Мохито маракуйя",
       "ar": "موهيتو فاكهة العاطفة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Lemon",
+        "Passion fruit",
+        "Ice"
+      ],
+      "ru": [
+        "Мята",
+        "Лимон",
+        "Маракуйя",
+        "Лёд"
+      ],
+      "ar": [
+        "نعناع",
+        "ليمون",
+        "فاكهة العاطفة",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 33
+      },
+      {
+        "y": 44
+      }
+    ]
   },
   {
     "id": 62,
@@ -2047,7 +3598,12 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1778449762821-xmoh5wy.webp",
     "description": "Təzə nanə və laymın əzilmiş qarışığı buz üzərində Red Bull-un canlandırıcı qazı ilə birləşir. Klassik moxitonun balanslı və sərinlədici alkoqolsuz versiyası.",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Əzilmiş nanə",
+      "Red Bull",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778629513729-6izvvfg__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə nanə və laymın əzilmiş qarışığı buz üzərində Red Bull-un canlandırıcı qazı ilə birləşir. Klassik moxitonun balanslı və sərinlədici alkoqolsuz versiyası.",
@@ -2066,7 +3622,41 @@ window.MENU_DATA = [
       "en": "Red Bull Mojito",
       "ru": "Мохито Red Bull",
       "ar": "موهيتو ريد بُل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Muddled mint",
+        "Red Bull",
+        "Ice"
+      ],
+      "ru": [
+        "Мята",
+        "Мятая мята",
+        "Red Bull",
+        "Лёд"
+      ],
+      "ar": [
+        "نعناع",
+        "نعناع مهروس",
+        "ريد بُل",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 46
+      }
+    ]
   },
   {
     "id": 63,
@@ -2077,7 +3667,11 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1778491446971-zg1tfhk.webp",
     "description": "Moruq, çiyələk, zoğal, süd, yoqurt",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Limon",
+      "Limonad"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778626818427-ilxr3o9__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Moruq, çiyələk, zoğal, süd, yoqurt",
@@ -2096,7 +3690,35 @@ window.MENU_DATA = [
       "en": "145 Special Lemonade",
       "ru": "Фирменный лимонад 145",
       "ar": "ليموناضة 145 الخاصة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Lemon",
+        "Lemonade"
+      ],
+      "ru": [
+        "Мята",
+        "Лимон",
+        "Лимонад"
+      ],
+      "ar": [
+        "نعناع",
+        "ليمون",
+        "ليموناضة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 38
+      }
+    ]
   },
   {
     "id": 64,
@@ -2107,7 +3729,12 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777894938561-n715t0n.webp",
     "description": "Çuğundur, xiyar, yerkökü, zəncəfil, yaşıl alma",
-    "ingredients": [],
+    "ingredients": [
+      "Marakuya",
+      "Nanə",
+      "Limonad",
+      "Marakuya püresi"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778626342466-r2ut2j2__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Çuğundur, xiyar, yerkökü, zəncəfil, yaşıl alma",
@@ -2126,7 +3753,41 @@ window.MENU_DATA = [
       "en": "Passion Fruit Lemonade",
       "ru": "Лимонад маракуйя",
       "ar": "ليموناضة فاكهة العاطفة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Passion fruit",
+        "Mint",
+        "Lemonade",
+        "Passion fruit purée"
+      ],
+      "ru": [
+        "Маракуйя",
+        "Мята",
+        "Лимонад",
+        "Пюре маракуйи"
+      ],
+      "ar": [
+        "فاكهة العاطفة",
+        "نعناع",
+        "ليموناضة",
+        "هريس فاكهة العاطفة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 18
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 34
+      }
+    ]
   },
   {
     "id": 65,
@@ -2137,7 +3798,13 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777894915602-l0z3i5i.webp",
     "description": "Kərəviz, ispanaq, xiyar, yaşıl alma",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Limon",
+      "Limonad",
+      "Çiyələk",
+      "Su"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778626725626-kd2ty2i__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Kərəviz, ispanaq, xiyar, yaşıl alma",
@@ -2156,7 +3823,47 @@ window.MENU_DATA = [
       "en": "Strawberry Lemonade",
       "ru": "Клубничный лимонад",
       "ar": "ليموناضة الفراولة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Lemon",
+        "Lemonade",
+        "Strawberry",
+        "Water"
+      ],
+      "ru": [
+        "Мята",
+        "Лимон",
+        "Лимонад",
+        "Клубника",
+        "Вода"
+      ],
+      "ar": [
+        "نعناع",
+        "ليمون",
+        "ليموناضة",
+        "فراولة",
+        "ماء"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 18
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 66,
@@ -2167,7 +3874,12 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1778491118434-f4ta3as.webp",
     "description": "Yetişmiş, şirəli manqo və təravətli limondan hazırlanmış, şirin və turşun mükəmməl tarazlığı. Yazın ruhunu əks etdirən canlı və sərinlədici içki.",
-    "ingredients": [],
+    "ingredients": [
+      "Qurudulmuş limon",
+      "Nanə",
+      "Limonad",
+      "Manqo"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778626298898-fbh1mvc__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Yetişmiş, şirəli manqo və təravətli limondan hazırlanmış, şirin və turşun mükəmməl tarazlığı. Yazın ruhunu əks etdirən canlı və sərinlədici içki.",
@@ -2186,7 +3898,41 @@ window.MENU_DATA = [
       "en": "Mango Lemonade",
       "ru": "Лимонад манго",
       "ar": "ليموناضة المانجو"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Dried lemon",
+        "Mint",
+        "Lemonade",
+        "Mango"
+      ],
+      "ru": [
+        "Сушёный лимон",
+        "Мята",
+        "Лимонад",
+        "Манго"
+      ],
+      "ar": [
+        "ليمون مجفف",
+        "نعناع",
+        "ليموناضة",
+        "مانجو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 42
+      }
+    ]
   },
   {
     "id": 67,
@@ -2197,7 +3943,12 @@ window.MENU_DATA = [
     "price": 11.0,
     "image": "assets/1777487215661-30v02vc.webp",
     "description": "Canlı matcha ilə isti vanilin qaymaqlı harmoniyası, torpaq notlarla incə şirinliyin tarazlığını yaradır. Hamar və mükəmməl balanslı, rahatlıq bəxş edən latte.",
-    "ingredients": [],
+    "ingredients": [
+      "Vanil köpüyü",
+      "Vanil siropu",
+      "Matça",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778810747660-p3g7oh1__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Canlı matcha ilə isti vanilin qaymaqlı harmoniyası, torpaq notlarla incə şirinliyin tarazlığını yaradır. Hamar və mükəmməl balanslı, rahatlıq bəxş edən latte.",
@@ -2216,7 +3967,41 @@ window.MENU_DATA = [
       "en": "Vanilla Matcha Latte",
       "ru": "Матча латте ваниль",
       "ar": "ماتشا لاتيه بالفانيليا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Vanilla foam",
+        "Vanilla syrup",
+        "Matcha",
+        "Milk"
+      ],
+      "ru": [
+        "Ванильная пена",
+        "Ванильный сироп",
+        "Матча",
+        "Молоко"
+      ],
+      "ar": [
+        "رغوة الفانيليا",
+        "شراب الفانيليا",
+        "ماتشا",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 68,
@@ -2227,7 +4012,13 @@ window.MENU_DATA = [
     "price": 11.0,
     "image": "assets/1777487302218-vmgthns.webp",
     "description": "Şirəli manqo püresi, qaymaqlı süd və ipək kimi matçanın balanslı qarışığı. Təravətləndirici tropik dad və incə yer notları ilə ahəngdar bir latte.",
-    "ingredients": [],
+    "ingredients": [
+      "Manqo köpüyü",
+      "Süd",
+      "Manqo",
+      "Matça",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778622098904-mnmzfu7__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Şirəli manqo püresi, qaymaqlı süd və ipək kimi matçanın balanslı qarışığı. Təravətləndirici tropik dad və incə yer notları ilə ahəngdar bir latte.",
@@ -2246,7 +4037,47 @@ window.MENU_DATA = [
       "en": "Mango Matcha Latte",
       "ru": "Матча латте манго",
       "ar": "ماتشا لاتيه بالمانجو"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mango foam",
+        "Milk",
+        "Mango",
+        "Matcha",
+        "Milk"
+      ],
+      "ru": [
+        "Пена манго",
+        "Молоко",
+        "Манго",
+        "Матча",
+        "Молоко"
+      ],
+      "ar": [
+        "رغوة المانجو",
+        "حليب",
+        "مانجو",
+        "ماتشا",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 69,
@@ -2257,7 +4088,13 @@ window.MENU_DATA = [
     "price": 11.0,
     "image": "assets/1777487370356-4hafu7c.webp",
     "description": "Zərif matcha ilə yetişmiş çiyələyin ipək südlə qarışığından yaranan təravətli latte. Balanslı şirinlik və yumşaq bitiş.",
-    "ingredients": [],
+    "ingredients": [
+      "Çiyələk köpüyü",
+      "Süd",
+      "Çiyələk",
+      "Matça",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778860141138-zqkolke__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Zərif matcha ilə yetişmiş çiyələyin ipək südlə qarışığından yaranan təravətli latte. Balanslı şirinlik və yumşaq bitiş.",
@@ -2276,7 +4113,47 @@ window.MENU_DATA = [
       "en": "Strawberry Matcha Latte",
       "ru": "Матча латте клубника",
       "ar": "ماتشا لاتيه بالفراولة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Strawberry foam",
+        "Milk",
+        "Strawberry",
+        "Matcha",
+        "Milk"
+      ],
+      "ru": [
+        "Клубничная пена",
+        "Молоко",
+        "Клубника",
+        "Матча",
+        "Молоко"
+      ],
+      "ar": [
+        "رغوة الفراولة",
+        "حليب",
+        "فراولة",
+        "ماتشا",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 54
+      }
+    ]
   },
   {
     "id": 70,
@@ -2287,7 +4164,13 @@ window.MENU_DATA = [
     "price": 14.0,
     "image": "assets/1777945160769-wvdn1ow.webp",
     "description": "Hugo Spritz: Mürvət gülü şərbətinin zərif şirinliyi, təzə sıxılmış laym şirəsi və təravətli nanə yarpaqlarının birləşməsindən yaranan yüngül kokteyl. Sərinləşdirici qazlı su (soda) ilə tamamlanaraq, buzlu qədəhdə, yay təravəti ilə birlikdə verilir.",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Bəzəkgülü siropu",
+      "Laym",
+      "Soda",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778618464794-m17nqpf__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Hugo Spritz: Mürvət gülü şərbətinin zərif şirinliyi, təzə sıxılmış laym şirəsi və təravətli nanə yarpaqlarının birləşməsindən yaranan yüngül kokteyl. Sərinləşdirici qazlı su (soda) ilə tamamlanaraq, buzlu qədəhdə, yay təravəti ilə birlikdə verilir.",
@@ -2306,7 +4189,47 @@ window.MENU_DATA = [
       "en": "Hugo Spritz",
       "ru": "Хуго шприц",
       "ar": "هوغو سبريتز"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Elderflower syrup",
+        "Lime",
+        "Soda water",
+        "Ice"
+      ],
+      "ru": [
+        "Мята",
+        "Сироп бузины",
+        "Лайм",
+        "Содовая",
+        "Лёд"
+      ],
+      "ar": [
+        "نعناع",
+        "شراب زهر البيلسان",
+        "ليمون أخضر",
+        "ماء صودا",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 52
+      }
+    ]
   },
   {
     "id": 71,
@@ -2367,7 +4290,21 @@ window.MENU_DATA = [
       "en": "Mandarin Spritz",
       "ru": "Мандариновый шприц",
       "ar": "سبريتز اليوسفي"
-    }
+    },
+    "labels": [
+      {
+        "y": 18
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 72,
@@ -2378,7 +4315,13 @@ window.MENU_DATA = [
     "price": 14.0,
     "image": "assets/1777945356023-xyq9c4w.webp",
     "description": "Cool Lime Refresha: Ev üsulu hazırlanan təbii limonad, təzə sıxılmış laym şirəsi və əzilmiş nanə yarpaqlarının canlandırıcı birliyi. Qatılaşdırılmış südün gətirdiyi yüngül kremli toxunuş və şirinliklə balanslaşdırılaraq, bol buzla tamamilə fərqli bir sərinlik bəxş edir.",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Limonad",
+      "Laym",
+      "Qatılaşdırılmış süd",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778618787300-bwdcx3f__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Cool Lime Refresha: Ev üsulu hazırlanan təbii limonad, təzə sıxılmış laym şirəsi və əzilmiş nanə yarpaqlarının canlandırıcı birliyi. Qatılaşdırılmış südün gətirdiyi yüngül kremli toxunuş və şirinliklə balanslaşdırılaraq, bol buzla tamamilə fərqli bir sərinlik bəxş edir.",
@@ -2397,7 +4340,47 @@ window.MENU_DATA = [
       "en": "Cool Lime Refresha",
       "ru": "Cool Lime Refresha",
       "ar": "كول لايم ريفريشا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Lemonade",
+        "Lime",
+        "Condensed milk",
+        "Ice"
+      ],
+      "ru": [
+        "Мята",
+        "Лимонад",
+        "Лайм",
+        "Сгущённое молоко",
+        "Лёд"
+      ],
+      "ar": [
+        "نعناع",
+        "ليموناضة",
+        "ليمون أخضر",
+        "حليب مكثّف",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 56
+      }
+    ]
   },
   {
     "id": 73,
@@ -2408,7 +4391,12 @@ window.MENU_DATA = [
     "price": 14.0,
     "image": "assets/1777945522315-zwaouym.webp",
     "description": "Hibiscus Berry Refresha: Hibiskus çiçəklərinin turşməzə dadı əsasında hazırlanan soyuq çay (iced tea). Şirin çiyələk və qırmızı meşə giləmeyvələrinin təbii şirəsi ilə zənginləşdirilərək, bol buzlu qədəhdə, parlaq rəngi və meyvəli təravəti ilə təqdim edilir.",
-    "ingredients": [],
+    "ingredients": [
+      "Hibiskus",
+      "Çiyələk",
+      "Giləmeyvə şirəsi",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778618687399-ghguy66__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Hibiscus Berry Refresha: Hibiskus çiçəklərinin turşməzə dadı əsasında hazırlanan soyuq çay (iced tea). Şirin çiyələk və qırmızı meşə giləmeyvələrinin təbii şirəsi ilə zənginləşdirilərək, bol buzlu qədəhdə, parlaq rəngi və meyvəli təravəti ilə təqdim edilir.",
@@ -2427,7 +4415,41 @@ window.MENU_DATA = [
       "en": "Hibiscus Berry Refresha",
       "ru": "Hibiscus Berry Refresha",
       "ar": "هيبسكس بيري ريفريشا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Hibiscus",
+        "Strawberry",
+        "Berry juice",
+        "Ice"
+      ],
+      "ru": [
+        "Гибискус",
+        "Клубника",
+        "Ягодный сок",
+        "Лёд"
+      ],
+      "ar": [
+        "كركديه",
+        "فراولة",
+        "عصير التوت",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 54
+      }
+    ]
   },
   {
     "id": 74,
@@ -2438,7 +4460,14 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1778442829469-ldb2j2w.webp",
     "description": "Watermelon Cooler: Şirin və bol şirəli təbii qarpız əzməsi ilə təzə sıxılmış laym şirəsinin canlandırıcı birləşməsi. Tropik meyvə dadlı Redbull Yellow Edition ilə tamamlanaraq, bol buzlu qədəhdə, yüksək enerjili bir yay sərinliyi bəxş edir.",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Qurudulmuş portağal",
+      "Qarpız",
+      "Laym şirəsi",
+      "Red Bull Yellow",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778618723951-58e1765__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Watermelon Cooler: Şirin və bol şirəli təbii qarpız əzməsi ilə təzə sıxılmış laym şirəsinin canlandırıcı birləşməsi. Tropik meyvə dadlı Redbull Yellow Edition ilə tamamlanaraq, bol buzlu qədəhdə, yüksək enerjili bir yay sərinliyi bəxş edir.",
@@ -2457,7 +4486,53 @@ window.MENU_DATA = [
       "en": "Watermelon Cooler",
       "ru": "Арбузный кулер",
       "ar": "كولر البطيخ"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Dried orange",
+        "Watermelon",
+        "Lime juice",
+        "Red Bull Yellow",
+        "Ice"
+      ],
+      "ru": [
+        "Мята",
+        "Сушёный апельсин",
+        "Арбуз",
+        "Сок лайма",
+        "Red Bull Yellow",
+        "Лёд"
+      ],
+      "ar": [
+        "نعناع",
+        "برتقال مجفف",
+        "بطيخ",
+        "عصير الليمون الأخضر",
+        "ريد بُل الأصفر",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 18
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 54
+      }
+    ]
   },
   {
     "id": 75,
@@ -2468,7 +4543,13 @@ window.MENU_DATA = [
     "price": 13.0,
     "image": "assets/1777761168543-vabwr11.webp",
     "description": "Süd, banan, vanilli dondurma, çırpılmış qaymaq",
-    "ingredients": [],
+    "ingredients": [
+      "Banan",
+      "Çırpılmış qaymaq",
+      "Vanilli dondurma",
+      "Karamel",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778814291882-lpiwvxn__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Süd, banan, vanilli dondurma, çırpılmış qaymaq",
@@ -2487,7 +4568,47 @@ window.MENU_DATA = [
       "en": "Banana Milkshake",
       "ru": "Банановый милкшейк",
       "ar": "ميلك شيك الموز"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Banana",
+        "Whipped cream",
+        "Vanilla ice cream",
+        "Caramel",
+        "Milk"
+      ],
+      "ru": [
+        "Банан",
+        "Взбитые сливки",
+        "Ванильное мороженое",
+        "Карамель",
+        "Молоко"
+      ],
+      "ar": [
+        "موز",
+        "كريمة مخفوقة",
+        "آيس كريم فانيليا",
+        "كراميل",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 25
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 52
+      }
+    ]
   },
   {
     "id": 76,
@@ -2498,7 +4619,12 @@ window.MENU_DATA = [
     "price": 13.0,
     "image": "assets/1777679006769-s9jjp9y.webp",
     "description": "Süd, şokolad, vanilli dondurma, çırpılmış qaymaq",
-    "ingredients": [],
+    "ingredients": [
+      "Çırpılmış qaymaq",
+      "Şokoladlı dondurma",
+      "Şokolad",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778630331654-2m6c3el__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Süd, şokolad, vanilli dondurma, çırpılmış qaymaq",
@@ -2517,7 +4643,41 @@ window.MENU_DATA = [
       "en": "Chocolate Milkshake",
       "ru": "Шоколадный милкшейк",
       "ar": "ميلك شيك الشوكولاتة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Whipped cream",
+        "Chocolate ice cream",
+        "Chocolate",
+        "Milk"
+      ],
+      "ru": [
+        "Взбитые сливки",
+        "Шоколадное мороженое",
+        "Шоколад",
+        "Молоко"
+      ],
+      "ar": [
+        "كريمة مخفوقة",
+        "آيس كريم شوكولاتة",
+        "شوكولاتة",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 44
+      }
+    ]
   },
   {
     "id": 77,
@@ -2528,7 +4688,12 @@ window.MENU_DATA = [
     "price": 13.0,
     "image": "assets/1777719806846-mty6yzu.webp",
     "description": "Süd, çiyələk, vanilli dondurma, çırpılmış qaymaq",
-    "ingredients": [],
+    "ingredients": [
+      "Çırpılmış qaymaq",
+      "Çiyələkli dondurma",
+      "Çiyələk sousu",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778809831535-fsp9s9a__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Süd, çiyələk, vanilli dondurma, çırpılmış qaymaq",
@@ -2547,7 +4712,41 @@ window.MENU_DATA = [
       "en": "Strawberry Milkshake",
       "ru": "Клубничный милкшейк",
       "ar": "ميلك شيك الفراولة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Whipped cream",
+        "Strawberry ice cream",
+        "Strawberry sauce",
+        "Milk"
+      ],
+      "ru": [
+        "Взбитые сливки",
+        "Клубничное мороженое",
+        "Клубничный соус",
+        "Молоко"
+      ],
+      "ar": [
+        "كريمة مخفوقة",
+        "آيس كريم فراولة",
+        "صلصة الفراولة",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 44
+      }
+    ]
   },
   {
     "id": 78,
@@ -2558,7 +4757,12 @@ window.MENU_DATA = [
     "price": 13.0,
     "image": "assets/1777759394917-sggjclc.webp",
     "description": "Süd, duzlu karamel, vanilli dondurma, çırpılmış qaymaq",
-    "ingredients": [],
+    "ingredients": [
+      "Çırpılmış qaymaq",
+      "Vanilli dondurma",
+      "Duzlu karamel",
+      "Süd"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778802571582-5x4m67p__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Süd, duzlu karamel, vanilli dondurma, çırpılmış qaymaq",
@@ -2577,7 +4781,41 @@ window.MENU_DATA = [
       "en": "Salted Caramel Milkshake",
       "ru": "Милкшейк солёная карамель",
       "ar": "ميلك شيك الكراميل المملّح"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Whipped cream",
+        "Vanilla ice cream",
+        "Salted caramel",
+        "Milk"
+      ],
+      "ru": [
+        "Взбитые сливки",
+        "Ванильное мороженое",
+        "Солёная карамель",
+        "Молоко"
+      ],
+      "ar": [
+        "كريمة مخفوقة",
+        "آيس كريم فانيليا",
+        "كراميل مملّح",
+        "حليب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 44
+      }
+    ]
   },
   {
     "id": 79,
@@ -2588,7 +4826,13 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1787307326112-duzk6gx.webp",
     "description": "* 50 gr Protein Tozu\n* 1/2 Banana \n* 200 ml Süd\n* 20 ml Bal\n* 5 ədəd buz\n36 gr protein",
-    "ingredients": [],
+    "ingredients": [
+      "Protein tozu",
+      "Banan",
+      "Bal",
+      "Süd",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1787739728439-u1t88jh.mp4",
     "description_i18n": {
       "az": "* 50 gr Protein Tozu\n* 1/2 Banana \n* 200 ml Süd\n* 20 ml Bal\n* 5 ədəd buz\n36 gr protein",
@@ -2607,7 +4851,47 @@ window.MENU_DATA = [
       "en": "Protein Banana Shake",
       "ru": "Протеиновый шейк банан",
       "ar": "شيك بروتين بالموز"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Protein powder",
+        "Banana",
+        "Honey",
+        "Milk",
+        "Ice"
+      ],
+      "ru": [
+        "Протеин",
+        "Банан",
+        "Мёд",
+        "Молоко",
+        "Лёд"
+      ],
+      "ar": [
+        "مسحوق البروتين",
+        "موز",
+        "عسل",
+        "حليب",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 80,
@@ -2618,7 +4902,13 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1787307374312-7wvhyx1.webp",
     "description": "* 50 gr Protein Tozu\n* 25 gr Yulaf \n* 250 ml Süd\n* 20 ml Bal\n* 5 ədəd buz",
-    "ingredients": [],
+    "ingredients": [
+      "Protein tozu",
+      "Yulaf",
+      "Bal",
+      "Süd",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1787739748496-rl5byb4.mp4",
     "description_i18n": {
       "az": "* 50 gr Protein Tozu\n* 25 gr Yulaf \n* 250 ml Süd\n* 20 ml Bal\n* 5 ədəd buz",
@@ -2637,7 +4927,47 @@ window.MENU_DATA = [
       "en": "Protein Vanilla Shake",
       "ru": "Протеиновый шейк ваниль",
       "ar": "شيك بروتين بالفانيليا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Protein powder",
+        "Oats",
+        "Honey",
+        "Milk",
+        "Ice"
+      ],
+      "ru": [
+        "Протеин",
+        "Овсянка",
+        "Мёд",
+        "Молоко",
+        "Лёд"
+      ],
+      "ar": [
+        "مسحوق البروتين",
+        "شوفان",
+        "عسل",
+        "حليب",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 81,
@@ -2648,7 +4978,13 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1787307291908-cdbgkdw.webp",
     "description": "* 50 gr Protein Tozu\n* 25 gr Blueberries\n* 200 ml Süd \n* 20 ml Bal\n* 5 ədəd Buz",
-    "ingredients": [],
+    "ingredients": [
+      "Protein tozu",
+      "Qaragilə",
+      "Bal",
+      "Süd",
+      "Buz"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1787739768463-sjs747g.mp4",
     "description_i18n": {
       "az": "* 50 gr Protein Tozu\n* 25 gr Blueberries\n* 200 ml Süd \n* 20 ml Bal\n* 5 ədəd Buz",
@@ -2667,7 +5003,47 @@ window.MENU_DATA = [
       "en": "Protein Berries Shake",
       "ru": "Протеиновый шейк ягоды",
       "ar": "شيك بروتين بالتوت"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Protein powder",
+        "Blueberries",
+        "Honey",
+        "Milk",
+        "Ice"
+      ],
+      "ru": [
+        "Протеин",
+        "Черника",
+        "Мёд",
+        "Молоко",
+        "Лёд"
+      ],
+      "ar": [
+        "مسحوق البروتين",
+        "توت أزرق",
+        "عسل",
+        "حليب",
+        "ثلج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 27
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 82,
@@ -2678,7 +5054,9 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777650479898-f4riusu.webp",
     "description": "Təzə sıxılmış alma şirəsi, təbii şirin və canlandırıcı.",
-    "ingredients": [],
+    "ingredients": [
+      "Alma şirəsi"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778633945092-d5glowj__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə sıxılmış alma şirəsi, təbii şirin və canlandırıcı.",
@@ -2697,7 +5075,23 @@ window.MENU_DATA = [
       "en": "Apple Fresh",
       "ru": "Яблочный фреш",
       "ar": "عصير تفاح طازج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Apple juice"
+      ],
+      "ru": [
+        "Яблочный сок"
+      ],
+      "ar": [
+        "عصير تفاح"
+      ]
+    },
+    "labels": [
+      {
+        "y": 26
+      }
+    ]
   },
   {
     "id": 83,
@@ -2708,7 +5102,10 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1777654198563-3mo13ke.webp",
     "description": "Təzə sıxılmış kök şirəsi – təbii şirin və sərinləşdirici.",
-    "ingredients": [],
+    "ingredients": [
+      "Təzə kök şirəsi",
+      "Kök"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778633984290-di77wmk__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə sıxılmış kök şirəsi – təbii şirin və sərinləşdirici.",
@@ -2727,7 +5124,29 @@ window.MENU_DATA = [
       "en": "Carrot Fresh",
       "ru": "Морковный фреш",
       "ar": "عصير جزر طازج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Fresh carrot juice",
+        "Carrot"
+      ],
+      "ru": [
+        "Свежий морковный сок",
+        "Морковь"
+      ],
+      "ar": [
+        "عصير جزر طازج",
+        "جزر"
+      ]
+    },
+    "labels": [
+      {
+        "y": 30
+      },
+      {
+        "y": 84
+      }
+    ]
   },
   {
     "id": 84,
@@ -2738,7 +5157,10 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777649712081-as3ejw7.webp",
     "description": "Təzə sıxılmış portağal şirəsi, təbii şirinlik və canlandırıcı turşuluqla. Vitaminlərlə zəngin, sərinlədici içki.",
-    "ingredients": [],
+    "ingredients": [
+      "Təzə portağal şirəsi",
+      "Portağal"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778634021391-8mvfgsh__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə sıxılmış portağal şirəsi, təbii şirinlik və canlandırıcı turşuluqla. Vitaminlərlə zəngin, sərinlədici içki.",
@@ -2757,7 +5179,29 @@ window.MENU_DATA = [
       "en": "Orange Fresh",
       "ru": "Апельсиновый фреш",
       "ar": "عصير برتقال طازج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Fresh orange juice",
+        "Orange"
+      ],
+      "ru": [
+        "Свежий апельсиновый сок",
+        "Апельсин"
+      ],
+      "ar": [
+        "عصير برتقال طازج",
+        "برتقال"
+      ]
+    },
+    "labels": [
+      {
+        "y": 30
+      },
+      {
+        "y": 84
+      }
+    ]
   },
   {
     "id": 85,
@@ -2768,7 +5212,10 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777651631783-5srvsna.webp",
     "description": "Təzə sıxılmış qreypfrut şirəsi, təbii turşluğu və incə şirinliyi ilə balanslı bir təravət təqdim edir.",
-    "ingredients": [],
+    "ingredients": [
+      "Təzə qreypfrut şirəsi",
+      "Qreypfrut"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778634100318-mmualtg__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə sıxılmış qreypfrut şirəsi, təbii turşluğu və incə şirinliyi ilə balanslı bir təravət təqdim edir.",
@@ -2787,7 +5234,29 @@ window.MENU_DATA = [
       "en": "Grapefruit Fresh",
       "ru": "Грейпфрутовый фреш",
       "ar": "عصير جريب فروت طازج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Fresh grapefruit juice",
+        "Grapefruit"
+      ],
+      "ru": [
+        "Свежий грейпфрутовый сок",
+        "Грейпфрут"
+      ],
+      "ar": [
+        "عصير جريب فروت طازج",
+        "جريب فروت"
+      ]
+    },
+    "labels": [
+      {
+        "y": 30
+      },
+      {
+        "y": 84
+      }
+    ]
   },
   {
     "id": 86,
@@ -2828,7 +5297,10 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1777984212173-kpaix1q.webp",
     "description": "Təzə sıxılmış ananas şirəsi, təbii şirinliyi və turş dadı ilə isti günlərin sevimli içkisi. Enerji verən təravətli seçim.",
-    "ingredients": [],
+    "ingredients": [
+      "Təzə ananas şirəsi",
+      "Ananas"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1778634134472-93ofxyx__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə sıxılmış ananas şirəsi, təbii şirinliyi və turş dadı ilə isti günlərin sevimli içkisi. Enerji verən təravətli seçim.",
@@ -2847,7 +5319,29 @@ window.MENU_DATA = [
       "en": "Pineapple Fresh",
       "ru": "Ананасовый фреш",
       "ar": "عصير أناناس طازج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Fresh pineapple juice",
+        "Pineapple"
+      ],
+      "ru": [
+        "Свежий ананасовый сок",
+        "Ананас"
+      ],
+      "ar": [
+        "عصير أناناس طازج",
+        "أناناس"
+      ]
+    },
+    "labels": [
+      {
+        "y": 30
+      },
+      {
+        "y": 84
+      }
+    ]
   },
   {
     "id": 88,
@@ -2858,7 +5352,10 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1793794038103-9k51qhh.webp",
     "description": "Təzə sıxılmış narın parlaq qırmızı suyu, turş-şirin balansı və yumşaq, iyləncəli toxuması ilə.",
-    "ingredients": [],
+    "ingredients": [
+      "Təzə nar şirəsi",
+      "Nar"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793794151131-xa7yrb7.mp4",
     "description_i18n": {
       "az": "Təzə sıxılmış narın parlaq qırmızı suyu, turş-şirin balansı və yumşaq, iyləncəli toxuması ilə.",
@@ -2877,7 +5374,29 @@ window.MENU_DATA = [
       "en": "Pomegranate Fresh",
       "ru": "Гранатовый фреш",
       "ar": "عصير رمان طازج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Fresh pomegranate juice",
+        "Pomegranate"
+      ],
+      "ru": [
+        "Свежий гранатовый сок",
+        "Гранат"
+      ],
+      "ar": [
+        "عصير رمان طازج",
+        "رمان"
+      ]
+    },
+    "labels": [
+      {
+        "y": 30
+      },
+      {
+        "y": 84
+      }
+    ]
   },
   {
     "id": 89,
@@ -3098,7 +5617,12 @@ window.MENU_DATA = [
     "price": 8.0,
     "image": "assets/1777677603929-py588el.webp",
     "description": "Təzə portağal və limon suyunun qazlı su ilə balanslaşdırılmış, yüngülcə şirinləşdirilmiş qarışığı.",
-    "ingredients": [],
+    "ingredients": [
+      "Buz",
+      "Nanə",
+      "Limon",
+      "Limon şirəsi"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779286840905-27tegxn__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təzə portağal və limon suyunun qazlı su ilə balanslaşdırılmış, yüngülcə şirinləşdirilmiş qarışığı.",
@@ -3117,7 +5641,41 @@ window.MENU_DATA = [
       "en": "Churchill",
       "ru": "Черчилль",
       "ar": "تشرشل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Ice",
+        "Mint",
+        "Lemon",
+        "Lemon juice"
+      ],
+      "ru": [
+        "Лёд",
+        "Мята",
+        "Лимон",
+        "Лимонный сок"
+      ],
+      "ar": [
+        "ثلج",
+        "نعناع",
+        "ليمون",
+        "عصير ليمون"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 40
+      }
+    ]
   },
   {
     "id": 97,
@@ -3938,7 +6496,14 @@ window.MENU_DATA = [
     "price": 6.0,
     "image": "assets/1778765387509-5lskxsg.webp",
     "description": "Qızılı rəngli xırtıldayan karamel təbəqəsi ilə örtülmüş seçmə qoz ləpələri. Şirniyyatların üzərində və ya təkbaşına ləzzətli bir qəlyanaltı.",
-    "ingredients": [],
+    "ingredients": [
+      "Un",
+      "Şəkər",
+      "Qatılaşdırılmış süd",
+      "Kərə yağı",
+      "Süd",
+      "Yumurta"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780949805892-l6fomei.mp4",
     "description_i18n": {
       "az": "Qızılı rəngli xırtıldayan karamel təbəqəsi ilə örtülmüş seçmə qoz ləpələri. Şirniyyatların üzərində və ya təkbaşına ləzzətli bir qəlyanaltı.",
@@ -3957,7 +6522,59 @@ window.MENU_DATA = [
       "en": "Candied Walnuts (5 pcs)",
       "ru": "Орехи в карамели (5 шт.)",
       "ar": "جوز بالكراميل (5 قطع)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Flour",
+        "Sugar",
+        "Condensed milk",
+        "Butter",
+        "Milk",
+        "Egg"
+      ],
+      "ru": [
+        "Мука",
+        "Сахар",
+        "Сгущённое молоко",
+        "Сливочное масло",
+        "Молоко",
+        "Яйцо"
+      ],
+      "ar": [
+        "دقيق",
+        "سكر",
+        "حليب مكثّف",
+        "زبدة",
+        "حليب",
+        "بيض"
+      ]
+    },
+    "labels": [
+      {
+        "y": 24,
+        "x": 40
+      },
+      {
+        "y": 24,
+        "x": 68
+      },
+      {
+        "y": 48,
+        "x": 15
+      },
+      {
+        "y": 48,
+        "x": 83
+      },
+      {
+        "y": 72,
+        "x": 18
+      },
+      {
+        "y": 84,
+        "x": 50
+      }
+    ]
   },
   {
     "id": 125,
@@ -3968,7 +6585,16 @@ window.MENU_DATA = [
     "price": 6.0,
     "image": "assets/1778765331257-4ptolek.webp",
     "description": "Xırtıldayan incə vaflı qatları arasında zərif və axıcı şirin dolğu. Qəhvə və çay tərəfdaşı.",
-    "ingredients": [],
+    "ingredients": [
+      "Yumurta",
+      "Qatılaşdırılmış süd",
+      "Pudra şəkəri",
+      "Krem",
+      "Un",
+      "Kərə yağı",
+      "Süd",
+      "Şəkər"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779292089203-j8vdj11__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Xırtıldayan incə vaflı qatları arasında zərif və axıcı şirin dolğu. Qəhvə və çay tərəfdaşı.",
@@ -3987,7 +6613,73 @@ window.MENU_DATA = [
       "en": "Wafer Rolls",
       "ru": "Трубочки",
       "ar": "لفائف الويفر"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Egg",
+        "Condensed milk",
+        "Powdered sugar",
+        "Cream",
+        "Flour",
+        "Butter",
+        "Milk",
+        "Sugar"
+      ],
+      "ru": [
+        "Яйцо",
+        "Сгущённое молоко",
+        "Сахарная пудра",
+        "Крем",
+        "Мука",
+        "Сливочное масло",
+        "Молоко",
+        "Сахар"
+      ],
+      "ar": [
+        "بيض",
+        "حليب مكثّف",
+        "سكر بودرة",
+        "كريمة",
+        "دقيق",
+        "زبدة",
+        "حليب",
+        "سكر"
+      ]
+    },
+    "labels": [
+      {
+        "y": 30,
+        "x": 23
+      },
+      {
+        "y": 25,
+        "x": 48
+      },
+      {
+        "y": 28,
+        "x": 75
+      },
+      {
+        "y": 46,
+        "x": 14
+      },
+      {
+        "y": 46,
+        "x": 85
+      },
+      {
+        "y": 60,
+        "x": 16
+      },
+      {
+        "y": 62,
+        "x": 84
+      },
+      {
+        "y": 72,
+        "x": 37
+      }
+    ]
   },
   {
     "id": 126,
@@ -3998,7 +6690,17 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777840435236-53u85hr.webp",
     "description": "Təbii bal ilə bişirilmiş yumşaq, ətirli korjlar və aralarında zərif, bişmiş qaymaqlı krem. Üzərində xırda korj ovuntuları ilə tamamlanan, ağızda əriyən klassik desert.",
-    "ingredients": [],
+    "ingredients": [
+      "Şəkər",
+      "Süd",
+      "Krem",
+      "Yumurta",
+      "Bal",
+      "Un",
+      "Soda",
+      "Kərə yağı",
+      "Xama"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779292141824-ry1n4im__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Təbii bal ilə bişirilmiş yumşaq, ətirli korjlar və aralarında zərif, bişmiş qaymaqlı krem. Üzərində xırda korj ovuntuları ilə tamamlanan, ağızda əriyən klassik desert.",
@@ -4017,7 +6719,80 @@ window.MENU_DATA = [
       "en": "Honey Cake",
       "ru": "Медовик",
       "ar": "كعكة العسل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sugar",
+        "Milk",
+        "Cream",
+        "Egg",
+        "Honey",
+        "Flour",
+        "Soda water",
+        "Butter",
+        "Sour cream"
+      ],
+      "ru": [
+        "Сахар",
+        "Молоко",
+        "Крем",
+        "Яйцо",
+        "Мёд",
+        "Мука",
+        "Содовая",
+        "Сливочное масло",
+        "Сметана"
+      ],
+      "ar": [
+        "سكر",
+        "حليب",
+        "كريمة",
+        "بيض",
+        "عسل",
+        "دقيق",
+        "ماء صودا",
+        "زبدة",
+        "قشدة حامضة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 18,
+        "x": 50
+      },
+      {
+        "y": 28,
+        "x": 18
+      },
+      {
+        "y": 28,
+        "x": 80
+      },
+      {
+        "y": 52,
+        "x": 15
+      },
+      {
+        "y": 52,
+        "x": 85
+      },
+      {
+        "y": 70,
+        "x": 15
+      },
+      {
+        "y": 70,
+        "x": 84
+      },
+      {
+        "y": 85,
+        "x": 33
+      },
+      {
+        "y": 85,
+        "x": 65
+      }
+    ]
   },
   {
     "id": 127,
@@ -4028,7 +6803,17 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777842996929-zjyxk5d.webp",
     "description": "Nazik pancake qatları, təzə çiyələk dilimləri və zərif kremlə hazırlanmış klassik desert. Hər qatda təravət və yumşaq şirinlik hiss olunur.",
-    "ingredients": [],
+    "ingredients": [
+      "Süd",
+      "Yumurta",
+      "Şəkər",
+      "Kərə yağı",
+      "Çiyələk cemi",
+      "Krem",
+      "Çiyələk",
+      "Qaymaq",
+      "Un"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779292233172-ytr3rza__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Nazik pancake qatları, təzə çiyələk dilimləri və zərif kremlə hazırlanmış klassik desert. Hər qatda təravət və yumşaq şirinlik hiss olunur.",
@@ -4047,7 +6832,80 @@ window.MENU_DATA = [
       "en": "Crepe Cake",
       "ru": "Блинный торт",
       "ar": "كعكة الكريب"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Milk",
+        "Egg",
+        "Sugar",
+        "Butter",
+        "Strawberry jam",
+        "Cream",
+        "Strawberry",
+        "Cream",
+        "Flour"
+      ],
+      "ru": [
+        "Молоко",
+        "Яйцо",
+        "Сахар",
+        "Сливочное масло",
+        "Клубничный джем",
+        "Крем",
+        "Клубника",
+        "Сливки",
+        "Мука"
+      ],
+      "ar": [
+        "حليب",
+        "بيض",
+        "سكر",
+        "زبدة",
+        "مربى الفراولة",
+        "كريمة",
+        "فراولة",
+        "قشطة",
+        "دقيق"
+      ]
+    },
+    "labels": [
+      {
+        "y": 20,
+        "x": 50
+      },
+      {
+        "y": 30,
+        "x": 18
+      },
+      {
+        "y": 25,
+        "x": 75
+      },
+      {
+        "y": 42,
+        "x": 85
+      },
+      {
+        "y": 50,
+        "x": 13
+      },
+      {
+        "y": 58,
+        "x": 85
+      },
+      {
+        "y": 65,
+        "x": 17
+      },
+      {
+        "y": 75,
+        "x": 42
+      },
+      {
+        "y": 73,
+        "x": 70
+      }
+    ]
   },
   {
     "id": 128,
@@ -4058,7 +6916,14 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777840396863-igcdjng.webp",
     "description": "Qovrulmuş üst qatı və məxmər kimi kremli içi ilə San Sebastian çizkeyki. Sadəliyi ilə zəngin, qaymaqlı tekstura və balanslı şirinlik önə çıxır.",
-    "ingredients": [],
+    "ingredients": [
+      "Yumurta",
+      "Qaymaq",
+      "Xama",
+      "Krem pendir",
+      "Un",
+      "Şəkər"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779292292938-puzkrj7__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Qovrulmuş üst qatı və məxmər kimi kremli içi ilə San Sebastian çizkeyki. Sadəliyi ilə zəngin, qaymaqlı tekstura və balanslı şirinlik önə çıxır.",
@@ -4077,7 +6942,59 @@ window.MENU_DATA = [
       "en": "San Sebastian",
       "ru": "Сан-Себастьян",
       "ar": "سان سيباستيان"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Egg",
+        "Cream",
+        "Sour cream",
+        "Cream cheese",
+        "Flour",
+        "Sugar"
+      ],
+      "ru": [
+        "Яйцо",
+        "Сливки",
+        "Сметана",
+        "Сливочный сыр",
+        "Мука",
+        "Сахар"
+      ],
+      "ar": [
+        "بيض",
+        "قشطة",
+        "قشدة حامضة",
+        "جبنة كريمية",
+        "دقيق",
+        "سكر"
+      ]
+    },
+    "labels": [
+      {
+        "y": 28,
+        "x": 30
+      },
+      {
+        "y": 24,
+        "x": 80
+      },
+      {
+        "y": 50,
+        "x": 15
+      },
+      {
+        "y": 50,
+        "x": 85
+      },
+      {
+        "y": 72,
+        "x": 30
+      },
+      {
+        "y": 72,
+        "x": 70
+      }
+    ]
   },
   {
     "id": 129,
@@ -4088,7 +7005,11 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1778766711932-cnvn755.webp",
     "description": "Üç top hamar, qaymaqlı dondurma – yavaş-yavaş əriyərək saf şirinliyini ortaya çıxarır. Sadə, sərinlədici bir zövq.",
-    "ingredients": [],
+    "ingredients": [
+      "Vanilli dondurma",
+      "Çiyələkli dondurma",
+      "Şokoladlı dondurma"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779292344989-mdav28a__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Üç top hamar, qaymaqlı dondurma – yavaş-yavaş əriyərək saf şirinliyini ortaya çıxarır. Sadə, sərinlədici bir zövq.",
@@ -4107,7 +7028,35 @@ window.MENU_DATA = [
       "en": "Ice Cream (3 scoops)",
       "ru": "Мороженое (3 шарика)",
       "ar": "آيس كريم (3 كرات)"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Vanilla ice cream",
+        "Strawberry ice cream",
+        "Chocolate ice cream"
+      ],
+      "ru": [
+        "Ванильное мороженое",
+        "Клубничное мороженое",
+        "Шоколадное мороженое"
+      ],
+      "ar": [
+        "آيس كريم فانيليا",
+        "آيس كريم فراولة",
+        "آيس كريم شوكولاتة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 50
+      }
+    ]
   },
   {
     "id": 130,
@@ -4118,7 +7067,13 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1795705150836-3o91tiz.webp",
     "description": "Xırtıldayan kətanə telləri arasında əriyən pendir, şirin şərbət və qızardılmış püstə ilə tamamlanan isti desert.",
-    "ingredients": [],
+    "ingredients": [
+      "Kətayif",
+      "Püstə",
+      "Kərə yağı",
+      "Şərbət",
+      "Pendir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1779292543059-b712s3a__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Xırtıldayan kətanə telləri arasında əriyən pendir, şirin şərbət və qızardılmış püstə ilə tamamlanan isti desert.",
@@ -4137,7 +7092,52 @@ window.MENU_DATA = [
       "en": "Kunefe",
       "ru": "Кюнефе",
       "ar": "كنافة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Kataifi dough",
+        "Pistachios",
+        "Butter",
+        "Syrup",
+        "Cheese"
+      ],
+      "ru": [
+        "Тесто катаифи",
+        "Фисташки",
+        "Сливочное масло",
+        "Сироп",
+        "Сыр"
+      ],
+      "ar": [
+        "عجينة الكنافة",
+        "فستق",
+        "زبدة",
+        "قطر",
+        "جبن"
+      ]
+    },
+    "labels": [
+      {
+        "y": 24,
+        "x": 50
+      },
+      {
+        "y": 38,
+        "x": 16
+      },
+      {
+        "y": 38,
+        "x": 82
+      },
+      {
+        "y": 66,
+        "x": 20
+      },
+      {
+        "y": 66,
+        "x": 78
+      }
+    ]
   },
   {
     "id": 131,
@@ -4196,7 +7196,19 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1777820662212-xjvrut8.webp",
     "description": "Şokoladlı yumşaq brauni yetişmiş banan dilimləri ilə zənginləşdirilib. Zəngin kakao və təbii şirinliyin mükəmməl balansı.",
-    "ingredients": [],
+    "ingredients": [
+      "Süd",
+      "Un",
+      "Şokolad",
+      "Kakao",
+      "Banan",
+      "Şəkər",
+      "Karamel",
+      "Şokolad sousu",
+      "Yumurta",
+      "Kərə yağı",
+      "Fındıq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1777225557425-3vl3qah__opt-video-640w.mp4",
     "description_i18n": {
       "az": "Şokoladlı yumşaq brauni yetişmiş banan dilimləri ilə zənginləşdirilib. Zəngin kakao və təbii şirinliyin mükəmməl balansı.",
@@ -4215,7 +7227,94 @@ window.MENU_DATA = [
       "en": "Banana Brownie",
       "ru": "Банановый брауни",
       "ar": "براوني بالموز"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Milk",
+        "Flour",
+        "Chocolate",
+        "Cocoa",
+        "Banana",
+        "Sugar",
+        "Caramel",
+        "Chocolate sauce",
+        "Egg",
+        "Butter",
+        "Hazelnuts"
+      ],
+      "ru": [
+        "Молоко",
+        "Мука",
+        "Шоколад",
+        "Какао",
+        "Банан",
+        "Сахар",
+        "Карамель",
+        "Шоколадный соус",
+        "Яйцо",
+        "Сливочное масло",
+        "Фундук"
+      ],
+      "ar": [
+        "حليب",
+        "دقيق",
+        "شوكولاتة",
+        "كاكاو",
+        "موز",
+        "سكر",
+        "كراميل",
+        "صلصة الشوكولاتة",
+        "بيض",
+        "زبدة",
+        "بندق"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12,
+        "x": 50
+      },
+      {
+        "y": 18,
+        "x": 26
+      },
+      {
+        "y": 17,
+        "x": 70
+      },
+      {
+        "y": 33,
+        "x": 16
+      },
+      {
+        "y": 33,
+        "x": 83
+      },
+      {
+        "y": 52,
+        "x": 14
+      },
+      {
+        "y": 50,
+        "x": 83
+      },
+      {
+        "y": 64,
+        "x": 83
+      },
+      {
+        "y": 80,
+        "x": 22
+      },
+      {
+        "y": 80,
+        "x": 50
+      },
+      {
+        "y": 78,
+        "x": 76
+      }
+    ]
   },
   {
     "id": 134,
@@ -4226,7 +7325,12 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1786548608793-xfj0768.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Qaymaq",
+      "Pudra şəkəri",
+      "Lotus kremi",
+      "Lotus peçenyesi"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1786548763664-sjz1w5z.mp4",
     "name_i18n": {
       "az": "Lotus Stəkan",
@@ -4239,7 +7343,45 @@ window.MENU_DATA = [
       "en": "Lotus Cup",
       "ru": "Лотус в стакане",
       "ar": "كوب لوتس"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cream",
+        "Powdered sugar",
+        "Lotus cream",
+        "Lotus biscuit"
+      ],
+      "ru": [
+        "Сливки",
+        "Сахарная пудра",
+        "Крем Lotus",
+        "Печенье Lotus"
+      ],
+      "ar": [
+        "قشطة",
+        "سكر بودرة",
+        "كريمة لوتس",
+        "بسكويت لوتس"
+      ]
+    },
+    "labels": [
+      {
+        "y": 24,
+        "x": 50
+      },
+      {
+        "y": 50,
+        "x": 14
+      },
+      {
+        "y": 50,
+        "x": 85
+      },
+      {
+        "y": 73,
+        "x": 50
+      }
+    ]
   },
   {
     "id": 135,
@@ -4443,7 +7585,24 @@ window.MENU_DATA = [
       "en": "Lentil Soup",
       "ru": "Чечевичный суп",
       "ar": "شوربة العدس"
-    }
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 54
+      }
+    ]
   },
   {
     "id": 142,
@@ -4454,7 +7613,13 @@ window.MENU_DATA = [
     "price": 7.0,
     "image": "assets/1780739975573-r9p7ytu.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Pesto sousu",
+      "Qaymaq",
+      "Pomidor",
+      "Parmezan",
+      "Kruton"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780743065463-ihrylrz__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Tomat Supu",
@@ -4467,7 +7632,47 @@ window.MENU_DATA = [
       "en": "Tomato Soup",
       "ru": "Томатный суп",
       "ar": "شوربة الطماطم"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Pesto sauce",
+        "Cream",
+        "Tomato",
+        "Parmesan",
+        "Croutons"
+      ],
+      "ru": [
+        "Соус песто",
+        "Сливки",
+        "Помидор",
+        "Пармезан",
+        "Гренки"
+      ],
+      "ar": [
+        "صلصة البيستو",
+        "قشطة",
+        "طماطم",
+        "بارميزان",
+        "خبز محمّص"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 52
+      }
+    ]
   },
   {
     "id": 143,
@@ -4478,7 +7683,10 @@ window.MENU_DATA = [
     "price": 8.0,
     "image": "assets/1780740048122-xy8x93h.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Düşbərə",
+      "Ət bulyonu"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780742743182-2kr74r1__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Düşbərə",
@@ -4491,7 +7699,29 @@ window.MENU_DATA = [
       "en": "Dushbara",
       "ru": "Дюшбара",
       "ar": "دوشبرة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Dushbara dumplings",
+        "Meat broth"
+      ],
+      "ru": [
+        "Дюшбара",
+        "Мясной бульон"
+      ],
+      "ar": [
+        "دوشبرة",
+        "مرق اللحم"
+      ]
+    },
+    "labels": [
+      {
+        "y": 25
+      },
+      {
+        "y": 45
+      }
+    ]
   },
   {
     "id": 144,
@@ -4502,7 +7732,16 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1793392602716-5ds8daj.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Dəfnə yarpağı",
+      "Çuğundur",
+      "Yerkökü",
+      "Soğan",
+      "Kələm",
+      "Kartof",
+      "Mal əti"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793392681637-l97erjv.mp4",
     "name_i18n": {
       "az": "Borş",
@@ -4515,7 +7754,65 @@ window.MENU_DATA = [
       "en": "Borscht",
       "ru": "Борщ",
       "ar": "بورش"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Bay leaf",
+        "Beetroot",
+        "Carrot",
+        "Onion",
+        "Cabbage",
+        "Potatoes",
+        "Beef"
+      ],
+      "ru": [
+        "Зелень",
+        "Лавровый лист",
+        "Свёкла",
+        "Морковь",
+        "Лук",
+        "Капуста",
+        "Картофель",
+        "Говядина"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "ورق الغار",
+        "شمندر",
+        "جزر",
+        "بصل",
+        "ملفوف",
+        "بطاطس",
+        "لحم بقري"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 59
+      },
+      {
+        "y": 67
+      }
+    ]
   },
   {
     "id": 145,
@@ -4526,7 +7823,11 @@ window.MENU_DATA = [
     "price": 7.0,
     "image": "assets/1780665274197-4nelid2.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Xiyar",
+      "Qatıq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780749950820-b8y5hi5__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Akroşka",
@@ -4539,7 +7840,35 @@ window.MENU_DATA = [
       "en": "Okroshka",
       "ru": "Окрошка",
       "ar": "أوكروشكا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Cucumber",
+        "Yoghurt"
+      ],
+      "ru": [
+        "Зелень",
+        "Огурец",
+        "Кефир"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "خيار",
+        "زبادي"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 45
+      }
+    ]
   },
   {
     "id": 146,
@@ -4550,7 +7879,14 @@ window.MENU_DATA = [
     "price": 10.0,
     "image": "assets/1780665627450-tw0k73h.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Zeytun yağı",
+      "Limon",
+      "Göyərti",
+      "Ağ pendir",
+      "Pomidor",
+      "Xiyar"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780692381564-9cci6qk__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Çoban Salatı",
@@ -4563,7 +7899,53 @@ window.MENU_DATA = [
       "en": "Shepherd's Salad",
       "ru": "Пастуший салат",
       "ar": "سلطة الراعي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Olive oil",
+        "Lemon",
+        "Greens",
+        "White cheese",
+        "Tomato",
+        "Cucumber"
+      ],
+      "ru": [
+        "Оливковое масло",
+        "Лимон",
+        "Зелень",
+        "Белый сыр",
+        "Помидор",
+        "Огурец"
+      ],
+      "ar": [
+        "زيت زيتون",
+        "ليمون",
+        "خضار ورقية",
+        "جبنة بيضاء",
+        "طماطم",
+        "خيار"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 62
+      }
+    ]
   },
   {
     "id": 147,
@@ -4574,7 +7956,13 @@ window.MENU_DATA = [
     "price": 14.0,
     "image": "assets/1780666005975-4h0q835.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Küncüt",
+      "Albalı pomidor",
+      "Xırçıldayan badımcan",
+      "Sous",
+      "Göyərti"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780692414878-0hwcsmf__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Xırçıldayan Badımcan",
@@ -4587,7 +7975,47 @@ window.MENU_DATA = [
       "en": "Crispy Eggplant",
       "ru": "Хрустящие баклажаны",
       "ar": "باذنجان مقرمش"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sesame",
+        "Cherry tomatoes",
+        "Crispy eggplant",
+        "Sauce",
+        "Greens"
+      ],
+      "ru": [
+        "Кунжут",
+        "Черри",
+        "Хрустящие баклажаны",
+        "Соус",
+        "Зелень"
+      ],
+      "ar": [
+        "سمسم",
+        "طماطم كرزية",
+        "باذنجان مقرمش",
+        "صلصة",
+        "خضار ورقية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 48
+      },
+      {
+        "y": 59
+      }
+    ]
   },
   {
     "id": 148,
@@ -4598,7 +8026,15 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1780666106106-gxbt10t.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Küncüt",
+      "Göyərti",
+      "Albalı pomidor",
+      "Reyhan",
+      "Pomidor",
+      "Balzamik sous",
+      "Fetta musu"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780692684107-fkh8auk__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Pomidor Salatı Fetta Mouse ilə",
@@ -4611,7 +8047,59 @@ window.MENU_DATA = [
       "en": "Tomato Salad with Feta Mousse",
       "ru": "Томатный салат с муссом фета",
       "ar": "سلطة الطماطم مع موس الفيتا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sesame",
+        "Greens",
+        "Cherry tomatoes",
+        "Basil",
+        "Tomato",
+        "Balsamic sauce",
+        "Feta mousse"
+      ],
+      "ru": [
+        "Кунжут",
+        "Зелень",
+        "Черри",
+        "Базилик",
+        "Помидор",
+        "Бальзамический соус",
+        "Мусс фета"
+      ],
+      "ar": [
+        "سمسم",
+        "خضار ورقية",
+        "طماطم كرزية",
+        "ريحان",
+        "طماطم",
+        "صلصة البلسميك",
+        "موس الفيتا"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 29
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 47
+      },
+      {
+        "y": 56
+      },
+      {
+        "y": 66
+      }
+    ]
   },
   {
     "id": 149,
@@ -4622,7 +8110,17 @@ window.MENU_DATA = [
     "price": 18.0,
     "image": "assets/1780666307673-xpzhtnf.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Qreypfrut",
+      "Portağal",
+      "Xiyar",
+      "Avokado",
+      "Qoz-fındıq",
+      "Krevetka",
+      "Albalı pomidor",
+      "Sous",
+      "Göyərti"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780692735952-aexfqej__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Sitrus Salatı",
@@ -4635,7 +8133,71 @@ window.MENU_DATA = [
       "en": "Citrus Salad",
       "ru": "Цитрусовый салат",
       "ar": "سلطة الحمضيات"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Grapefruit",
+        "Orange",
+        "Cucumber",
+        "Avocado",
+        "Nuts",
+        "Shrimp",
+        "Cherry tomatoes",
+        "Sauce",
+        "Greens"
+      ],
+      "ru": [
+        "Грейпфрут",
+        "Апельсин",
+        "Огурец",
+        "Авокадо",
+        "Орехи",
+        "Креветки",
+        "Черри",
+        "Соус",
+        "Зелень"
+      ],
+      "ar": [
+        "جريب فروت",
+        "برتقال",
+        "خيار",
+        "أفوكادو",
+        "مكسرات",
+        "روبيان",
+        "طماطم كرزية",
+        "صلصة",
+        "خضار ورقية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 29
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 49
+      },
+      {
+        "y": 55
+      },
+      {
+        "y": 61
+      },
+      {
+        "y": 67
+      }
+    ]
   },
   {
     "id": 150,
@@ -4646,7 +8208,14 @@ window.MENU_DATA = [
     "price": 18.0,
     "image": "assets/1780665818900-qsmrgkd.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Parmezan",
+      "Albalı pomidor",
+      "Toyuq filesi",
+      "Sezar sousu",
+      "Kruton",
+      "Aysberq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780692769060-49dgai3__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Sezar Toyuq",
@@ -4659,7 +8228,53 @@ window.MENU_DATA = [
       "en": "Caesar with Chicken",
       "ru": "Цезарь с курицей",
       "ar": "سيزر بالدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Parmesan",
+        "Cherry tomatoes",
+        "Chicken fillet",
+        "Caesar sauce",
+        "Croutons",
+        "Iceberg lettuce"
+      ],
+      "ru": [
+        "Пармезан",
+        "Черри",
+        "Куриное филе",
+        "Соус цезарь",
+        "Гренки",
+        "Айсберг"
+      ],
+      "ar": [
+        "بارميزان",
+        "طماطم كرزية",
+        "فيليه دجاج",
+        "صلصة سيزر",
+        "خبز محمّص",
+        "خس آيسبرغ"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 33
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 151,
@@ -4670,7 +8285,14 @@ window.MENU_DATA = [
     "price": 20.0,
     "image": "assets/1780665936585-3v55d4m.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Parmezan",
+      "Albalı pomidor",
+      "Krevetka",
+      "Sezar sousu",
+      "Kruton",
+      "Aysberq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780692864575-kzh15fa__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Sezar Krevetka",
@@ -4683,7 +8305,53 @@ window.MENU_DATA = [
       "en": "Caesar with Shrimp",
       "ru": "Цезарь с креветками",
       "ar": "سيزر بالروبيان"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Parmesan",
+        "Cherry tomatoes",
+        "Shrimp",
+        "Caesar sauce",
+        "Croutons",
+        "Iceberg lettuce"
+      ],
+      "ru": [
+        "Пармезан",
+        "Черри",
+        "Креветки",
+        "Соус цезарь",
+        "Гренки",
+        "Айсберг"
+      ],
+      "ar": [
+        "بارميزان",
+        "طماطم كرزية",
+        "روبيان",
+        "صلصة سيزر",
+        "خبز محمّص",
+        "خس آيسبرغ"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 33
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 152,
@@ -4694,7 +8362,16 @@ window.MENU_DATA = [
     "price": 21.0,
     "image": "assets/1780665694424-24f5g3t.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Küncüt",
+      "Sous",
+      "Avokado sousu",
+      "Albalı pomidor",
+      "Göbələk",
+      "Bibər",
+      "Göyərti",
+      "Mal əti"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780692905470-n8wdvj3__opt-video-640w.mp4",
     "name_i18n": {
       "az": "İsti Ət Salatı",
@@ -4707,7 +8384,65 @@ window.MENU_DATA = [
       "en": "Warm Beef Salad",
       "ru": "Тёплый салат с мясом",
       "ar": "سلطة لحم دافئة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sesame",
+        "Sauce",
+        "Avocado sauce",
+        "Cherry tomatoes",
+        "Mushrooms",
+        "Bell pepper",
+        "Greens",
+        "Beef"
+      ],
+      "ru": [
+        "Кунжут",
+        "Соус",
+        "Соус из авокадо",
+        "Черри",
+        "Грибы",
+        "Болгарский перец",
+        "Зелень",
+        "Говядина"
+      ],
+      "ar": [
+        "سمسم",
+        "صلصة",
+        "صلصة الأفوكادو",
+        "طماطم كرزية",
+        "فطر",
+        "فلفل ملوّن",
+        "خضار ورقية",
+        "لحم بقري"
+      ]
+    },
+    "labels": [
+      {
+        "y": 7
+      },
+      {
+        "y": 14
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 39
+      },
+      {
+        "y": 48
+      },
+      {
+        "y": 57
+      },
+      {
+        "y": 67
+      }
+    ]
   },
   {
     "id": 153,
@@ -4718,7 +8453,15 @@ window.MENU_DATA = [
     "price": 17.0,
     "image": "assets/1793393351664-3hhur6v.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Kürü",
+      "Sous",
+      "Mayonez",
+      "Krab çubuqları",
+      "Avokado",
+      "Xiyar",
+      "Aysberq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793394108688-8ykuyvo.mp4",
     "name_i18n": {
       "az": "Krab salat",
@@ -4731,7 +8474,59 @@ window.MENU_DATA = [
       "en": "Crab Salad",
       "ru": "Крабовый салат",
       "ar": "سلطة السلطعون"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Caviar",
+        "Sauce",
+        "Mayonnaise",
+        "Crab sticks",
+        "Avocado",
+        "Cucumber",
+        "Iceberg lettuce"
+      ],
+      "ru": [
+        "Икра",
+        "Соус",
+        "Майонез",
+        "Крабовые палочки",
+        "Авокадо",
+        "Огурец",
+        "Айсберг"
+      ],
+      "ar": [
+        "بطارخ",
+        "صلصة",
+        "مايونيز",
+        "أصابع السلطعون",
+        "أفوكادو",
+        "خيار",
+        "خس آيسبرغ"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 61
+      }
+    ]
   },
   {
     "id": 230,
@@ -4838,7 +8633,12 @@ window.MENU_DATA = [
     "price": 11.0,
     "image": "assets/1780667290461-fgucbqw.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Yaşıl soğan",
+      "Küncüt",
+      "Teriyaki sousu",
+      "Toyuq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780707567829-a1vbuum__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Toyuq Karaage",
@@ -4851,7 +8651,41 @@ window.MENU_DATA = [
       "en": "Chicken Karaage",
       "ru": "Курица караагэ",
       "ar": "دجاج كاراجي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Spring onion",
+        "Sesame",
+        "Teriyaki sauce",
+        "Chicken"
+      ],
+      "ru": [
+        "Зелёный лук",
+        "Кунжут",
+        "Соус терияки",
+        "Курица"
+      ],
+      "ar": [
+        "بصل أخضر",
+        "سمسم",
+        "صلصة ترياكي",
+        "دجاج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 18
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 47
+      }
+    ]
   },
   {
     "id": 155,
@@ -4862,7 +8696,12 @@ window.MENU_DATA = [
     "price": 20.0,
     "image": "assets/1780667246571-5q0fy7m.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Küncüt",
+      "Dinamit sousu",
+      "Krevetka",
+      "Aysberq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780707601262-i8bxhck__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Dinamit Krevetka",
@@ -4875,7 +8714,41 @@ window.MENU_DATA = [
       "en": "Dynamite Shrimp",
       "ru": "Креветки динамит",
       "ar": "روبيان ديناميت"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sesame",
+        "Dynamite sauce",
+        "Shrimp",
+        "Iceberg lettuce"
+      ],
+      "ru": [
+        "Кунжут",
+        "Соус динамит",
+        "Креветки",
+        "Айсберг"
+      ],
+      "ar": [
+        "سمسم",
+        "صلصة ديناميت",
+        "روبيان",
+        "خس آيسبرغ"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 55
+      }
+    ]
   },
   {
     "id": 156,
@@ -4886,7 +8759,11 @@ window.MENU_DATA = [
     "price": 13.0,
     "image": "assets/1780666875125-m33oxkf.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Panko",
+      "Motsarella",
+      "Çili sousu"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780707632796-cbhb40m__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Mozzarella çubuqları",
@@ -4899,7 +8776,35 @@ window.MENU_DATA = [
       "en": "Mozzarella Sticks",
       "ru": "Палочки моцарелла",
       "ar": "أصابع الموزاريلا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Panko breadcrumbs",
+        "Mozzarella",
+        "Chili sauce"
+      ],
+      "ru": [
+        "Панко",
+        "Моцарелла",
+        "Соус чили"
+      ],
+      "ar": [
+        "بقسماط بانكو",
+        "موزاريلا",
+        "صلصة الفلفل الحار"
+      ]
+    },
+    "labels": [
+      {
+        "y": 17
+      },
+      {
+        "y": 45
+      },
+      {
+        "y": 70
+      }
+    ]
   },
   {
     "id": 157,
@@ -4910,7 +8815,11 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1780666933732-awambek.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Panko",
+      "Toyuq filesi",
+      "Sous"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780707680416-xlcuylq__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Toyuq Nagets",
@@ -4923,7 +8832,35 @@ window.MENU_DATA = [
       "en": "Chicken Nuggets",
       "ru": "Куриные наггетсы",
       "ar": "ناغتس الدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Panko breadcrumbs",
+        "Chicken fillet",
+        "Sauce"
+      ],
+      "ru": [
+        "Панко",
+        "Куриное филе",
+        "Соус"
+      ],
+      "ar": [
+        "بقسماط بانكو",
+        "فيليه دجاج",
+        "صلصة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 17
+      },
+      {
+        "y": 35
+      },
+      {
+        "y": 64
+      }
+    ]
   },
   {
     "id": 158,
@@ -4934,7 +8871,13 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1780667144856-ldlro5p.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Küncüt",
+      "Ədviyyat",
+      "Sous",
+      "Sarımsaq sousu",
+      "Toyuq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780707703640-awx9udn__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Toyuq Popkorn",
@@ -4947,7 +8890,47 @@ window.MENU_DATA = [
       "en": "Popcorn Chicken",
       "ru": "Куриный попкорн",
       "ar": "فشار الدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sesame",
+        "Spices",
+        "Sauce",
+        "Garlic sauce",
+        "Chicken"
+      ],
+      "ru": [
+        "Кунжут",
+        "Специи",
+        "Соус",
+        "Чесночный соус",
+        "Курица"
+      ],
+      "ar": [
+        "سمسم",
+        "توابل",
+        "صلصة",
+        "صلصة الثوم",
+        "دجاج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 33
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 55
+      }
+    ]
   },
   {
     "id": 159,
@@ -4958,7 +8941,12 @@ window.MENU_DATA = [
     "price": 8.0,
     "image": "assets/1780667029565-e03jt5e.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Pendir",
+      "Yuxa",
+      "Sous"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780707736500-6hhzgw3__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Sigara Böreği",
@@ -4971,7 +8959,41 @@ window.MENU_DATA = [
       "en": "Sigara Böreği",
       "ru": "Сигара бёрек",
       "ar": "سيغارا بوريك"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Cheese",
+        "Yufka",
+        "Sauce"
+      ],
+      "ru": [
+        "Зелень",
+        "Сыр",
+        "Юфка",
+        "Соус"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "جبن",
+        "عجينة يوفكا",
+        "صلصة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 77
+      }
+    ]
   },
   {
     "id": 160,
@@ -4982,7 +9004,17 @@ window.MENU_DATA = [
     "price": 20.0,
     "image": "assets/1780670845131-tg1qa4i.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Xiyar",
+      "Avokado",
+      "Albalı pomidor",
+      "Qarğıdalı",
+      "Lobya",
+      "Yerkökü",
+      "Göyərti",
+      "Toyuq",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780692992559-6rqtc48__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Toyuq Boul",
@@ -4995,7 +9027,71 @@ window.MENU_DATA = [
       "en": "Chicken Bowl",
       "ru": "Боул с курицей",
       "ar": "بول الدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cucumber",
+        "Avocado",
+        "Cherry tomatoes",
+        "Corn",
+        "Beans",
+        "Carrot",
+        "Greens",
+        "Chicken",
+        "Rice"
+      ],
+      "ru": [
+        "Огурец",
+        "Авокадо",
+        "Черри",
+        "Кукуруза",
+        "Фасоль",
+        "Морковь",
+        "Зелень",
+        "Курица",
+        "Рис"
+      ],
+      "ar": [
+        "خيار",
+        "أفوكادو",
+        "طماطم كرزية",
+        "ذرة",
+        "فاصولياء",
+        "جزر",
+        "خضار ورقية",
+        "دجاج",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 6
+      },
+      {
+        "y": 12
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 27
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 47
+      },
+      {
+        "y": 54
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 161,
@@ -5006,7 +9102,17 @@ window.MENU_DATA = [
     "price": 27.0,
     "image": "assets/1780670724624-03ly91m.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Xiyar",
+      "Avokado",
+      "Albalı pomidor",
+      "Qarğıdalı",
+      "Lobya",
+      "Yerkökü",
+      "Göyərti",
+      "Dana əti",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780693028310-axgrxtj__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Can Əti Boul",
@@ -5019,7 +9125,71 @@ window.MENU_DATA = [
       "en": "Veal Bowl",
       "ru": "Боул с телятиной",
       "ar": "بول لحم العجل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cucumber",
+        "Avocado",
+        "Cherry tomatoes",
+        "Corn",
+        "Beans",
+        "Carrot",
+        "Greens",
+        "Veal",
+        "Rice"
+      ],
+      "ru": [
+        "Огурец",
+        "Авокадо",
+        "Черри",
+        "Кукуруза",
+        "Фасоль",
+        "Морковь",
+        "Зелень",
+        "Телятина",
+        "Рис"
+      ],
+      "ar": [
+        "خيار",
+        "أفوكادو",
+        "طماطم كرزية",
+        "ذرة",
+        "فاصولياء",
+        "جزر",
+        "خضار ورقية",
+        "لحم عجل",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 17
+      },
+      {
+        "y": 25
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 58
+      },
+      {
+        "y": 67
+      }
+    ]
   },
   {
     "id": 162,
@@ -5030,7 +9200,17 @@ window.MENU_DATA = [
     "price": 18.0,
     "image": "assets/1780670890825-iv4qn54.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Xiyar",
+      "Avokado",
+      "Edamame",
+      "Qarğıdalı",
+      "Lobya",
+      "Yerkökü",
+      "Göyərti",
+      "Albalı pomidor",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780693069772-h405732__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Vegan Boul",
@@ -5043,7 +9223,71 @@ window.MENU_DATA = [
       "en": "Vegan Bowl",
       "ru": "Веган боул",
       "ar": "بول نباتي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cucumber",
+        "Avocado",
+        "Edamame",
+        "Corn",
+        "Beans",
+        "Carrot",
+        "Greens",
+        "Cherry tomatoes",
+        "Rice"
+      ],
+      "ru": [
+        "Огурец",
+        "Авокадо",
+        "Эдамаме",
+        "Кукуруза",
+        "Фасоль",
+        "Морковь",
+        "Зелень",
+        "Черри",
+        "Рис"
+      ],
+      "ar": [
+        "خيار",
+        "أفوكادو",
+        "إدامامي",
+        "ذرة",
+        "فاصولياء",
+        "جزر",
+        "خضار ورقية",
+        "طماطم كرزية",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 5
+      },
+      {
+        "y": 11
+      },
+      {
+        "y": 19
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 53
+      },
+      {
+        "y": 62
+      }
+    ]
   },
   {
     "id": 163,
@@ -5054,7 +9298,19 @@ window.MENU_DATA = [
     "price": 29.0,
     "image": "assets/1780670940189-lyj4t2h.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Xiyar",
+      "Avokado",
+      "Albalı pomidor",
+      "Noxud",
+      "Lobya",
+      "Yerkökü",
+      "Göyərti",
+      "Kərəviz",
+      "Krem pendir",
+      "Hisə verilmiş qızıl balıq",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780693097337-7wg1g24__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Hisə Verilmiş Balıq Boul",
@@ -5067,7 +9323,83 @@ window.MENU_DATA = [
       "en": "Smoked Fish Bowl",
       "ru": "Боул с копчёной рыбой",
       "ar": "بول السمك المدخّن"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Cucumber",
+        "Avocado",
+        "Cherry tomatoes",
+        "Chickpeas",
+        "Beans",
+        "Carrot",
+        "Greens",
+        "Celery",
+        "Cream cheese",
+        "Smoked salmon",
+        "Rice"
+      ],
+      "ru": [
+        "Огурец",
+        "Авокадо",
+        "Черри",
+        "Нут",
+        "Фасоль",
+        "Морковь",
+        "Зелень",
+        "Сельдерей",
+        "Сливочный сыр",
+        "Копчёный лосось",
+        "Рис"
+      ],
+      "ar": [
+        "خيار",
+        "أفوكادو",
+        "طماطم كرزية",
+        "حمص",
+        "فاصولياء",
+        "جزر",
+        "خضار ورقية",
+        "كرفس",
+        "جبنة كريمية",
+        "سلمون مدخّن",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 4
+      },
+      {
+        "y": 11
+      },
+      {
+        "y": 19
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 57
+      },
+      {
+        "y": 64
+      },
+      {
+        "y": 72
+      }
+    ]
   },
   {
     "id": 164,
@@ -5078,7 +9410,13 @@ window.MENU_DATA = [
     "price": 17.0,
     "image": "assets/1780666524411-gqagyfw.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Qızıl balıq",
+      "Avokado",
+      "Xiyar",
+      "Krem pendir",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780693134971-b6zliq6__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Filadelfiya Roll",
@@ -5091,7 +9429,47 @@ window.MENU_DATA = [
       "en": "Philadelphia Roll",
       "ru": "Филадельфия ролл",
       "ar": "رول فيلادلفيا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Salmon",
+        "Avocado",
+        "Cucumber",
+        "Cream cheese",
+        "Rice"
+      ],
+      "ru": [
+        "Лосось",
+        "Авокадо",
+        "Огурец",
+        "Сливочный сыр",
+        "Рис"
+      ],
+      "ar": [
+        "سلمون",
+        "أفوكادو",
+        "خيار",
+        "جبنة كريمية",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 6
+      },
+      {
+        "y": 14
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 41
+      }
+    ]
   },
   {
     "id": 165,
@@ -5102,7 +9480,14 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1780666576830-qfa6mgu.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Kürü",
+      "Sous",
+      "Avokado",
+      "Xiyar",
+      "Krab çubuqları",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780693166531-bk90n7t__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Kaliforniya Roll",
@@ -5115,7 +9500,53 @@ window.MENU_DATA = [
       "en": "California Roll",
       "ru": "Калифорния ролл",
       "ar": "رول كاليفورنيا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Caviar",
+        "Sauce",
+        "Avocado",
+        "Cucumber",
+        "Crab sticks",
+        "Rice"
+      ],
+      "ru": [
+        "Икра",
+        "Соус",
+        "Авокадо",
+        "Огурец",
+        "Крабовые палочки",
+        "Рис"
+      ],
+      "ar": [
+        "بطارخ",
+        "صلصة",
+        "أفوكادو",
+        "خيار",
+        "أصابع السلطعون",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 4
+      },
+      {
+        "y": 13
+      },
+      {
+        "y": 19
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 42
+      }
+    ]
   },
   {
     "id": 166,
@@ -5126,7 +9557,13 @@ window.MENU_DATA = [
     "price": 14.0,
     "image": "assets/1780666638789-dtg3zvm.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Mikrogöyərti",
+      "Avokado",
+      "Xiyar",
+      "Krem pendir",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780762766921-az0cz3m__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Vegetable Maki",
@@ -5139,7 +9576,47 @@ window.MENU_DATA = [
       "en": "Vegetable Maki",
       "ru": "Овощной маки",
       "ar": "ماكي الخضار"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Microgreens",
+        "Avocado",
+        "Cucumber",
+        "Cream cheese",
+        "Rice"
+      ],
+      "ru": [
+        "Микрозелень",
+        "Авокадо",
+        "Огурец",
+        "Сливочный сыр",
+        "Рис"
+      ],
+      "ar": [
+        "براعم خضراء",
+        "أفوكادو",
+        "خيار",
+        "جبنة كريمية",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 25
+      },
+      {
+        "y": 33
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 52
+      }
+    ]
   },
   {
     "id": 167,
@@ -5150,7 +9627,14 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1780666699464-b4z371d.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Tempura qırıntısı",
+      "Krab çubuqları",
+      "Sous",
+      "Avokado",
+      "Xiyar",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780693685965-wr92979__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Hot Roll",
@@ -5163,7 +9647,53 @@ window.MENU_DATA = [
       "en": "Hot Roll",
       "ru": "Горячий ролл",
       "ar": "رول ساخن"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Tempura flakes",
+        "Crab sticks",
+        "Sauce",
+        "Avocado",
+        "Cucumber",
+        "Rice"
+      ],
+      "ru": [
+        "Хлопья темпура",
+        "Крабовые палочки",
+        "Соус",
+        "Авокадо",
+        "Огурец",
+        "Рис"
+      ],
+      "ar": [
+        "رقائق تمبورا",
+        "أصابع السلطعون",
+        "صلصة",
+        "أفوكادو",
+        "خيار",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 6
+      },
+      {
+        "y": 14
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 27
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 43
+      }
+    ]
   },
   {
     "id": 168,
@@ -5174,7 +9704,13 @@ window.MENU_DATA = [
     "price": 12.0,
     "image": "assets/1780668581586-ozrw4sw.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Mikrogöyərti",
+      "Krevetka",
+      "Sous",
+      "Avokado kremi",
+      "Çörək"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780707832557-yvzdrvl__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Bruschetta Krevetka",
@@ -5187,7 +9723,47 @@ window.MENU_DATA = [
       "en": "Shrimp Bruschetta",
       "ru": "Брускетта с креветками",
       "ar": "بروسكيتا الروبيان"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Microgreens",
+        "Shrimp",
+        "Sauce",
+        "Avocado cream",
+        "Bread"
+      ],
+      "ru": [
+        "Микрозелень",
+        "Креветки",
+        "Соус",
+        "Крем из авокадо",
+        "Хлеб"
+      ],
+      "ar": [
+        "براعم خضراء",
+        "روبيان",
+        "صلصة",
+        "كريمة الأفوكادو",
+        "خبز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 45
+      },
+      {
+        "y": 56
+      }
+    ]
   },
   {
     "id": 169,
@@ -5198,7 +9774,15 @@ window.MENU_DATA = [
     "price": 13.0,
     "image": "assets/1780669211613-s3fnzqp.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Mikrogöyərti",
+      "Qızıl balıq",
+      "Avokado",
+      "Sous",
+      "Kapers",
+      "Ağ pendir",
+      "Çörək"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780707881685-4vouahj__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Bruschetta Qızıl Balıq",
@@ -5211,7 +9795,59 @@ window.MENU_DATA = [
       "en": "Salmon Bruschetta",
       "ru": "Брускетта с лососем",
       "ar": "بروسكيتا السلمون"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Microgreens",
+        "Salmon",
+        "Avocado",
+        "Sauce",
+        "Capers",
+        "White cheese",
+        "Bread"
+      ],
+      "ru": [
+        "Микрозелень",
+        "Лосось",
+        "Авокадо",
+        "Соус",
+        "Каперсы",
+        "Белый сыр",
+        "Хлеб"
+      ],
+      "ar": [
+        "براعم خضراء",
+        "سلمون",
+        "أفوكادو",
+        "صلصة",
+        "كبر",
+        "جبنة بيضاء",
+        "خبز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 25
+      },
+      {
+        "y": 35
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 59
+      },
+      {
+        "y": 69
+      }
+    ]
   },
   {
     "id": 170,
@@ -5222,7 +9858,13 @@ window.MENU_DATA = [
     "price": 9.0,
     "image": "assets/1780669311813-y0f1kkb.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Pomidor",
+      "Stracciatella",
+      "Roket",
+      "Sous",
+      "Çörək"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780708042607-rh8s4yv__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Bruschetta Stracciatella",
@@ -5235,7 +9877,47 @@ window.MENU_DATA = [
       "en": "Stracciatella Bruschetta",
       "ru": "Брускетта со страчателлой",
       "ar": "بروسكيتا ستراتشياتيلا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Tomato",
+        "Stracciatella",
+        "Rocket",
+        "Sauce",
+        "Bread"
+      ],
+      "ru": [
+        "Помидор",
+        "Страчателла",
+        "Руккола",
+        "Соус",
+        "Хлеб"
+      ],
+      "ar": [
+        "طماطم",
+        "ستراتشياتيلا",
+        "جرجير",
+        "صلصة",
+        "خبز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 49
+      },
+      {
+        "y": 61
+      }
+    ]
   },
   {
     "id": 171,
@@ -5270,7 +9952,15 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1780669539420-y071oik.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Tost çörəyi",
+      "Hindi vetçinası",
+      "Pomidor",
+      "Aysberq",
+      "Toyuq",
+      "Turşu xiyar",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780708276412-rnwwvhk__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Klab Sendviç",
@@ -5283,7 +9973,59 @@ window.MENU_DATA = [
       "en": "Club Sandwich",
       "ru": "Клаб сэндвич",
       "ar": "كلوب ساندويتش"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Toast bread",
+        "Turkey ham",
+        "Tomato",
+        "Iceberg lettuce",
+        "Chicken",
+        "Pickles",
+        "French fries"
+      ],
+      "ru": [
+        "Тостовый хлеб",
+        "Ветчина из индейки",
+        "Помидор",
+        "Айсберг",
+        "Курица",
+        "Маринованные огурцы",
+        "Картофель фри"
+      ],
+      "ar": [
+        "خبز توست",
+        "لحم ديك رومي",
+        "طماطم",
+        "خس آيسبرغ",
+        "دجاج",
+        "مخلل خيار",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 39
+      },
+      {
+        "y": 54
+      },
+      {
+        "y": 62
+      },
+      {
+        "y": 73
+      }
+    ]
   },
   {
     "id": 173,
@@ -5294,7 +10036,17 @@ window.MENU_DATA = [
     "price": 13.0,
     "image": "assets/1780669623248-11mwpgd.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Çiabatta",
+      "Pendir",
+      "Sous",
+      "Pesto",
+      "Pomidor",
+      "Turşu xiyar",
+      "Çedder",
+      "Toyuq",
+      "Roket"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780711126166-gat996t__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Çiabatta Toyuq",
@@ -5307,7 +10059,71 @@ window.MENU_DATA = [
       "en": "Chicken Ciabatta",
       "ru": "Чиабатта с курицей",
       "ar": "تشاباتا الدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Ciabatta",
+        "Cheese",
+        "Sauce",
+        "Pesto",
+        "Tomato",
+        "Pickles",
+        "Cheddar",
+        "Chicken",
+        "Rocket"
+      ],
+      "ru": [
+        "Чиабатта",
+        "Сыр",
+        "Соус",
+        "Песто",
+        "Помидор",
+        "Маринованные огурцы",
+        "Чеддер",
+        "Курица",
+        "Руккола"
+      ],
+      "ar": [
+        "تشاباتا",
+        "جبن",
+        "صلصة",
+        "بيستو",
+        "طماطم",
+        "مخلل خيار",
+        "شيدر",
+        "دجاج",
+        "جرجير"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 49
+      },
+      {
+        "y": 55
+      },
+      {
+        "y": 62
+      },
+      {
+        "y": 69
+      }
+    ]
   },
   {
     "id": 174,
@@ -5318,7 +10134,16 @@ window.MENU_DATA = [
     "price": 17.0,
     "image": "assets/1780669709511-8pe50pq.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Çiabatta",
+      "Sous",
+      "Turşu xiyar",
+      "Qırmızı soğan",
+      "Çedder",
+      "Mal əti",
+      "Roket",
+      "Çörək"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780711154861-kzpysdg__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Çiabatta Ət",
@@ -5331,7 +10156,65 @@ window.MENU_DATA = [
       "en": "Beef Ciabatta",
       "ru": "Чиабатта с мясом",
       "ar": "تشاباتا اللحم"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Ciabatta",
+        "Sauce",
+        "Pickles",
+        "Red onion",
+        "Cheddar",
+        "Beef",
+        "Rocket",
+        "Bread"
+      ],
+      "ru": [
+        "Чиабатта",
+        "Соус",
+        "Маринованные огурцы",
+        "Красный лук",
+        "Чеддер",
+        "Говядина",
+        "Руккола",
+        "Хлеб"
+      ],
+      "ar": [
+        "تشاباتا",
+        "صلصة",
+        "مخلل خيار",
+        "بصل أحمر",
+        "شيدر",
+        "لحم بقري",
+        "جرجير",
+        "خبز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 45
+      },
+      {
+        "y": 53
+      },
+      {
+        "y": 61
+      },
+      {
+        "y": 70
+      }
+    ]
   },
   {
     "id": 175,
@@ -5342,7 +10225,16 @@ window.MENU_DATA = [
     "price": 17.0,
     "image": "assets/1793393158876-4f53njw.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Tost çörəyi",
+      "Sous",
+      "Avokado",
+      "Brisket",
+      "Turşu xiyar",
+      "Pomidor",
+      "Roket",
+      "Çörək"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793393195496-q7208z3.mp4",
     "name_i18n": {
       "az": "Chef’s Special Brisket Sandwich",
@@ -5355,7 +10247,65 @@ window.MENU_DATA = [
       "en": "Chef's Special Brisket Sandwich",
       "ru": "Фирменный сэндвич с брискетом",
       "ar": "ساندويتش البريسكت الخاص بالشيف"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Toast bread",
+        "Sauce",
+        "Avocado",
+        "Brisket",
+        "Pickles",
+        "Tomato",
+        "Rocket",
+        "Bread"
+      ],
+      "ru": [
+        "Тостовый хлеб",
+        "Соус",
+        "Авокадо",
+        "Брискет",
+        "Маринованные огурцы",
+        "Помидор",
+        "Руккола",
+        "Хлеб"
+      ],
+      "ar": [
+        "خبز توست",
+        "صلصة",
+        "أفوكادو",
+        "بريسكت",
+        "مخلل خيار",
+        "طماطم",
+        "جرجير",
+        "خبز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 41
+      },
+      {
+        "y": 49
+      },
+      {
+        "y": 57
+      },
+      {
+        "y": 64
+      },
+      {
+        "y": 73
+      }
+    ]
   },
   {
     "id": 176,
@@ -5366,7 +10316,16 @@ window.MENU_DATA = [
     "price": 22.0,
     "image": "assets/1780667481204-rnf338e.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Bulka",
+      "Sous",
+      "Mal əti kotleti",
+      "Çedder",
+      "Pomidor",
+      "Turşu xiyar",
+      "Aysberq",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780744734839-n6jg65d__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Burger Ət",
@@ -5379,7 +10338,65 @@ window.MENU_DATA = [
       "en": "Beef Burger",
       "ru": "Бургер с говядиной",
       "ar": "برغر لحم"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Bun",
+        "Sauce",
+        "Beef patty",
+        "Cheddar",
+        "Tomato",
+        "Pickles",
+        "Iceberg lettuce",
+        "French fries"
+      ],
+      "ru": [
+        "Булочка",
+        "Соус",
+        "Говяжья котлета",
+        "Чеддер",
+        "Помидор",
+        "Маринованные огурцы",
+        "Айсберг",
+        "Картофель фри"
+      ],
+      "ar": [
+        "خبز البرغر",
+        "صلصة",
+        "شريحة لحم بقري",
+        "شيدر",
+        "طماطم",
+        "مخلل خيار",
+        "خس آيسبرغ",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 18
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 48
+      },
+      {
+        "y": 55
+      },
+      {
+        "y": 61
+      },
+      {
+        "y": 85
+      }
+    ]
   },
   {
     "id": 177,
@@ -5390,7 +10407,17 @@ window.MENU_DATA = [
     "price": 22.0,
     "image": "assets/1780667597235-8vjcq7t.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Bulka",
+      "Qızardılmış soğan",
+      "Pomidor",
+      "Çedder",
+      "Mal əti kotleti",
+      "Turşu xiyar",
+      "Sous",
+      "Aysberq",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780744617602-h3lyobe__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Kaliforniya Burger",
@@ -5403,7 +10430,71 @@ window.MENU_DATA = [
       "en": "California Burger",
       "ru": "Калифорния бургер",
       "ar": "برغر كاليفورنيا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Bun",
+        "Fried onion",
+        "Tomato",
+        "Cheddar",
+        "Beef patty",
+        "Pickles",
+        "Sauce",
+        "Iceberg lettuce",
+        "French fries"
+      ],
+      "ru": [
+        "Булочка",
+        "Жареный лук",
+        "Помидор",
+        "Чеддер",
+        "Говяжья котлета",
+        "Маринованные огурцы",
+        "Соус",
+        "Айсберг",
+        "Картофель фри"
+      ],
+      "ar": [
+        "خبز البرغر",
+        "بصل مقلي",
+        "طماطم",
+        "شيدر",
+        "شريحة لحم بقري",
+        "مخلل خيار",
+        "صلصة",
+        "خس آيسبرغ",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 39
+      },
+      {
+        "y": 47
+      },
+      {
+        "y": 55
+      },
+      {
+        "y": 60
+      },
+      {
+        "y": 66
+      },
+      {
+        "y": 89
+      }
+    ]
   },
   {
     "id": 178,
@@ -5414,7 +10505,19 @@ window.MENU_DATA = [
     "price": 22.0,
     "image": "assets/1780667646771-s6m9l27.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Bulka",
+      "Qızardılmış soğan",
+      "Yumurta",
+      "Pomidor",
+      "Çedder",
+      "Bekon",
+      "Mal əti kotleti",
+      "Turşu xiyar",
+      "Sous",
+      "Aysberq",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780744668988-zd4wczh__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Texas Burger",
@@ -5427,7 +10530,83 @@ window.MENU_DATA = [
       "en": "Texas Burger",
       "ru": "Техас бургер",
       "ar": "برغر تكساس"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Bun",
+        "Fried onion",
+        "Egg",
+        "Tomato",
+        "Cheddar",
+        "Bacon",
+        "Beef patty",
+        "Pickles",
+        "Sauce",
+        "Iceberg lettuce",
+        "French fries"
+      ],
+      "ru": [
+        "Булочка",
+        "Жареный лук",
+        "Яйцо",
+        "Помидор",
+        "Чеддер",
+        "Бекон",
+        "Говяжья котлета",
+        "Маринованные огурцы",
+        "Соус",
+        "Айсберг",
+        "Картофель фри"
+      ],
+      "ar": [
+        "خبز البرغر",
+        "بصل مقلي",
+        "بيض",
+        "طماطم",
+        "شيدر",
+        "بيكون",
+        "شريحة لحم بقري",
+        "مخلل خيار",
+        "صلصة",
+        "خس آيسبرغ",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 41
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 53
+      },
+      {
+        "y": 57
+      },
+      {
+        "y": 63
+      },
+      {
+        "y": 82
+      }
+    ]
   },
   {
     "id": 179,
@@ -5438,7 +10617,15 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1780667725772-c6cztb9.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Bulka",
+      "Krispi toyuq",
+      "Turşu xiyar",
+      "Sous",
+      "Pomidor",
+      "Aysberq",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1781002651785-cdjp76x.mp4",
     "name_i18n": {
       "az": "Krispi Burger",
@@ -5451,7 +10638,59 @@ window.MENU_DATA = [
       "en": "Crispy Burger",
       "ru": "Криспи бургер",
       "ar": "برغر مقرمش"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Bun",
+        "Crispy chicken",
+        "Pickles",
+        "Sauce",
+        "Tomato",
+        "Iceberg lettuce",
+        "French fries"
+      ],
+      "ru": [
+        "Булочка",
+        "Хрустящая курица",
+        "Маринованные огурцы",
+        "Соус",
+        "Помидор",
+        "Айсберг",
+        "Картофель фри"
+      ],
+      "ar": [
+        "خبز البرغر",
+        "دجاج مقرمش",
+        "مخلل خيار",
+        "صلصة",
+        "طماطم",
+        "خس آيسبرغ",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 49
+      },
+      {
+        "y": 56
+      },
+      {
+        "y": 79
+      }
+    ]
   },
   {
     "id": 180,
@@ -5462,7 +10701,16 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1780667797923-3a02gnb.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "Qarğıdalı",
+      "Bibər",
+      "Halapeno",
+      "Toyuq",
+      "Aysberq",
+      "Lavaş",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780708496189-i8av10k__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Meksika Sayağı Toyuq Dürüm",
@@ -5475,7 +10723,65 @@ window.MENU_DATA = [
       "en": "Mexican Chicken Wrap",
       "ru": "Дюрюм с курицей по-мексикански",
       "ar": "لفافة دجاج على الطريقة المكسيكية"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Corn",
+        "Bell pepper",
+        "Jalapeño",
+        "Chicken",
+        "Iceberg lettuce",
+        "Lavash",
+        "French fries"
+      ],
+      "ru": [
+        "Соус",
+        "Кукуруза",
+        "Болгарский перец",
+        "Халапеньо",
+        "Курица",
+        "Айсберг",
+        "Лаваш",
+        "Картофель фри"
+      ],
+      "ar": [
+        "صلصة",
+        "ذرة",
+        "فلفل ملوّن",
+        "هالبينو",
+        "دجاج",
+        "خس آيسبرغ",
+        "خبز لافاش",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 18
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 50
+      },
+      {
+        "y": 57
+      },
+      {
+        "y": 72
+      }
+    ]
   },
   {
     "id": 181,
@@ -5486,7 +10792,16 @@ window.MENU_DATA = [
     "price": 18.0,
     "image": "assets/1780667921978-lrq6fs5.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "Qarğıdalı",
+      "Bibər",
+      "Halapeno",
+      "Mal əti",
+      "Aysberq",
+      "Lavaş",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780708550595-2twud35__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Meksika Sayağı Ət Dürüm",
@@ -5499,7 +10814,65 @@ window.MENU_DATA = [
       "en": "Mexican Beef Wrap",
       "ru": "Дюрюм с мясом по-мексикански",
       "ar": "لفافة لحم على الطريقة المكسيكية"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Corn",
+        "Bell pepper",
+        "Jalapeño",
+        "Beef",
+        "Iceberg lettuce",
+        "Lavash",
+        "French fries"
+      ],
+      "ru": [
+        "Соус",
+        "Кукуруза",
+        "Болгарский перец",
+        "Халапеньо",
+        "Говядина",
+        "Айсберг",
+        "Лаваш",
+        "Картофель фри"
+      ],
+      "ar": [
+        "صلصة",
+        "ذرة",
+        "فلفل ملوّن",
+        "هالبينو",
+        "لحم بقري",
+        "خس آيسبرغ",
+        "خبز لافاش",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 18
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 50
+      },
+      {
+        "y": 57
+      },
+      {
+        "y": 72
+      }
+    ]
   },
   {
     "id": 182,
@@ -5510,7 +10883,14 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1780668010929-9siyey7.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "Pomidor",
+      "Aysberq",
+      "Toyuq tempura",
+      "Lavaş",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780708578020-gc13yln__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Tempura Toyuq Roll",
@@ -5523,7 +10903,53 @@ window.MENU_DATA = [
       "en": "Tempura Chicken Roll",
       "ru": "Ролл с курицей темпура",
       "ar": "رول دجاج تمبورا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Tomato",
+        "Iceberg lettuce",
+        "Chicken tempura",
+        "Lavash",
+        "French fries"
+      ],
+      "ru": [
+        "Соус",
+        "Помидор",
+        "Айсберг",
+        "Курица темпура",
+        "Лаваш",
+        "Картофель фри"
+      ],
+      "ar": [
+        "صلصة",
+        "طماطم",
+        "خس آيسبرغ",
+        "دجاج تمبورا",
+        "خبز لافاش",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 53
+      },
+      {
+        "y": 68
+      }
+    ]
   },
   {
     "id": 183,
@@ -5534,7 +10960,15 @@ window.MENU_DATA = [
     "price": 17.0,
     "image": "assets/1780667964315-qhplffz.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sezar sousu",
+      "Parmezan",
+      "Pomidor",
+      "Aysberq",
+      "Toyuq",
+      "Lavaş",
+      "Kartof fri"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780708602820-d73u864__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Sezar Roll",
@@ -5547,7 +10981,59 @@ window.MENU_DATA = [
       "en": "Caesar Roll",
       "ru": "Цезарь ролл",
       "ar": "رول سيزر"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Caesar sauce",
+        "Parmesan",
+        "Tomato",
+        "Iceberg lettuce",
+        "Chicken",
+        "Lavash",
+        "French fries"
+      ],
+      "ru": [
+        "Соус цезарь",
+        "Пармезан",
+        "Помидор",
+        "Айсберг",
+        "Курица",
+        "Лаваш",
+        "Картофель фри"
+      ],
+      "ar": [
+        "صلصة سيزر",
+        "بارميزان",
+        "طماطم",
+        "خس آيسبرغ",
+        "دجاج",
+        "خبز لافاش",
+        "بطاطس مقلية"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 41
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 63
+      },
+      {
+        "y": 82
+      }
+    ]
   },
   {
     "id": 184,
@@ -5558,7 +11044,14 @@ window.MENU_DATA = [
     "price": 18.0,
     "image": "assets/1780671160510-ibnc84d.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Parmezan",
+      "Göbələk",
+      "Toyuq",
+      "Alfredo sousu",
+      "Fettuçini"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709577823-tjkmiay__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Fettuccine Alfredo&Toyuq",
@@ -5571,7 +11064,53 @@ window.MENU_DATA = [
       "en": "Fettuccine Alfredo & Chicken",
       "ru": "Феттучини Альфредо с курицей",
       "ar": "فيتوتشيني ألفريدو بالدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Parmesan",
+        "Mushrooms",
+        "Chicken",
+        "Alfredo sauce",
+        "Fettuccine"
+      ],
+      "ru": [
+        "Зелень",
+        "Пармезан",
+        "Грибы",
+        "Курица",
+        "Соус альфредо",
+        "Феттучини"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "بارميزان",
+        "فطر",
+        "دجاج",
+        "صلصة ألفريدو",
+        "فيتوتشيني"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 185,
@@ -5582,7 +11121,14 @@ window.MENU_DATA = [
     "price": 18.0,
     "image": "assets/1780673663094-29ti8li.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Parmezan",
+      "Kərə yağı",
+      "Zeytun yağı",
+      "Bolonez sousu",
+      "Spagetti"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709592777-49btvrr__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Spagetti Bolonez",
@@ -5595,7 +11141,53 @@ window.MENU_DATA = [
       "en": "Spaghetti Bolognese",
       "ru": "Спагетти болоньезе",
       "ar": "سباغيتي بولونيز"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Parmesan",
+        "Butter",
+        "Olive oil",
+        "Bolognese sauce",
+        "Spaghetti"
+      ],
+      "ru": [
+        "Зелень",
+        "Пармезан",
+        "Сливочное масло",
+        "Оливковое масло",
+        "Соус болоньезе",
+        "Спагетти"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "بارميزان",
+        "زبدة",
+        "زيت زيتون",
+        "صلصة بولونيز",
+        "سباغيتي"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 49
+      },
+      {
+        "y": 60
+      }
+    ]
   },
   {
     "id": 186,
@@ -5606,7 +11198,13 @@ window.MENU_DATA = [
     "price": 14.0,
     "image": "assets/1780673579970-rz97ery.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Reyhan",
+      "Parmezan",
+      "Zeytun yağı",
+      "Pomidor",
+      "Penne"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709601969-eznxfjx__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Penne Arrabbiata",
@@ -5619,7 +11217,47 @@ window.MENU_DATA = [
       "en": "Penne Arrabbiata",
       "ru": "Пенне арраббьята",
       "ar": "بيني أرابياتا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Basil",
+        "Parmesan",
+        "Olive oil",
+        "Tomato",
+        "Penne"
+      ],
+      "ru": [
+        "Базилик",
+        "Пармезан",
+        "Оливковое масло",
+        "Помидор",
+        "Пенне"
+      ],
+      "ar": [
+        "ريحان",
+        "بارميزان",
+        "زيت زيتون",
+        "طماطم",
+        "بيني"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 26
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 187,
@@ -5630,7 +11268,13 @@ window.MENU_DATA = [
     "price": 14.0,
     "image": "assets/1780673622370-tzmnyoc.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Reyhan",
+      "Albalı pomidor",
+      "Parmezan",
+      "Pesto sousu",
+      "Penne"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780738718855-xnwhfs0__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Pesto Penne",
@@ -5643,7 +11287,47 @@ window.MENU_DATA = [
       "en": "Pesto Penne",
       "ru": "Пенне песто",
       "ar": "بيني بيستو"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Basil",
+        "Cherry tomatoes",
+        "Parmesan",
+        "Pesto sauce",
+        "Penne"
+      ],
+      "ru": [
+        "Базилик",
+        "Черри",
+        "Пармезан",
+        "Соус песто",
+        "Пенне"
+      ],
+      "ar": [
+        "ريحان",
+        "طماطم كرزية",
+        "بارميزان",
+        "صلصة البيستو",
+        "بيني"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 57
+      }
+    ]
   },
   {
     "id": 188,
@@ -5654,7 +11338,13 @@ window.MENU_DATA = [
     "price": 20.0,
     "image": "assets/1780673715418-zurfa5w.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Reyhan",
+      "Parmezan",
+      "Qiymə",
+      "Pomidor sousu",
+      "Riqatoni"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709614681-z0441g7__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Rigatoni",
@@ -5667,7 +11357,47 @@ window.MENU_DATA = [
       "en": "Rigatoni",
       "ru": "Ригатони",
       "ar": "ريغاتوني"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Basil",
+        "Parmesan",
+        "Minced meat",
+        "Tomato sauce",
+        "Rigatoni"
+      ],
+      "ru": [
+        "Базилик",
+        "Пармезан",
+        "Фарш",
+        "Томатный соус",
+        "Ригатони"
+      ],
+      "ar": [
+        "ريحان",
+        "بارميزان",
+        "لحم مفروم",
+        "صلصة الطماطم",
+        "ريغاتوني"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 35
+      },
+      {
+        "y": 45
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 189,
@@ -5678,7 +11408,14 @@ window.MENU_DATA = [
     "price": 18.0,
     "image": "assets/1793393278899-ldcuvxx.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Pesto sousu",
+      "Sous",
+      "Pomidor",
+      "Krevetka",
+      "Linquini"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793393308185-8c9zlia.mp4",
     "name_i18n": {
       "az": "Linguini & Prawn Bisque",
@@ -5691,7 +11428,53 @@ window.MENU_DATA = [
       "en": "Linguini & Prawn Bisque",
       "ru": "Лингвини с биском из креветок",
       "ar": "لينغويني مع بيسك الروبيان"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Pesto sauce",
+        "Sauce",
+        "Tomato",
+        "Shrimp",
+        "Linguine"
+      ],
+      "ru": [
+        "Зелень",
+        "Соус песто",
+        "Соус",
+        "Помидор",
+        "Креветки",
+        "Лингвини"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "صلصة البيستو",
+        "صلصة",
+        "طماطم",
+        "روبيان",
+        "لينغويني"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 49
+      },
+      {
+        "y": 60
+      }
+    ]
   },
   {
     "id": 190,
@@ -5750,7 +11533,11 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1780670279564-lx7bfh5.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Motsarella",
+      "Pomidor sousu",
+      "Xəmir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709058121-yxt8eim__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Margarita Pizza",
@@ -5763,7 +11550,35 @@ window.MENU_DATA = [
       "en": "Margherita Pizza",
       "ru": "Пицца Маргарита",
       "ar": "بيتزا مارغريتا"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mozzarella",
+        "Tomato sauce",
+        "Dough"
+      ],
+      "ru": [
+        "Моцарелла",
+        "Томатный соус",
+        "Тесто"
+      ],
+      "ar": [
+        "موزاريلا",
+        "صلصة الطماطم",
+        "عجينة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 20
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 53
+      }
+    ]
   },
   {
     "id": 193,
@@ -5774,7 +11589,14 @@ window.MENU_DATA = [
     "price": 23.0,
     "image": "assets/1780670414404-unjvjyl.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Motsarella",
+      "Dorblu",
+      "Parmezan",
+      "Çedder",
+      "Pomidor sousu",
+      "Xəmir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709082935-ikvpgw8__opt-video-640w.mp4",
     "name_i18n": {
       "az": "4 Pendir Pizza",
@@ -5787,7 +11609,53 @@ window.MENU_DATA = [
       "en": "4 Cheese Pizza",
       "ru": "Пицца 4 сыра",
       "ar": "بيتزا 4 أجبان"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mozzarella",
+        "Dorblu cheese",
+        "Parmesan",
+        "Cheddar",
+        "Tomato sauce",
+        "Dough"
+      ],
+      "ru": [
+        "Моцарелла",
+        "Дорблю",
+        "Пармезан",
+        "Чеддер",
+        "Томатный соус",
+        "Тесто"
+      ],
+      "ar": [
+        "موزاريلا",
+        "جبنة دوربلو",
+        "بارميزان",
+        "شيدر",
+        "صلصة الطماطم",
+        "عجينة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 34
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 54
+      },
+      {
+        "y": 65
+      }
+    ]
   },
   {
     "id": 194,
@@ -5798,7 +11666,13 @@ window.MENU_DATA = [
     "price": 19.0,
     "image": "assets/1780670323735-kdgy9pg.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Motsarella",
+      "Toyuq",
+      "Göbələk",
+      "Pomidor sousu",
+      "Xəmir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780743164489-g2md4wm__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Polo Fungi Pizza",
@@ -5811,7 +11685,47 @@ window.MENU_DATA = [
       "en": "Pollo Funghi Pizza",
       "ru": "Пицца Полло фунги",
       "ar": "بيتزا بولو فونغي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mozzarella",
+        "Chicken",
+        "Mushrooms",
+        "Tomato sauce",
+        "Dough"
+      ],
+      "ru": [
+        "Моцарелла",
+        "Курица",
+        "Грибы",
+        "Томатный соус",
+        "Тесто"
+      ],
+      "ar": [
+        "موزاريلا",
+        "دجاج",
+        "فطر",
+        "صلصة الطماطم",
+        "عجينة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 33
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 195,
@@ -5822,7 +11736,15 @@ window.MENU_DATA = [
     "price": 19.0,
     "image": "assets/1780670503725-zuxgefw.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Bibər",
+      "BBQ sousu",
+      "Toyuq",
+      "Qarğıdalı",
+      "Motsarella",
+      "Pomidor sousu",
+      "Xəmir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1781002496743-lm2ys6w.mp4",
     "name_i18n": {
       "az": "BBQ Pizza",
@@ -5835,7 +11757,59 @@ window.MENU_DATA = [
       "en": "BBQ Pizza",
       "ru": "Пицца BBQ",
       "ar": "بيتزا باربكيو"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Bell pepper",
+        "BBQ sauce",
+        "Chicken",
+        "Corn",
+        "Mozzarella",
+        "Tomato sauce",
+        "Dough"
+      ],
+      "ru": [
+        "Болгарский перец",
+        "Соус барбекю",
+        "Курица",
+        "Кукуруза",
+        "Моцарелла",
+        "Томатный соус",
+        "Тесто"
+      ],
+      "ar": [
+        "فلفل ملوّن",
+        "صلصة باربكيو",
+        "دجاج",
+        "ذرة",
+        "موزاريلا",
+        "صلصة الطماطم",
+        "عجينة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 6
+      },
+      {
+        "y": 15
+      },
+      {
+        "y": 27
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 45
+      },
+      {
+        "y": 54
+      },
+      {
+        "y": 66
+      }
+    ]
   },
   {
     "id": 196,
@@ -5846,7 +11820,17 @@ window.MENU_DATA = [
     "price": 22.0,
     "image": "assets/1780670194624-hg503sc.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Pepperoni",
+      "Göbələk",
+      "Qarğıdalı",
+      "Bibər",
+      "Toyuq",
+      "Zeytun",
+      "Motsarella",
+      "Pomidor sousu",
+      "Xəmir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780744119567-bokdw6u__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Qarışıq Pizza",
@@ -5859,7 +11843,71 @@ window.MENU_DATA = [
       "en": "Mixed Pizza",
       "ru": "Пицца ассорти",
       "ar": "بيتزا مشكّلة"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Pepperoni",
+        "Mushrooms",
+        "Corn",
+        "Bell pepper",
+        "Chicken",
+        "Olives",
+        "Mozzarella",
+        "Tomato sauce",
+        "Dough"
+      ],
+      "ru": [
+        "Пепперони",
+        "Грибы",
+        "Кукуруза",
+        "Болгарский перец",
+        "Курица",
+        "Оливки",
+        "Моцарелла",
+        "Томатный соус",
+        "Тесто"
+      ],
+      "ar": [
+        "بيبروني",
+        "فطر",
+        "ذرة",
+        "فلفل ملوّن",
+        "دجاج",
+        "زيتون",
+        "موزاريلا",
+        "صلصة الطماطم",
+        "عجينة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 7
+      },
+      {
+        "y": 13
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 35
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 50
+      },
+      {
+        "y": 59
+      },
+      {
+        "y": 68
+      }
+    ]
   },
   {
     "id": 197,
@@ -5870,7 +11918,12 @@ window.MENU_DATA = [
     "price": 20.0,
     "image": "assets/1780670456589-hg6zd39.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Pepperoni",
+      "Motsarella",
+      "Pomidor sousu",
+      "Xəmir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709518640-35l22wh__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Pepperoni Pizza",
@@ -5883,7 +11936,41 @@ window.MENU_DATA = [
       "en": "Pepperoni Pizza",
       "ru": "Пицца пепперони",
       "ar": "بيتزا بيبروني"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Pepperoni",
+        "Mozzarella",
+        "Tomato sauce",
+        "Dough"
+      ],
+      "ru": [
+        "Пепперони",
+        "Моцарелла",
+        "Томатный соус",
+        "Тесто"
+      ],
+      "ar": [
+        "بيبروني",
+        "موزاريلا",
+        "صلصة الطماطم",
+        "عجينة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 198,
@@ -5894,7 +11981,16 @@ window.MENU_DATA = [
     "price": 22.0,
     "image": "assets/1780670529795-1nlh7rf.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Roket",
+      "Mal əti",
+      "Pomidor",
+      "Göbələk",
+      "Bibər",
+      "Motsarella",
+      "Pomidor sousu",
+      "Xəmir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709534900-2d5q5i4__opt-video-640w.mp4",
     "name_i18n": {
       "az": "New York Pizza",
@@ -5907,7 +12003,65 @@ window.MENU_DATA = [
       "en": "New York Pizza",
       "ru": "Пицца Нью-Йорк",
       "ar": "بيتزا نيويورك"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Rocket",
+        "Beef",
+        "Tomato",
+        "Mushrooms",
+        "Bell pepper",
+        "Mozzarella",
+        "Tomato sauce",
+        "Dough"
+      ],
+      "ru": [
+        "Руккола",
+        "Говядина",
+        "Помидор",
+        "Грибы",
+        "Болгарский перец",
+        "Моцарелла",
+        "Томатный соус",
+        "Тесто"
+      ],
+      "ar": [
+        "جرجير",
+        "لحم بقري",
+        "طماطم",
+        "فطر",
+        "فلفل ملوّن",
+        "موزاريلا",
+        "صلصة الطماطم",
+        "عجينة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 24
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 39
+      },
+      {
+        "y": 45
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 59
+      },
+      {
+        "y": 67
+      }
+    ]
   },
   {
     "id": 199,
@@ -5918,7 +12072,16 @@ window.MENU_DATA = [
     "price": 22.0,
     "image": "assets/1780670237616-9e7b32p.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Parmezan",
+      "Toyuq",
+      "Albalı pomidor",
+      "Aysberq",
+      "Motsarella",
+      "Sezar sousu",
+      "Pomidor sousu",
+      "Xəmir"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1781002452653-5zr6nz4.mp4",
     "name_i18n": {
       "az": "Sezar Pizza",
@@ -5931,7 +12094,65 @@ window.MENU_DATA = [
       "en": "Caesar Pizza",
       "ru": "Пицца Цезарь",
       "ar": "بيتزا سيزر"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Parmesan",
+        "Chicken",
+        "Cherry tomatoes",
+        "Iceberg lettuce",
+        "Mozzarella",
+        "Caesar sauce",
+        "Tomato sauce",
+        "Dough"
+      ],
+      "ru": [
+        "Пармезан",
+        "Курица",
+        "Черри",
+        "Айсберг",
+        "Моцарелла",
+        "Соус цезарь",
+        "Томатный соус",
+        "Тесто"
+      ],
+      "ar": [
+        "بارميزان",
+        "دجاج",
+        "طماطم كرزية",
+        "خس آيسبرغ",
+        "موزاريلا",
+        "صلصة سيزر",
+        "صلصة الطماطم",
+        "عجينة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 5
+      },
+      {
+        "y": 13
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 39
+      },
+      {
+        "y": 47
+      },
+      {
+        "y": 56
+      },
+      {
+        "y": 66
+      }
+    ]
   },
   {
     "id": 200,
@@ -5942,7 +12163,12 @@ window.MENU_DATA = [
     "price": 19.0,
     "image": "assets/1780674286034-b789a8r.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Sous",
+      "Toyuq",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709682342-a26cpso__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Langet Toyuq",
@@ -5955,7 +12181,41 @@ window.MENU_DATA = [
       "en": "Chicken Langet",
       "ru": "Лангет из курицы",
       "ar": "لانغيت الدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Sauce",
+        "Chicken",
+        "Rice"
+      ],
+      "ru": [
+        "Зелень",
+        "Соус",
+        "Курица",
+        "Рис"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "صلصة",
+        "دجاج",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 18
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 201,
@@ -5966,7 +12226,12 @@ window.MENU_DATA = [
     "price": 30.0,
     "image": "assets/1780674510462-kf4pmqu.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Sous",
+      "Mal əti",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709697316-h1a8ej7__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Langet Ət",
@@ -5979,7 +12244,41 @@ window.MENU_DATA = [
       "en": "Beef Langet",
       "ru": "Лангет из говядины",
       "ar": "لانغيت اللحم"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Sauce",
+        "Beef",
+        "Rice"
+      ],
+      "ru": [
+        "Зелень",
+        "Соус",
+        "Говядина",
+        "Рис"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "صلصة",
+        "لحم بقري",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 202,
@@ -5990,7 +12289,15 @@ window.MENU_DATA = [
     "price": 22.0,
     "image": "assets/1780674042169-go194rk.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Mikrogöyərti",
+      "Sous",
+      "Toyuq",
+      "Qaymaq",
+      "Parmezan",
+      "Pesto",
+      "Rizotto"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709715287-9jkx8fo__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Rizzoto Toyuq",
@@ -6003,7 +12310,59 @@ window.MENU_DATA = [
       "en": "Chicken Risotto",
       "ru": "Ризотто с курицей",
       "ar": "ريزوتو بالدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Microgreens",
+        "Sauce",
+        "Chicken",
+        "Cream",
+        "Parmesan",
+        "Pesto",
+        "Risotto"
+      ],
+      "ru": [
+        "Микрозелень",
+        "Соус",
+        "Курица",
+        "Сливки",
+        "Пармезан",
+        "Песто",
+        "Ризотто"
+      ],
+      "ar": [
+        "براعم خضراء",
+        "صلصة",
+        "دجاج",
+        "قشطة",
+        "بارميزان",
+        "بيستو",
+        "ريزوتو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 20
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 59
+      }
+    ]
   },
   {
     "id": 203,
@@ -6014,7 +12373,13 @@ window.MENU_DATA = [
     "price": 22.0,
     "image": "assets/1780675107353-7hjs9ss.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Mikrogöyərti",
+      "Limon sousu",
+      "Göbələk",
+      "Toyuq",
+      "Kartof püresi"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709750889-2orllht__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Toyuq & Limon sous",
@@ -6027,7 +12392,47 @@ window.MENU_DATA = [
       "en": "Chicken with Lemon Sauce",
       "ru": "Курица с лимонным соусом",
       "ar": "دجاج بصلصة الليمون"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Microgreens",
+        "Lemon sauce",
+        "Mushrooms",
+        "Chicken",
+        "Mashed potatoes"
+      ],
+      "ru": [
+        "Микрозелень",
+        "Лимонный соус",
+        "Грибы",
+        "Курица",
+        "Картофельное пюре"
+      ],
+      "ar": [
+        "براعم خضراء",
+        "صلصة الليمون",
+        "فطر",
+        "دجاج",
+        "بطاطس مهروسة"
+      ]
+    },
+    "labels": [
+      {
+        "y": 13
+      },
+      {
+        "y": 25
+      },
+      {
+        "y": 35
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 59
+      }
+    ]
   },
   {
     "id": 204,
@@ -6038,7 +12443,15 @@ window.MENU_DATA = [
     "price": 35.0,
     "image": "assets/1780674103938-v25t5po.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Mikrogöyərti",
+      "Sous",
+      "Dana əti",
+      "Qaymaq",
+      "Parmezan",
+      "Pesto",
+      "Rizotto"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709728055-w7d2ep5__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Rizotto Can Əti",
@@ -6051,7 +12464,59 @@ window.MENU_DATA = [
       "en": "Veal Risotto",
       "ru": "Ризотто с телятиной",
       "ar": "ريزوتو بلحم العجل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Microgreens",
+        "Sauce",
+        "Veal",
+        "Cream",
+        "Parmesan",
+        "Pesto",
+        "Risotto"
+      ],
+      "ru": [
+        "Микрозелень",
+        "Соус",
+        "Телятина",
+        "Сливки",
+        "Пармезан",
+        "Песто",
+        "Ризотто"
+      ],
+      "ar": [
+        "براعم خضراء",
+        "صلصة",
+        "لحم عجل",
+        "قشطة",
+        "بارميزان",
+        "بيستو",
+        "ريزوتو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 33
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 58
+      },
+      {
+        "y": 69
+      }
+    ]
   },
   {
     "id": 205,
@@ -6062,7 +12527,15 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1780675208657-sz0t4a8.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "Brüssel kələmi",
+      "Sukini",
+      "Brokoli",
+      "Bibər",
+      "Kartof",
+      "Toyuq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709830944-kbm7m67__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Toyuq Tərəvəz ilə",
@@ -6075,7 +12548,59 @@ window.MENU_DATA = [
       "en": "Chicken with Vegetables",
       "ru": "Курица с овощами",
       "ar": "دجاج بالخضار"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Brussels sprouts",
+        "Zucchini",
+        "Broccoli",
+        "Bell pepper",
+        "Potatoes",
+        "Chicken"
+      ],
+      "ru": [
+        "Соус",
+        "Брюссельская капуста",
+        "Цукини",
+        "Брокколи",
+        "Болгарский перец",
+        "Картофель",
+        "Курица"
+      ],
+      "ar": [
+        "صلصة",
+        "كرنب بروكسل",
+        "كوسا",
+        "بروكلي",
+        "فلفل ملوّن",
+        "بطاطس",
+        "دجاج"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 29
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 45
+      },
+      {
+        "y": 53
+      },
+      {
+        "y": 64
+      }
+    ]
   },
   {
     "id": 206,
@@ -6086,7 +12611,15 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1780673973563-3usy9ax.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Yaşıllıq",
+      "Kök",
+      "Göbələk",
+      "Qaymaq",
+      "Toyuq filesi",
+      "Yaşıl noxud",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709841238-hj84tig__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Frikase Toyuq",
@@ -6099,7 +12632,59 @@ window.MENU_DATA = [
       "en": "Chicken Fricassee",
       "ru": "Фрикасе из курицы",
       "ar": "فريكاسيه الدجاج"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Carrot",
+        "Mushrooms",
+        "Cream",
+        "Chicken fillet",
+        "Green peas",
+        "Rice"
+      ],
+      "ru": [
+        "Зелень",
+        "Морковь",
+        "Грибы",
+        "Сливки",
+        "Куриное филе",
+        "Зелёный горошек",
+        "Рис"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "جزر",
+        "فطر",
+        "قشطة",
+        "فيليه دجاج",
+        "بازلاء",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 48
+      },
+      {
+        "y": 56
+      },
+      {
+        "y": 65
+      }
+    ]
   },
   {
     "id": 207,
@@ -6110,7 +12695,14 @@ window.MENU_DATA = [
     "price": 17.0,
     "image": "assets/1780673919721-kqgtkfx.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Küncüt",
+      "Teriyaki sousu",
+      "Lobya",
+      "Bibər",
+      "Toyuq",
+      "Düyü"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709856541-imzzres__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Asiya Sayağı Toyuq & Düyü",
@@ -6123,7 +12715,53 @@ window.MENU_DATA = [
       "en": "Asian-Style Chicken & Rice",
       "ru": "Курица с рисом по-азиатски",
       "ar": "دجاج وأرز على الطريقة الآسيوية"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sesame",
+        "Teriyaki sauce",
+        "Beans",
+        "Bell pepper",
+        "Chicken",
+        "Rice"
+      ],
+      "ru": [
+        "Кунжут",
+        "Соус терияки",
+        "Фасоль",
+        "Болгарский перец",
+        "Курица",
+        "Рис"
+      ],
+      "ar": [
+        "سمسم",
+        "صلصة ترياكي",
+        "فاصولياء",
+        "فلفل ملوّن",
+        "دجاج",
+        "أرز"
+      ]
+    },
+    "labels": [
+      {
+        "y": 10
+      },
+      {
+        "y": 19
+      },
+      {
+        "y": 28
+      },
+      {
+        "y": 37
+      },
+      {
+        "y": 48
+      },
+      {
+        "y": 59
+      }
+    ]
   },
   {
     "id": 208,
@@ -6134,7 +12772,12 @@ window.MENU_DATA = [
     "price": 37.0,
     "image": "assets/1780674566493-z89f8pl.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "Qulançar",
+      "Kartof",
+      "Dana steyki"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709870180-8hgsti3__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Can Əti Steyk",
@@ -6147,7 +12790,41 @@ window.MENU_DATA = [
       "en": "Veal Steak",
       "ru": "Стейк из телятины",
       "ar": "ستيك لحم العجل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Asparagus",
+        "Potatoes",
+        "Veal steak"
+      ],
+      "ru": [
+        "Соус",
+        "Спаржа",
+        "Картофель",
+        "Стейк из телятины"
+      ],
+      "ar": [
+        "صلصة",
+        "هليون",
+        "بطاطس",
+        "ستيك لحم العجل"
+      ]
+    },
+    "labels": [
+      {
+        "y": 12
+      },
+      {
+        "y": 27
+      },
+      {
+        "y": 43
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 209,
@@ -6158,7 +12835,13 @@ window.MENU_DATA = [
     "price": 49.0,
     "image": "assets/1780675255047-43s2s6k.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "Parmezan",
+      "Göyərti",
+      "Kartof fri",
+      "Riabey steyki"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780709892654-nkpeu80__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Riabey Steyk",
@@ -6171,7 +12854,47 @@ window.MENU_DATA = [
       "en": "Ribeye Steak",
       "ru": "Стейк рибай",
       "ar": "ستيك ريب آي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Parmesan",
+        "Greens",
+        "French fries",
+        "Ribeye steak"
+      ],
+      "ru": [
+        "Соус",
+        "Пармезан",
+        "Зелень",
+        "Картофель фри",
+        "Стейк рибай"
+      ],
+      "ar": [
+        "صلصة",
+        "بارميزان",
+        "خضار ورقية",
+        "بطاطس مقلية",
+        "ستيك ريب آي"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 25
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 67
+      }
+    ]
   },
   {
     "id": 210,
@@ -6182,7 +12905,14 @@ window.MENU_DATA = [
     "price": 16.0,
     "image": "assets/1780675151712-fsh1e6o.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Teriyaki sousu",
+      "Toyuq",
+      "Yerkökü",
+      "Brokoli",
+      "Kartof",
+      "Yaşıl noxud"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780710088098-pp1jjnv__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Toyuq Teryaki",
@@ -6195,7 +12925,53 @@ window.MENU_DATA = [
       "en": "Chicken Teriyaki",
       "ru": "Курица терияки",
       "ar": "دجاج ترياكي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Teriyaki sauce",
+        "Chicken",
+        "Carrot",
+        "Broccoli",
+        "Potatoes",
+        "Green peas"
+      ],
+      "ru": [
+        "Соус терияки",
+        "Курица",
+        "Морковь",
+        "Брокколи",
+        "Картофель",
+        "Зелёный горошек"
+      ],
+      "ar": [
+        "صلصة ترياكي",
+        "دجاج",
+        "جزر",
+        "بروكلي",
+        "بطاطس",
+        "بازلاء"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 62
+      }
+    ]
   },
   {
     "id": 211,
@@ -6206,7 +12982,15 @@ window.MENU_DATA = [
     "price": 32.0,
     "image": "assets/1780675052045-ybo6as3.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "İspanaq",
+      "Albalı pomidor",
+      "Bibər",
+      "Sukini",
+      "Kartof",
+      "Qızıl balıq"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780710870320-nz42b00__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Qızıl Balıq & Tərəvəz",
@@ -6219,7 +13003,59 @@ window.MENU_DATA = [
       "en": "Salmon & Vegetables",
       "ru": "Лосось с овощами",
       "ar": "سلمون مع الخضار"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Spinach",
+        "Cherry tomatoes",
+        "Bell pepper",
+        "Zucchini",
+        "Potatoes",
+        "Salmon"
+      ],
+      "ru": [
+        "Соус",
+        "Шпинат",
+        "Черри",
+        "Болгарский перец",
+        "Цукини",
+        "Картофель",
+        "Лосось"
+      ],
+      "ar": [
+        "صلصة",
+        "سبانخ",
+        "طماطم كرزية",
+        "فلفل ملوّن",
+        "كوسا",
+        "بطاطس",
+        "سلمون"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 47
+      },
+      {
+        "y": 55
+      },
+      {
+        "y": 66
+      }
+    ]
   },
   {
     "id": 212,
@@ -6230,7 +13066,14 @@ window.MENU_DATA = [
     "price": 19.0,
     "image": "assets/1780996845694-ihovc0q.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "Xardal sousu",
+      "Parmezan",
+      "Lobya",
+      "Göyərti",
+      "Şnitsel"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780998948165-62entv2.mp4",
     "name_i18n": {
       "az": "Şnitsel",
@@ -6243,7 +13086,53 @@ window.MENU_DATA = [
       "en": "Schnitzel",
       "ru": "Шницель",
       "ar": "شنيتزل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Mustard sauce",
+        "Parmesan",
+        "Beans",
+        "Greens",
+        "Schnitzel"
+      ],
+      "ru": [
+        "Соус",
+        "Горчичный соус",
+        "Пармезан",
+        "Фасоль",
+        "Зелень",
+        "Шницель"
+      ],
+      "ar": [
+        "صلصة",
+        "صلصة الخردل",
+        "بارميزان",
+        "فاصولياء",
+        "خضار ورقية",
+        "شنيتزل"
+      ]
+    },
+    "labels": [
+      {
+        "y": 15
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 32
+      },
+      {
+        "y": 40
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 63
+      }
+    ]
   },
   {
     "id": 213,
@@ -6254,7 +13143,13 @@ window.MENU_DATA = [
     "price": 25.0,
     "image": "assets/1780674772517-oxzym4u.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Mikrogöyərti",
+      "Albalı sousu",
+      "Albalı",
+      "Dana əti",
+      "Kartof"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780710278738-6kt2fv0__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Albalı & Can Əti",
@@ -6267,7 +13162,47 @@ window.MENU_DATA = [
       "en": "Sour Cherry & Veal",
       "ru": "Телятина с вишней",
       "ar": "لحم العجل بالكرز الحامض"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Microgreens",
+        "Sour cherry sauce",
+        "Sour cherry",
+        "Veal",
+        "Potatoes"
+      ],
+      "ru": [
+        "Микрозелень",
+        "Вишнёвый соус",
+        "Вишня",
+        "Телятина",
+        "Картофель"
+      ],
+      "ar": [
+        "براعم خضراء",
+        "صلصة الكرز",
+        "كرز حامض",
+        "لحم عجل",
+        "بطاطس"
+      ]
+    },
+    "labels": [
+      {
+        "y": 11
+      },
+      {
+        "y": 23
+      },
+      {
+        "y": 35
+      },
+      {
+        "y": 46
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 214,
@@ -6278,7 +13213,14 @@ window.MENU_DATA = [
     "price": 30.0,
     "image": "assets/1780675295444-dgpfcxn.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Göyərti",
+      "Mal əti",
+      "Kartof",
+      "Pomidor",
+      "Ağ pendir",
+      "Soğan"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1781004219042-5ool2ln.mp4",
     "name_i18n": {
       "az": "Çoban Qovurma",
@@ -6291,7 +13233,53 @@ window.MENU_DATA = [
       "en": "Shepherd's Qovurma",
       "ru": "Чобан говурма",
       "ar": "قورمة الراعي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Greens",
+        "Beef",
+        "Potatoes",
+        "Tomato",
+        "White cheese",
+        "Onion"
+      ],
+      "ru": [
+        "Зелень",
+        "Говядина",
+        "Картофель",
+        "Помидор",
+        "Белый сыр",
+        "Лук"
+      ],
+      "ar": [
+        "خضار ورقية",
+        "لحم بقري",
+        "بطاطس",
+        "طماطم",
+        "جبنة بيضاء",
+        "بصل"
+      ]
+    },
+    "labels": [
+      {
+        "y": 9
+      },
+      {
+        "y": 21
+      },
+      {
+        "y": 31
+      },
+      {
+        "y": 41
+      },
+      {
+        "y": 50
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 215,
@@ -6302,7 +13290,13 @@ window.MENU_DATA = [
     "price": 35.0,
     "image": "assets/1780674627902-dfzf0p9.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Sous",
+      "Çörək",
+      "Acı bibər",
+      "Albalı pomidor",
+      "Dana əti"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1780710328818-c6xn9x3__opt-video-640w.mp4",
     "name_i18n": {
       "az": "Can Əti Lokum",
@@ -6315,7 +13309,47 @@ window.MENU_DATA = [
       "en": "Veal Lokum",
       "ru": "Телятина локум",
       "ar": "لوكوم لحم العجل"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Sauce",
+        "Bread",
+        "Chili pepper",
+        "Cherry tomatoes",
+        "Veal"
+      ],
+      "ru": [
+        "Соус",
+        "Хлеб",
+        "Острый перец",
+        "Черри",
+        "Телятина"
+      ],
+      "ar": [
+        "صلصة",
+        "خبز",
+        "فلفل حار",
+        "طماطم كرزية",
+        "لحم عجل"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 30
+      },
+      {
+        "y": 42
+      },
+      {
+        "y": 52
+      },
+      {
+        "y": 64
+      }
+    ]
   },
   {
     "id": 216,
@@ -6326,7 +13360,16 @@ window.MENU_DATA = [
     "price": 15.0,
     "image": "assets/1793392796880-dhforhl.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Nanə",
+      "Nar",
+      "Kərə yağı",
+      "Göyərti",
+      "Düyü",
+      "Soğan",
+      "Qiymə",
+      "Üzüm yarpağı"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793392824262-e1eqo9p.mp4",
     "name_i18n": {
       "az": "Yarpaq dolması",
@@ -6339,7 +13382,65 @@ window.MENU_DATA = [
       "en": "Grape Leaf Dolma",
       "ru": "Долма в виноградных листьях",
       "ar": "دولمة ورق العنب"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Mint",
+        "Pomegranate",
+        "Butter",
+        "Greens",
+        "Rice",
+        "Onion",
+        "Minced meat",
+        "Grape leaves"
+      ],
+      "ru": [
+        "Мята",
+        "Гранат",
+        "Сливочное масло",
+        "Зелень",
+        "Рис",
+        "Лук",
+        "Фарш",
+        "Виноградные листья"
+      ],
+      "ar": [
+        "نعناع",
+        "رمان",
+        "زبدة",
+        "خضار ورقية",
+        "أرز",
+        "بصل",
+        "لحم مفروم",
+        "ورق العنب"
+      ]
+    },
+    "labels": [
+      {
+        "y": 14
+      },
+      {
+        "y": 22
+      },
+      {
+        "y": 29
+      },
+      {
+        "y": 36
+      },
+      {
+        "y": 44
+      },
+      {
+        "y": 51
+      },
+      {
+        "y": 59
+      },
+      {
+        "y": 68
+      }
+    ]
   },
   {
     "id": 217,
@@ -6350,7 +13451,13 @@ window.MENU_DATA = [
     "price": 23.0,
     "image": "assets/1793393065269-ho422yl.webp",
     "description": "",
-    "ingredients": [],
+    "ingredients": [
+      "Mikrogöyərti",
+      "Demi-qlas sousu",
+      "Brisket",
+      "Qaymaqlı sous",
+      "Orzo"
+    ],
     "video": "https://menu.mmg.az/metropol/uploads/1793393237079-k0y23vc.mp4",
     "name_i18n": {
       "az": "Beef Brisket à la Demi-Glace with Creamy Orzo",
@@ -6363,7 +13470,47 @@ window.MENU_DATA = [
       "en": "Beef Brisket à la Demi-Glace with Creamy Orzo",
       "ru": "Брискет с соусом демиглас и сливочным орзо",
       "ar": "بريسكت لحم بصلصة الديمي غلاس مع أورزو كريمي"
-    }
+    },
+    "ingredients_i18n": {
+      "en": [
+        "Microgreens",
+        "Demi-glace sauce",
+        "Brisket",
+        "Cream sauce",
+        "Orzo"
+      ],
+      "ru": [
+        "Микрозелень",
+        "Соус демиглас",
+        "Брискет",
+        "Сливочный соус",
+        "Орзо"
+      ],
+      "ar": [
+        "براعم خضراء",
+        "صلصة ديمي غلاس",
+        "بريسكت",
+        "صلصة كريمية",
+        "أورزو"
+      ]
+    },
+    "labels": [
+      {
+        "y": 22
+      },
+      {
+        "y": 29
+      },
+      {
+        "y": 38
+      },
+      {
+        "y": 49
+      },
+      {
+        "y": 58
+      }
+    ]
   },
   {
     "id": 218,

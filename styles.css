@@ -83,7 +83,7 @@
 .product-meta{border-top:0;margin-top:auto;justify-content:space-between}
 .complaint{background:none;border:0;padding:0;color:#9c9680;font-weight:500;font-size:12px}
 }
-.dw-body,.dw-foot,.dw-strip,.cat-count,.media-replay{display:none}
+.dw-body,.dw-foot,.dw-strip,.cat-count,.media-replay,.media-labels{display:none}
 /* Desktop dish window (as in the example) */
 @media(min-width:1024px){
 .product-dialog{width:min(calc(100% - 80px),1240px);height:min(90dvh,800px);max-height:90dvh;border-radius:34px;background:#070707}
@@ -124,3 +124,17 @@
 .dw-card b{font-size:19px;font-weight:600;color:#f1ead6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dw-card strong{font-size:18px;color:var(--gold)}
 }
+/* Ingredient labels over the last video frame (desktop) */
+@media(min-width:1024px){
+.media-labels:not([hidden]){display:block;position:absolute;inset:0;z-index:1;pointer-events:none;animation:mlIn .5s ease both}
+.ml{position:absolute;display:flex;align-items:center;gap:8px;transform:translateY(-50%)}
+.ml-r{flex-direction:row-reverse}
+.ml span{color:#e7c868;font-size:clamp(10px,.82vw,13px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;text-shadow:0 1px 4px #000,0 0 10px #000c;max-width:65%}
+.ml-l span{text-align:left}.ml-r span{text-align:right}
+.ml i{flex:1;min-width:14px;height:1px;background:linear-gradient(90deg,#e7c868cc,#e7c86855);position:relative}
+.ml-r i{background:linear-gradient(270deg,#e7c868cc,#e7c86855)}
+.ml i:after{content:'';position:absolute;top:-2px;width:5px;height:5px;border-radius:50%;background:#e7c868}
+.ml-l i:after{right:-2px}.ml-r i:after{left:-2px}
+}
+@keyframes mlIn{from{opacity:0}to{opacity:1}}
+@media(min-width:1024px){.ml-pt{position:absolute;transform:translate(-50%,-50%);padding:4px 9px;border:1px solid #e7c86866;border-radius:20px;background:#0c0b08d9;color:#e7c868;font-size:clamp(9px,.72vw,11px);font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;box-shadow:0 2px 8px #0006}}
