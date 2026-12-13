@@ -337,3 +337,37 @@ html[dir=rtl] .side-card .sc-count,html[dir=rtl] .side-card .sc-name{left:auto;r
 html[dir=rtl] .side-card .sc-name{left:42%}
 }
 @media(min-width:1024px){.side-categories button.side-card span.sc-name{font-size:17px;font-weight:800;color:#1d1a17;letter-spacing:0}.side-categories button.side-card span.sc-count{font-size:10px}}
+/* Light dialogs: search, Wi-Fi, language, location, complaint (phone + desktop) */
+dialog::backdrop{background:#2a1d1a80;backdrop-filter:blur(6px)}
+.utility-dialog{background:#f6f1ea;border:0;border-radius:28px;color:#1d1a17;box-shadow:0 25px 80px #2a1d1a40}
+.dialog-content h2{font:700 24px/1.2 Inter,system-ui,sans-serif;color:#1d1a17;letter-spacing:-.01em}
+.dialog-content p{color:#5d544c}
+.close-dialog{background:#fff;border:0;color:#1d1a17;box-shadow:0 2px 8px #2a1d1a14}
+.modal-link,.language-choice,.copy-button{background:#fff;border:0;border-radius:14px;color:#1d1a17;font-weight:600;box-shadow:0 2px 8px #2a1d1a12}
+.modal-link:first-of-type{background:#1d1a17;color:#fff}
+.language-choice.current{background:#1d1a17;color:#fff}
+.address-label{color:#c0392b;font-weight:700}
+.search-input{background:#fff;border:1px solid #e0d6c8;border-radius:14px;color:#1d1a17}
+.search-input:focus{border-color:#c0392b}
+.search-input::placeholder{color:#a0958a}
+.search-results{scrollbar-width:thin}
+.search-result{border-bottom:1px solid #e7ddd0;color:#1d1a17}
+.search-result img{border-radius:12px}
+.search-result span{font-weight:600}
+.search-result strong{color:#c0392b}
+.empty{color:#8c8178}
+.toast{background:#1d1a17;border:0;color:#fff}
+/* Page background everywhere */
+html,body{background:#ece4d9}
+html{color-scheme:light}
+/* Retire the old dark/gold palette everywhere */
+:root{--gold:#c0392b;--gold-light:#1d1a17;--border:#e0d6c8;--ink:#ece4d9;--panel:#f6f1ea;--white:#1d1a17;color-scheme:light;background:#ece4d9;color:#1d1a17}
+.product-dialog{border-color:transparent}
+.kcal,.kcal svg{color:#8c8178}
+.complaint{background:#fff;border:1px solid #e0d6c8;color:#c0392b}
+.media-replay:not([hidden]){background:#fffffff0;color:#1d1a17;border:0}
+.ml span{color:#fff}
+.ml i{background:linear-gradient(90deg,#ffffffcc,#ffffff55)}
+.ml-r i{background:linear-gradient(270deg,#ffffffcc,#ffffff55)}
+.ml i:after{background:#c0392b}
+.ml-pt{background:#fffffff0;border:0;color:#1d1a17}
