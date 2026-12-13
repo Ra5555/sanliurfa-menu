@@ -112,7 +112,8 @@
     if(d.open)d.querySelectorAll('video').forEach(v=>v.pause());
     opener=document.activeElement;
     const hasExtra=p.video||p.ingredients.length;
-    $('#product-content').innerHTML=`<div class="product-media"><img src="${p.image}" alt="${esc(p.name)}">${p.video?`<video src="${esc(p.video)}" poster="${p.image}" muted playsinline loop preload="metadata" hidden aria-label="${esc(p.name)} videosu"></video>`:''}</div><button class="product-close" data-close aria-label="${t('close')}"><span class="icon-back">${icon('back')}</span><span class="icon-close">${icon('close')}</span></button><div class="product-sheet"><div class="sheet-handle"></div>${hasExtra?`<button class="ingredients-toggle" data-toggle-ingredients aria-expanded="false">${t('viewIngredients')}${icon('chevron')}</button>`:''}<div class="product-category">${esc(p.category)}</div><div class="product-card"><h2>${esc(p.name)}</h2><strong class="price-pill">${money(p.price)}</strong></div>${p.ingredients.length?`<div class="ingredients-panel" hidden><h3 class="related-title">${t('ingredients')}</h3><ul class="ingredient-list">${p.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${p.description?`<p class="product-description">${esc(p.description)}</p>`:''}<div class="product-meta"><span class="kcal">${icon('flame')}${p.kcal?`${esc(p.kcal)} ${t('kcal')}`:'—'}</span><button class="complaint" data-action="complaint">${icon('flag')}${t('complaint')}</button></div></div>`;
+    $('#product-content').innerHTML=`<div class="product-media"><img src="${p.image}" alt="${esc(p.name)}">${p.video?`<video src="${esc(p.video)}" poster="${p.image}" muted playsinline loop preload="metadata" hidden aria-label="${esc(p.name)} videosu"></video><div class="swipe-hint" aria-hidden="true">${icon('chevron')}</div>`:''}</div><button class="product-close" data-close aria-label="${t('close')}"><span class="icon-back">${icon('back')}</span><span class="icon-close">${icon('close')}</span></button><div class="product-sheet"><div class="sheet-handle"></div>${hasExtra?`<button class="ingredients-toggle" data-toggle-ingredients aria-expanded="false">${t('viewIngredients')}${icon('chevron')}</button>`:''}<div class="product-category">${esc(p.category)}</div><div class="product-card"><h2>${esc(p.name)}</h2><strong class="price-pill">${money(p.price)}</strong></div>${p.ingredients.length?`<div class="ingredients-panel" hidden><h3 class="related-title">${t('ingredients')}</h3><ul class="ingredient-list">${p.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${p.description?`<p class="product-description">${esc(p.description)}</p>`:''}<div class="product-meta"><span class="kcal">${icon('flame')}${p.kcal?`${esc(p.kcal)} ${t('kcal')}`:'—'}</span><button class="complaint" data-action="complaint">${icon('flag')}${t('complaint')}</button></div></div>`;
+    d.classList.remove('video-mode');
     if(!d.open)d.showModal();d.scrollTop=0;document.body.classList.add('modal-open');
     history.replaceState(null,'','#product-'+p.id);
   }
@@ -162,6 +163,25 @@
     const v=$('#product-content video'),img=$('#product-content .product-media img');
     if(v){v.hidden=!open;if(img)img.style.visibility=open?'hidden':'';if(open){v.currentTime=0;v.play().catch(()=>{});}else v.pause();}
   }
+  function setVideoMode(on){
+    const d=$('#product-dialog'),v=$('#product-content video'),img=$('#product-content .product-media img');
+    if(!v||d.classList.contains('video-mode')===on)return;
+    const toggle=$('#product-content [data-toggle-ingredients]'),ingOpen=toggle&&toggle.getAttribute('aria-expanded')==='true';
+    d.classList.toggle('video-mode',on);
+    if(on){d.scrollTop=0;v.hidden=false;if(img)img.style.visibility='hidden';v.currentTime=0;v.play().catch(()=>{});}
+    else if(!ingOpen){v.pause();v.hidden=true;if(img)img.style.visibility='';}
+  }
+  (()=>{
+    const d=$('#product-dialog');let y0=null,atTop=false;
+    d.addEventListener('touchstart',e=>{if(window.innerWidth>=1024||e.touches.length>1){y0=null;return;}y0=e.touches[0].clientY;atTop=d.scrollTop<=0;},{passive:true});
+    d.addEventListener('touchend',e=>{
+      if(y0===null)return;const dy=e.changedTouches[0].clientY-y0;y0=null;
+      if(dy>70&&atTop&&!d.classList.contains('video-mode'))setVideoMode(true);
+      else if(dy<-70&&d.classList.contains('video-mode'))setVideoMode(false);
+    },{passive:true});
+    d.addEventListener('close',()=>d.classList.remove('video-mode'));
+    d.addEventListener('click',e=>{if(e.target.closest('.swipe-hint'))setVideoMode(false);});
+  })();
   function toast(text){$('#toast').textContent=text;$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),2200)}
   const initial=location.hash.match(/^#product-(\d+)$/);if(initial)openProduct(initial[1]);
 })();

@@ -23,6 +23,18 @@
 .complaint{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border:1px solid #d0505a;border-radius:22px;background:#8e1f27;color:#fff;font-size:13px;font-weight:600}
 .product-media>video[hidden]{display:none}
 .wide-sidebar{display:none}
+/* Phone: swipe down = full-screen video, swipe up = back */
+@media(max-width:1023px){
+.product-media{transition:height .4s cubic-bezier(.2,.8,.2,1)}
+.product-sheet{transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.product-dialog.video-mode{overflow:hidden}
+.product-dialog.video-mode .product-media{height:100dvh}
+.product-dialog.video-mode .product-sheet{transform:translateY(100%);opacity:0;pointer-events:none}
+.swipe-hint{display:none}
+.product-dialog.video-mode .swipe-hint{display:grid;place-items:center;position:absolute;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%) rotate(180deg);width:44px;height:44px;border-radius:50%;background:#0009;border:1px solid #ffffff2a;color:#fff;animation:hint-bob 1.6s ease-in-out infinite}
+.swipe-hint svg{width:22px;height:22px}
+@keyframes hint-bob{50%{transform:translateX(-50%) rotate(180deg) translateY(6px)}}
+}
 /* Desktop layout (as in the original: left sidebar + card grid) */
 @media(min-width:1024px){
 .wide-sidebar{display:flex;flex-direction:column;gap:14px;position:fixed;inset:0 auto 0 0;width:312px;padding:24px 18px 30px;border-right:1px solid var(--border);background:#0b0b0a;overflow-y:auto;z-index:15;scrollbar-width:thin}
