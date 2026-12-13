@@ -8,11 +8,11 @@
     globe:'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
     pin:'<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/>',
     phone:'<path d="m7 3 3 5-2.5 2c1.2 3 3 4.8 6 6l2-2.5 5 3c0 3-2 5-5 4C9 19 5 15 3 8c-1-3 1-5 4-5Z"/>',
-    drink:'<path d="m10 3-1 5M6 8h12l-2 13H8L6 8ZM14 8l3-6h4M7 13h10"/>',
-    food:'<path d="m4 3 16 18M3 6l5 5M7 2l5 5M18 2c-5 4-6 7-2 10l5-5M3 21l7-7"/>',
-    cake:'<path d="M5 12h14v9H5zM4 16h16M8 12V8h8v4M12 8V5M12 5c-4-2-1-4 0-4 1 1 3 3 0 4Z"/>',
-    hookah:'<path d="M9 3h6M10 3v4l-3 5c-2 4 0 9 5 9s7-5 5-9l-3-5V3M6 14h12M12 21c8 2 10-3 9-8l-1-6"/>',
-    search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
+    drink:'<path d="M8 3h8"/><path d="M8.6 3c0 3.2 2 4.4 2 6.3 0 1.6-3.6 2.6-3.6 6.2C7 18.6 9.2 20 12 20s5-1.4 5-4.5c0-3.6-3.6-4.6-3.6-6.2 0-1.9 2-3.1 2-6.3"/><path d="M8.2 13.5h7.6"/><path d="M4.5 22h15"/>',
+    food:'<circle cx="12.5" cy="12" r="6.2"/><circle cx="12.5" cy="12" r="3.3"/><path d="M2.5 3.5V8a1.6 1.6 0 0 0 3.2 0V3.5M4.1 9.6V20.5"/><path d="M21.5 3.5c-1.8.9-2.6 3.6-2.6 7h2.6v10"/>',
+    cake:'<path d="M3 20h18v-8.5L3 15.5z"/><path d="M3 17.8h18"/><path d="M8 14.4v1.4M13 13.3v1.4M18 12.2v1.4"/><circle cx="17.5" cy="7.2" r="1.8"/><path d="M17.5 5.4c0-1.6 1-2.6 2.4-3"/>',
+    hookah:'<path d="M9.6 2h4.8l-1 2.4h-2.8z"/><path d="M12 4.4v6.8M8.4 6.8h7.2"/><path d="M10.6 11.2c-2.4 1.7-3.6 3.8-3.6 5.8a5 5 0 0 0 10 0c0-2-1.2-4.1-3.6-5.8z"/><path d="M12.8 8.9c3.6-.3 7.2.4 7.2 3.6 0 1.6-.9 2.5-.9 3.8"/><path d="m18.2 16.2 1.8 1.6"/>',
+    search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M8 8.5a3.2 3.2 0 0 1 3-1.6"/>',
     arrowUp:'<path d="M12 20V4m-7 7 7-7 7 7"/>',
     close:'<path d="m6 6 12 12M18 6 6 18"/>',
     play:'<path d="M8 5v14l11-7z"/>',
@@ -26,10 +26,10 @@
   const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true">${iconPaths[name] || iconPaths.drink}</svg>`;
   const decorateIcons = (node = document) => node.querySelectorAll('[data-icon]').forEach(el => el.innerHTML = icon(el.dataset.icon));
   const translations = {
-    az:{drinksSub:'Çay, qəhvə, kokteyl və təzə şirələr',foodSub:'Səhər yeməyindən əsas yeməklərə qədər',dessertsSub:'Şirin bir şeylə özünüzü sevindirin',hookahSub:'Premium tütün çeşidləri',replay:'Yenidən',language:'Dil',location:'Məkan',call:'Zəng',register:'Qeydiyyatdan keç',service:'XİDMƏT HAQQI 10%',menu:'MENYU',digital:'Rəqəmsal menyu',drinks:'İçkilər',food:'Yeməklər',desserts:'Şirniyatlar',hookah:'Qəlyanlar',search:'Axtarış',empty:'Heç bir məhsul tapılmadı.',searchPlaceholder:'Məhsul və ya kateqoriya axtar…',searchTitle:'Menyuda axtarış',languages:'Dil seçimi',address:'ƏSAS ÜNVAN',openMap:'Google Xəritədə aç',ingredients:'Tərkibi',related:'Bu kateqoriyada',wifi:'Wi-Fi qoşulma',wifiEmpty:'Wi-Fi məlumatı üçün əməkdaşımıza müraciət edin.',copy:'Şifrəni kopyala',copied:'Şifrə kopyalandı',vacancy:'Vakansiya',vacancyText:'Vakansiyalar haqqında məlumat üçün bizimlə əlaqə saxlayın.',campaign:'Kampaniya',viewIngredients:'Tərkibinə bax',complaint:'Şikayət',complaintText:'Şikayət və təklifləriniz üçün bizimlə əlaqə saxlayın.',kcal:'kkal',close:'Bağla'},
-    en:{drinksSub:'Tea, coffee, mocktails and fresh juices',foodSub:'From breakfast to main courses',dessertsSub:'Sweet bites to treat yourself',hookahSub:'Premium tobacco selection',replay:'Replay',language:'Language',location:'Location',call:'Call',register:'Register',service:'SERVICE CHARGE 10%',menu:'MENU',digital:'Digital menu',drinks:'Drinks',food:'Food',desserts:'Desserts',hookah:'Hookah',search:'Search',empty:'No products found.',searchPlaceholder:'Search products or categories…',searchTitle:'Search the menu',languages:'Choose language',address:'ADDRESS',openMap:'Open Google Maps',ingredients:'Ingredients',related:'In this category',wifi:'Wi-Fi connection',wifiEmpty:'Please ask our staff for Wi-Fi details.',copy:'Copy password',copied:'Password copied',vacancy:'Careers',vacancyText:'Contact us for information about available positions.',campaign:'Promotion',viewIngredients:'View ingredients',complaint:'Complaint',complaintText:'Please contact us with any complaints or suggestions.',kcal:'kcal',close:'Close'},
-    ru:{drinksSub:'Чай, кофе, коктейли и свежие соки',foodSub:'От завтрака до основных блюд',dessertsSub:'Сладкое, чтобы порадовать себя',hookahSub:'Премиальные табаки',replay:'Повторить',language:'Язык',location:'Адрес',call:'Звонок',register:'Регистрация',service:'ОБСЛУЖИВАНИЕ 10%',menu:'МЕНЮ',digital:'Цифровое меню',drinks:'Напитки',food:'Блюда',desserts:'Десерты',hookah:'Кальяны',search:'Поиск',empty:'Ничего не найдено.',searchPlaceholder:'Поиск блюда или категории…',searchTitle:'Поиск по меню',languages:'Выбор языка',address:'АДРЕС',openMap:'Открыть Google Карты',ingredients:'Состав',related:'В этой категории',wifi:'Подключение к Wi-Fi',wifiEmpty:'Пароль от Wi-Fi уточните у сотрудника.',copy:'Скопировать пароль',copied:'Пароль скопирован',vacancy:'Вакансии',vacancyText:'Свяжитесь с нами, чтобы узнать об открытых вакансиях.',campaign:'Акция',viewIngredients:'Посмотреть состав',complaint:'Жалоба',complaintText:'По жалобам и предложениям свяжитесь с нами.',kcal:'ккал',close:'Закрыть'},
-    ar:{drinksSub:'شاي وقهوة وكوكتيلات وعصائر طازجة',foodSub:'من الفطور إلى الأطباق الرئيسية',dessertsSub:'حلويات لتدليل نفسك',hookahSub:'تشكيلة تبغ فاخرة',replay:'إعادة',language:'اللغة',location:'الموقع',call:'اتصال',register:'التسجيل',service:'رسوم الخدمة ١٠٪',menu:'القائمة',digital:'قائمة رقمية',drinks:'مشروبات',food:'أطباق',desserts:'حلويات',hookah:'شيشة',search:'بحث',empty:'لم يتم العثور على منتجات.',searchPlaceholder:'ابحث في القائمة…',searchTitle:'البحث في القائمة',languages:'اختر اللغة',address:'العنوان',openMap:'افتح خرائط Google',ingredients:'المكونات',related:'في هذه الفئة',wifi:'شبكة Wi-Fi',wifiEmpty:'يرجى سؤال الموظف عن معلومات Wi-Fi.',copy:'نسخ كلمة المرور',copied:'تم النسخ',vacancy:'وظائف',vacancyText:'اتصل بنا للاستفسار عن الوظائف المتاحة.',campaign:'عرض',viewIngredients:'عرض المكونات',complaint:'شكوى',complaintText:'يرجى التواصل معنا بخصوص الشكاوى أو الاقتراحات.',kcal:'سعرة',close:'إغلاق'}
+    az:{items:'MƏHSUL',back:'Geri',drinksSub:'Çay, qəhvə, kokteyl və təzə şirələr',foodSub:'Səhər yeməyindən əsas yeməklərə qədər',dessertsSub:'Şirin bir şeylə özünüzü sevindirin',hookahSub:'Premium tütün çeşidləri',replay:'Yenidən',language:'Dil',location:'Məkan',call:'Zəng',register:'Qeydiyyatdan keç',service:'XİDMƏT HAQQI 10%',menu:'MENYU',digital:'Rəqəmsal menyu',drinks:'İçkilər',food:'Yeməklər',desserts:'Şirniyatlar',hookah:'Qəlyanlar',search:'Axtarış',empty:'Heç bir məhsul tapılmadı.',searchPlaceholder:'Məhsul və ya kateqoriya axtar…',searchTitle:'Menyuda axtarış',languages:'Dil seçimi',address:'ƏSAS ÜNVAN',openMap:'Google Xəritədə aç',ingredients:'Tərkibi',related:'Bu kateqoriyada',wifi:'Wi-Fi qoşulma',wifiEmpty:'Wi-Fi məlumatı üçün əməkdaşımıza müraciət edin.',copy:'Şifrəni kopyala',copied:'Şifrə kopyalandı',vacancy:'Vakansiya',vacancyText:'Vakansiyalar haqqında məlumat üçün bizimlə əlaqə saxlayın.',campaign:'Kampaniya',viewIngredients:'Tərkibinə bax',complaint:'Şikayət',complaintText:'Şikayət və təklifləriniz üçün bizimlə əlaqə saxlayın.',kcal:'kkal',close:'Bağla'},
+    en:{items:'ITEMS',back:'Back',drinksSub:'Tea, coffee, mocktails and fresh juices',foodSub:'From breakfast to main courses',dessertsSub:'Sweet bites to treat yourself',hookahSub:'Premium tobacco selection',replay:'Replay',language:'Language',location:'Location',call:'Call',register:'Register',service:'SERVICE CHARGE 10%',menu:'MENU',digital:'Digital menu',drinks:'Drinks',food:'Food',desserts:'Desserts',hookah:'Hookah',search:'Search',empty:'No products found.',searchPlaceholder:'Search products or categories…',searchTitle:'Search the menu',languages:'Choose language',address:'ADDRESS',openMap:'Open Google Maps',ingredients:'Ingredients',related:'In this category',wifi:'Wi-Fi connection',wifiEmpty:'Please ask our staff for Wi-Fi details.',copy:'Copy password',copied:'Password copied',vacancy:'Careers',vacancyText:'Contact us for information about available positions.',campaign:'Promotion',viewIngredients:'View ingredients',complaint:'Complaint',complaintText:'Please contact us with any complaints or suggestions.',kcal:'kcal',close:'Close'},
+    ru:{items:'ПОЗ.',back:'Назад',drinksSub:'Чай, кофе, коктейли и свежие соки',foodSub:'От завтрака до основных блюд',dessertsSub:'Сладкое, чтобы порадовать себя',hookahSub:'Премиальные табаки',replay:'Повторить',language:'Язык',location:'Адрес',call:'Звонок',register:'Регистрация',service:'ОБСЛУЖИВАНИЕ 10%',menu:'МЕНЮ',digital:'Цифровое меню',drinks:'Напитки',food:'Блюда',desserts:'Десерты',hookah:'Кальяны',search:'Поиск',empty:'Ничего не найдено.',searchPlaceholder:'Поиск блюда или категории…',searchTitle:'Поиск по меню',languages:'Выбор языка',address:'АДРЕС',openMap:'Открыть Google Карты',ingredients:'Состав',related:'В этой категории',wifi:'Подключение к Wi-Fi',wifiEmpty:'Пароль от Wi-Fi уточните у сотрудника.',copy:'Скопировать пароль',copied:'Пароль скопирован',vacancy:'Вакансии',vacancyText:'Свяжитесь с нами, чтобы узнать об открытых вакансиях.',campaign:'Акция',viewIngredients:'Посмотреть состав',complaint:'Жалоба',complaintText:'По жалобам и предложениям свяжитесь с нами.',kcal:'ккал',close:'Закрыть'},
+    ar:{items:'منتج',back:'رجوع',drinksSub:'شاي وقهوة وكوكتيلات وعصائر طازجة',foodSub:'من الفطور إلى الأطباق الرئيسية',dessertsSub:'حلويات لتدليل نفسك',hookahSub:'تشكيلة تبغ فاخرة',replay:'إعادة',language:'اللغة',location:'الموقع',call:'اتصال',register:'التسجيل',service:'رسوم الخدمة ١٠٪',menu:'القائمة',digital:'قائمة رقمية',drinks:'مشروبات',food:'أطباق',desserts:'حلويات',hookah:'شيشة',search:'بحث',empty:'لم يتم العثور على منتجات.',searchPlaceholder:'ابحث في القائمة…',searchTitle:'البحث في القائمة',languages:'اختر اللغة',address:'العنوان',openMap:'افتح خرائط Google',ingredients:'المكونات',related:'في هذه الفئة',wifi:'شبكة Wi-Fi',wifiEmpty:'يرجى سؤال الموظف عن معلومات Wi-Fi.',copy:'نسخ كلمة المرور',copied:'تم النسخ',vacancy:'وظائف',vacancyText:'اتصل بنا للاستفسار عن الوظائف المتاحة.',campaign:'عرض',viewIngredients:'عرض المكونات',complaint:'شكوى',complaintText:'يرجى التواصل معنا بخصوص الشكاوى أو الاقتراحات.',kcal:'سعرة',close:'إغلاق'}
   };
   let language = 'az';
   try { language = localStorage.getItem('metropol-language') || 'az'; } catch (_) {}
@@ -42,7 +42,7 @@
     const idx = allCategories.indexOf(category);
     return idx <= 15 ? 'drinks' : idx <= 18 ? 'desserts' : idx === allCategories.length-1 ? 'hookah' : 'food';
   };
-  let chosenGroup = '', activeCategory = categories[0], opener = null, sideGroup = groupOf(categories[0]);
+  let chosenGroup = window.innerWidth<1024?'food':'', activeCategory = categories[0], opener = null, sideGroup = groupOf(categories[0]);
   const countOf = c => products.filter(p=>p.category===c).length;
   const money = value => Number(value).toFixed(2) + ' ₼';
   const ingOf = p => (p.ingredients_i18n&&p.ingredients_i18n[language])||p.ingredients;
@@ -55,13 +55,13 @@
   const slug = category => 'category-' + categories.indexOf(category);
   const HUB_IMG={drinks:'assets/1778491446971-zg1tfhk.webp',food:'assets/1780674510462-kf4pmqu.webp',desserts:'assets/1778765331257-4ptolek.webp',hookah:'assets/1786722227863-r302oaw.webp'};
   function renderHubs() {
-    $('#hubs').innerHTML = hubs.map(h=>`<button class="hub-card ${chosenGroup===h.key?'selected':''}" data-group="${h.key}" aria-expanded="${chosenGroup===h.key}"><img src="${HUB_IMG[h.key]}" alt="" loading="lazy"><span class="cat-text"><b>${t(h.key)}</b><small>${t(h.key+'Sub')}</small></span></button>`).join('');
+    $('#hubs').innerHTML = hubs.map(h=>`<button class="hub-tab ${chosenGroup===h.key?'selected':''}" data-group="${h.key}" aria-pressed="${chosenGroup===h.key}">${t(h.key)}</button>`).join('');
     $('#bottom-nav').innerHTML = [...hubs,{key:'search',icon:'search'}].map(h=>`<button class="${(chosenGroup||'drinks')===h.key?'active':''}" data-${h.key==='search'?'action="search"':'group="'+h.key+'"'}>${icon(h.icon)}<span>${t(h.key)}</span></button>`).join('');
   }
   const niceCat = n => n===n.toLocaleUpperCase(language)?(n=n.toLocaleLowerCase(language),n.charAt(0).toLocaleUpperCase(language)+n.slice(1)):n;
   function renderCategories() {
     $('#category-picker').hidden = !chosenGroup;
-    $('#category-picker').innerHTML = categories.filter(c=>groupOf(c)===chosenGroup).map(c=>{const ps=products.filter(p=>p.category===c);return `<button class="cat-card" data-category="${esc(c)}"><img src="${(ps[0]||{}).image||'assets/placeholder.svg'}" alt="" loading="lazy"><span class="cat-text"><b>${esc(niceCat(catOf(c)))}</b><small>${ps.slice(0,3).map(p=>esc(nameOf(p))).join(' · ')}${ps.length>3?' …':''}</small></span></button>`}).join('');
+    $('#category-picker').innerHTML = categories.filter(c=>groupOf(c)===chosenGroup).map(c=>{const ps=products.filter(p=>p.category===c);return `<button class="cat-card" data-category="${esc(c)}"><img src="${(ps[0]||{}).image||'assets/placeholder.svg'}" alt="" loading="lazy"><span class="cat-count-label">${ps.length} ${t('items')}</span><span class="cat-text"><b>${esc(niceCat(catOf(c)))}</b><small>${ps.slice(0,3).map(p=>esc(nameOf(p))).join(' · ')}${ps.length>3?' …':''}</small></span></button>`}).join('');
     $('#sticky-categories').innerHTML = categories.map(c=>`<button data-category="${esc(c)}" class="${c===activeCategory?'active':''}"><img src="${(products.find(p=>p.category===c)||{}).image||'assets/placeholder.svg'}" alt="">${esc(catOf(c))}</button>`).join('');
   }
   function renderProducts() {
@@ -78,7 +78,15 @@
     document.documentElement.dir=code==='ar'?'rtl':'ltr';
     document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));
     renderHubs(); renderCategories(); renderSidebar(); renderProducts();
+    const cv=$('#cat-view');if(cv&&!cv.hidden&&cv.dataset.category)openCatView(cv.dataset.category);
   }
+  function openCatView(c){
+    const v=$('#cat-view'),ps=products.filter(p=>p.category===c),hero=(ps[1]||ps[0]||{}).image||'assets/placeholder.svg';
+    const sub=p=>{const i=ingOf(p);return i&&i.length?i.slice(0,4).join(', '):(descOf(p)||'')};
+    v.innerHTML=`<div class="cv-head"><button class="cv-back" data-cat-back aria-label="${t('back')}">${icon('back')}</button><h2>${esc(niceCat(catOf(c)))}</h2></div><div class="cv-hero"><img src="${hero}" alt=""><p>${ps.length} ${t('items').toLocaleLowerCase(language)}</p></div><div class="cv-list">${ps.map(p=>`<button class="cv-item" data-product="${p.id}"><img src="${p.image}" alt="" loading="lazy"><span class="cv-tx"><b>${esc(nameOf(p))}</b>${sub(p)?`<small>${esc(sub(p))}</small>`:''}<strong>${money(p.price)}</strong></span><span class="cv-go">${icon('chevron')}</span></button>`).join('')}</div>`;
+    v.dataset.category=c;v.hidden=false;v.scrollTop=0;document.body.classList.add('cat-open');
+  }
+  function closeCatView(){const v=$('#cat-view');v.hidden=true;delete v.dataset.category;document.body.classList.remove('cat-open');}
   function chooseGroup(group) {
     chosenGroup=group;renderHubs();renderCategories();
     $('#menu-panel').scrollIntoView({behavior:'smooth',block:'start'});
@@ -147,7 +155,8 @@
     if(btn.hasAttribute('data-replay')){playDesktopVideo();return;}
     if(btn.dataset.product){openProduct(btn.dataset.product);return;}
     if(btn.dataset.group){chooseGroup(btn.dataset.group);return;}
-    if(btn.dataset.category){goCategory(btn.dataset.category);return;}
+    if(btn.hasAttribute('data-cat-back')){closeCatView();return;}
+    if(btn.dataset.category){if(window.innerWidth<1024&&btn.closest('#category-picker')){openCatView(btn.dataset.category);return;}goCategory(btn.dataset.category);return;}
     if(btn.dataset.action){utility(btn.dataset.action);return;}
     if(btn.dataset.language){setLanguage(btn.dataset.language);closeDialog($('#utility-dialog'));return;}
     if(btn.dataset.story!==undefined){openStory(Number(btn.dataset.story));return;}

@@ -6,21 +6,25 @@
   <meta name="theme-color" content="#080807">
   <meta name="description" content="NarHub Restaurant — yeməklər, içkilər və qiymətlər. Rəqəmsal menyu.">
   <title>NarHub Restaurant — Menyu</title>
-  <link rel="stylesheet" href="styles.css?v=22">
-  <script src="menu-data.js?v=22" defer></script>
-  <script src="app.js?v=22" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&display=swap">
+  <link rel="stylesheet" href="styles.css?v=31">
+  <script src="menu-data.js?v=31" defer></script>
+  <script src="app.js?v=31" defer></script>
 </head>
 <body>
   <aside class="wide-sidebar" id="wide-sidebar"></aside>
   <main class="shell">
     <header class="hero" id="top">
-      <h1 class="hero-logo"><img src="assets/narhub-logo.svg" alt="NarHub Restaurant"></h1>
+      <h1 class="hero-logo"><img src="assets/narhub-logo.svg" alt="NarHub Restaurant"><span class="text-logo script-logo" aria-hidden="true">NarHub</span></h1>
       <div class="quick-actions">
         <button data-action="wifi"><span class="action-icon" data-icon="wifi"></span><span>Wi-Fi</span></button>
         <button data-action="language"><span class="action-icon" data-icon="globe"></span><span data-i18n="language">Dil</span></button>
         <button data-action="location"><span class="action-icon" data-icon="pin"></span><span data-i18n="location">Məkan</span></button>
         <a id="call-link" href="tel:+994774344939"><span class="action-icon" data-icon="phone"></span><span data-i18n="call">Zəng</span></a>
       </div>
+      <button class="search-bar" data-action="search"><span data-icon="search"></span><span data-i18n="searchPlaceholder">Məhsul və ya kateqoriya axtar…</span></button>
     </header>
     <section class="menu-panel" id="menu-panel" aria-label="Menyu">
       <div class="service" data-i18n="service">XİDMƏT HAQQI 10%</div>
@@ -33,6 +37,7 @@
     </section>
     <footer class="page-footer">NARHUB <span>·</span> <span data-i18n="digital">Rəqəmsal menyu</span></footer>
   </main>
+  <section class="cat-view" id="cat-view" hidden></section>
   <nav class="bottom-nav" id="bottom-nav" aria-label="Əsas menyu"></nav>
   <button class="back-top" id="back-top" aria-label="Yuxarı qalx" hidden><span data-icon="arrowUp"></span></button>
   <dialog id="utility-dialog" class="utility-dialog"><div class="dialog-content"><button class="close-dialog" data-close aria-label="Bağla"><span data-icon="close"></span></button><div id="utility-content"></div></div></dialog>
