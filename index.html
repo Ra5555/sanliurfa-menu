@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080807">
+  <meta name="description" content="Şanlıurfa Restaurant — yeməklər, içkilər və qiymətlər. Rəqəmsal menyu.">
+  <title>Şanlıurfa Restaurant — Menyu</title>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script src="menu-data.js?v=5" defer></script>
+  <script src="app.js?v=5" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero" id="top">
+      <h1 class="hero-logo"><img src="assets/sanliurfa-logo.png" alt="Şanlıurfa Restaurant"></h1>
+      <div class="quick-actions">
+        <button data-action="wifi"><span class="action-icon" data-icon="wifi"></span><span>Wi-Fi</span></button>
+        <button data-action="language"><span class="action-icon" data-icon="globe"></span><span data-i18n="language">Dil</span></button>
+        <button data-action="location"><span class="action-icon" data-icon="pin"></span><span data-i18n="location">Məkan</span></button>
+        <a id="call-link" href="tel:+994774344939"><span class="action-icon" data-icon="phone"></span><span data-i18n="call">Zəng</span></a>
+      </div>
+    </header>
+    <section class="menu-panel" id="menu-panel" aria-label="Menyu">
+      <div class="service" data-i18n="service">XİDMƏT HAQQI 10%</div>
+      <h2 class="menu-title" data-i18n="menu">MENYU</h2>
+      <div class="hubs" id="hubs"></div>
+      <div class="category-picker" id="category-picker" hidden></div>
+      <div class="sticky-categories" id="sticky-categories" aria-label="Kateqoriyalar"></div>
+      <div class="dish-grid" id="dish-grid"></div>
+      <p class="empty" id="empty" hidden data-i18n="empty">Heç bir məhsul tapılmadı.</p>
+    </section>
+    <footer class="page-footer">ŞANLIURFA <span>·</span> <span data-i18n="digital">Rəqəmsal menyu</span></footer>
+  </main>
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Əsas menyu"></nav>
+  <button class="back-top" id="back-top" aria-label="Yuxarı qalx" hidden><span data-icon="arrowUp"></span></button>
+  <dialog id="utility-dialog" class="utility-dialog"><div class="dialog-content"><button class="close-dialog" data-close aria-label="Bağla"><span data-icon="close"></span></button><div id="utility-content"></div></div></dialog>
+  <dialog id="product-dialog" class="product-dialog"><div id="product-content"></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

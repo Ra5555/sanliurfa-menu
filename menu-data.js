@@ -1,0 +1,78 @@
+window.MENU_CONFIG = {
+  "name": "Şanlıurfa",
+  "phone": "+994774344939",
+  "address": "İnşaatçılar filialı: A. Şərifzadə 75A · Həzi Aslanov filialı: M. Hadi 23/24 · Çatdırılma: *4939",
+  "servicePercent": 10,
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%C5%9Eanl%C4%B1urfa%20Restaurant%2C%20M.%20Hadi%2023/24%2C%20Bak%C4%B1",
+  "loyaltyUrl": "",
+  "wifiName": "",
+  "wifiPassword": "",
+  "background": "assets/mbanner.jpg",
+  "banner": "",
+  "stories": [],
+  "hubs": [
+    "assets/1776902293234-wrb45x6.png",
+    "assets/1776902366381-iguin3e.png",
+    "assets/1776902415508-m9iyho7.png",
+    "assets/1787234763633-vshziii.webp"
+  ],
+  "categories": [
+    "SƏHƏR YEMƏYİ SET",
+    "YERLİ ÇAYLAR",
+    "XÜSUSİ ÇAYLAR",
+    "RONNEFELDT ÇAY",
+    "KLASSİK QƏHVƏ",
+    "XÜSUSİ QƏHVƏ",
+    "SOYUQ QƏHVƏ",
+    "XÜSUSİ MOKTEYLLƏR",
+    "ALKOQOLSUZ MOXİTO",
+    "XÜSUSİ LİMONAD",
+    "XÜSUSİ MATCHA",
+    "SUMMER REFRESH",
+    "MİLKŞEYK",
+    "PROTEIN SHAKE",
+    "TƏBİİ MEYVƏ ŞİRƏLƏRİ",
+    "İÇKİLƏR",
+    "ÇƏRƏZLƏR",
+    "MÜRƏBBƏLƏR",
+    "ŞİRNİYYATLAR",
+    "ŞORBALAR",
+    "SALATLAR",
+    "İSTİ QƏLYANALTILAR",
+    "BOUL",
+    "SUŞİ",
+    "BRUSCHETTA & SANDVİÇ",
+    "FAST FOOD",
+    "PASTALAR",
+    "PİZZALAR",
+    "ƏSAS YEMƏKLƏR",
+    "QARNİRLƏR",
+    "PREMİUM TABACCO"
+  ]
+};
+window.MENU_DATA = [
+  {
+    "id": 230,
+    "name": "Tuna Salatı",
+    "cardName": "Tuna Salatı",
+    "category": "SALATLAR",
+    "subtitle": "300 qr",
+    "price": 9.9,
+    "image": "assets/tuna-salad.jpg",
+    "description": "",
+    "ingredients": [
+      "Konservləşdirilmiş tuna balığı",
+      "Yumurta",
+      "Kartof",
+      "Soğan",
+      "Aysberq",
+      "Pomidor",
+      "Konservləşdirilmiş qarğıdalı",
+      "Limon",
+      "Zeytun yağı",
+      "Xiyar",
+      "Rəngli bibər"
+    ],
+    "video": "assets/tuna-salad.mp4"
+  }
+];

@@ -1,0 +1,146 @@
+(() => {
+  'use strict';
+  const config = window.MENU_CONFIG, products = window.MENU_DATA;
+  const $ = s => document.querySelector(s);
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const iconPaths = {
+    wifi:'<path d="M2 8.8a15 15 0 0 1 20 0M5 12.8a10 10 0 0 1 14 0M8.5 16.4a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r=".7"/>',
+    globe:'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
+    pin:'<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/>',
+    phone:'<path d="m7 3 3 5-2.5 2c1.2 3 3 4.8 6 6l2-2.5 5 3c0 3-2 5-5 4C9 19 5 15 3 8c-1-3 1-5 4-5Z"/>',
+    drink:'<path d="m10 3-1 5M6 8h12l-2 13H8L6 8ZM14 8l3-6h4M7 13h10"/>',
+    food:'<path d="m4 3 16 18M3 6l5 5M7 2l5 5M18 2c-5 4-6 7-2 10l5-5M3 21l7-7"/>',
+    cake:'<path d="M5 12h14v9H5zM4 16h16M8 12V8h8v4M12 8V5M12 5c-4-2-1-4 0-4 1 1 3 3 0 4Z"/>',
+    hookah:'<path d="M9 3h6M10 3v4l-3 5c-2 4 0 9 5 9s7-5 5-9l-3-5V3M6 14h12M12 21c8 2 10-3 9-8l-1-6"/>',
+    search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
+    arrowUp:'<path d="M12 20V4m-7 7 7-7 7 7"/>',
+    close:'<path d="m6 6 12 12M18 6 6 18"/>',
+    link:'<path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/>'
+  };
+  const icon = name => `<svg viewBox="0 0 24 24" aria-hidden="true">${iconPaths[name] || iconPaths.drink}</svg>`;
+  const decorateIcons = (node = document) => node.querySelectorAll('[data-icon]').forEach(el => el.innerHTML = icon(el.dataset.icon));
+  const translations = {
+    az:{language:'Dil',location:'Məkan',call:'Zəng',register:'Qeydiyyatdan keç',service:'XİDMƏT HAQQI 10%',menu:'MENYU',digital:'Rəqəmsal menyu',drinks:'İçkilər',food:'Yeməklər',desserts:'Şirniyatlar',hookah:'Qəlyanlar',search:'Axtarış',empty:'Heç bir məhsul tapılmadı.',searchPlaceholder:'Məhsul və ya kateqoriya axtar…',searchTitle:'Menyuda axtarış',languages:'Dil seçimi',address:'ƏSAS ÜNVAN',openMap:'Google Xəritədə aç',ingredients:'Tərkibi',related:'Bu kateqoriyada',wifi:'Wi-Fi qoşulma',wifiEmpty:'Wi-Fi məlumatı üçün əməkdaşımıza müraciət edin.',copy:'Şifrəni kopyala',copied:'Şifrə kopyalandı',vacancy:'Vakansiya',vacancyText:'Vakansiyalar haqqında məlumat üçün bizimlə əlaqə saxlayın.',campaign:'Kampaniya',close:'Bağla'},
+    en:{language:'Language',location:'Location',call:'Call',register:'Register',service:'SERVICE CHARGE 10%',menu:'MENU',digital:'Digital menu',drinks:'Drinks',food:'Food',desserts:'Desserts',hookah:'Hookah',search:'Search',empty:'No products found.',searchPlaceholder:'Search products or categories…',searchTitle:'Search the menu',languages:'Choose language',address:'ADDRESS',openMap:'Open Google Maps',ingredients:'Ingredients',related:'In this category',wifi:'Wi-Fi connection',wifiEmpty:'Please ask our staff for Wi-Fi details.',copy:'Copy password',copied:'Password copied',vacancy:'Careers',vacancyText:'Contact us for information about available positions.',campaign:'Promotion',close:'Close'},
+    ru:{language:'Язык',location:'Адрес',call:'Звонок',register:'Регистрация',service:'ОБСЛУЖИВАНИЕ 10%',menu:'МЕНЮ',digital:'Цифровое меню',drinks:'Напитки',food:'Блюда',desserts:'Десерты',hookah:'Кальяны',search:'Поиск',empty:'Ничего не найдено.',searchPlaceholder:'Поиск блюда или категории…',searchTitle:'Поиск по меню',languages:'Выбор языка',address:'АДРЕС',openMap:'Открыть Google Карты',ingredients:'Состав',related:'В этой категории',wifi:'Подключение к Wi-Fi',wifiEmpty:'Пароль от Wi-Fi уточните у сотрудника.',copy:'Скопировать пароль',copied:'Пароль скопирован',vacancy:'Вакансии',vacancyText:'Свяжитесь с нами, чтобы узнать об открытых вакансиях.',campaign:'Акция',close:'Закрыть'},
+    ar:{language:'اللغة',location:'الموقع',call:'اتصال',register:'التسجيل',service:'رسوم الخدمة ١٠٪',menu:'القائمة',digital:'قائمة رقمية',drinks:'مشروبات',food:'أطباق',desserts:'حلويات',hookah:'شيشة',search:'بحث',empty:'لم يتم العثور على منتجات.',searchPlaceholder:'ابحث في القائمة…',searchTitle:'البحث في القائمة',languages:'اختر اللغة',address:'العنوان',openMap:'افتح خرائط Google',ingredients:'المكونات',related:'في هذه الفئة',wifi:'شبكة Wi-Fi',wifiEmpty:'يرجى سؤال الموظف عن معلومات Wi-Fi.',copy:'نسخ كلمة المرور',copied:'تم النسخ',vacancy:'وظائف',vacancyText:'اتصل بنا للاستفسار عن الوظائف المتاحة.',campaign:'عرض',close:'إغلاق'}
+  };
+  let language = 'az';
+  try { language = localStorage.getItem('metropol-language') || 'az'; } catch (_) {}
+  if (!translations[language]) language = 'az';
+  const t = key => translations[language][key] || translations.az[key] || key;
+  const hubs = [{key:'drinks',icon:'drink'},{key:'food',icon:'food'},{key:'desserts',icon:'cake'},{key:'hookah',icon:'hookah'}];
+  const allCategories = config.categories;
+  const categories = allCategories;
+  const groupOf = category => {
+    const idx = allCategories.indexOf(category);
+    return idx <= 15 ? 'drinks' : idx <= 18 ? 'desserts' : idx === allCategories.length-1 ? 'hookah' : 'food';
+  };
+  let chosenGroup = '', activeCategory = categories[0], opener = null;
+  const money = value => Number(value).toFixed(2) + ' ₼';
+  const slug = category => 'category-' + categories.indexOf(category);
+  function renderHubs() {
+    $('#hubs').innerHTML = hubs.map((h,i)=>`<button class="hub ${chosenGroup===h.key?'selected':''}" data-group="${h.key}" aria-expanded="${chosenGroup===h.key}"><img src="${config.hubs[i]}" alt=""><span>${t(h.key)}</span></button>`).join('');
+    $('#bottom-nav').innerHTML = [...hubs,{key:'search',icon:'search'}].map(h=>`<button class="${(chosenGroup||'drinks')===h.key?'active':''}" data-${h.key==='search'?'action="search"':'group="'+h.key+'"'}>${icon(h.icon)}<span>${t(h.key)}</span></button>`).join('');
+  }
+  function renderCategories() {
+    $('#category-picker').hidden = !chosenGroup;
+    $('#category-picker').innerHTML = categories.filter(c=>groupOf(c)===chosenGroup).map(c=>`<button data-category="${esc(c)}">${esc(c)}</button>`).join('');
+    $('#sticky-categories').innerHTML = categories.map(c=>`<button data-category="${esc(c)}" class="${c===activeCategory?'active':''}"><img src="${(products.find(p=>p.category===c)||{}).image||'assets/placeholder.svg'}" alt="">${esc(c)}</button>`).join('');
+  }
+  function renderProducts() {
+    $('#dish-grid').innerHTML = categories.map(c=>`<div class="section-divider" id="${slug(c)}" data-section="${esc(c)}"><h2>${esc(c)}</h2></div>` + products.filter(p=>p.category===c).map(p=>`<button class="dish" data-product="${p.id}" aria-label="${esc(p.name)}, ${money(p.price)}"><img src="${p.image}" alt="${esc(p.name)}" loading="lazy" decoding="async"><span class="dish-copy"><h3>${esc(p.cardName)}</h3>${p.subtitle?`<span class="dish-subtitle">${esc(p.subtitle)}</span>`:''}<span class="dish-price" style="display:block">${money(p.price)}</span></span></button>`).join('')).join('');
+  }
+  function setLanguage(code) {
+    language=code; try{localStorage.setItem('metropol-language',code)}catch(_){}
+    document.documentElement.lang=code;
+    document.documentElement.dir=code==='ar'?'rtl':'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));
+    renderHubs(); renderCategories();
+  }
+  function chooseGroup(group) {
+    chosenGroup=group;renderHubs();renderCategories();
+    $('#menu-panel').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function goCategory(category) {
+    activeCategory=category;
+    chosenGroup=groupOf(category); renderHubs(); renderCategories();
+    document.getElementById(slug(category)).scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function openUtility(content) {
+    const dialog=$('#utility-dialog');
+    opener=document.activeElement;
+    $('#utility-content').innerHTML=content;
+    decorateIcons(dialog);dialog.showModal();document.body.classList.add('modal-open');
+  }
+  function utility(action) {
+    if(action==='wifi')openUtility(`<h2>${t('wifi')}</h2>${config.wifiName?`<p>${esc(config.wifiName)}</p><p>${esc(config.wifiPassword)}</p><button class="copy-button" data-copy-wifi>${t('copy')}</button>`:`<p>${t('wifiEmpty')}</p>`}`);
+    if(action==='location')openUtility(`<h2>${t('location')}</h2><span class="address-label">${t('address')}</span><p>${esc(config.address)}</p><a class="modal-link" href="${config.mapUrl}" target="_blank" rel="noopener">${t('openMap')}</a>`);
+    if(action==='language')openUtility(`<h2>${t('languages')}</h2>${[['az','Azərbaycan dili'],['ru','Русский'],['en','English'],['ar','العربية']].map(([c,n])=>`<button class="language-choice ${c===language?'current':''}" data-language="${c}" lang="${c}">${n}</button>`).join('')}`);
+    if(action==='search') {
+      openUtility(`<h2>${t('searchTitle')}</h2><input class="search-input" id="search-input" type="search" placeholder="${t('searchPlaceholder')}" autocomplete="off" aria-label="${t('search')}"><div class="search-results" id="search-results"></div>`);
+      search('');$('#search-input').focus();
+    }
+  }
+  const normalize = text => text.toLocaleLowerCase('az').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/ə/g,'e');
+  function search(query) {
+    const q=normalize(query.trim());
+    const found=products.filter(p=>normalize(p.name+' '+p.category).includes(q));
+    $('#search-results').innerHTML=found.length?found.map(p=>`<button class="search-result" data-product="${p.id}"><img src="${p.image}" alt="" loading="lazy"><span>${esc(p.name)}<strong>${money(p.price)}</strong></span></button>`).join(''):`<p>${t('empty')}</p>`;
+  }
+  function closeDialog(dialog) {
+    dialog.querySelectorAll('video').forEach(v=>v.pause());
+    dialog.close();
+    if(!document.querySelector('dialog[open]'))document.body.classList.remove('modal-open');
+  }
+  function openProduct(id) {
+    const p=products.find(p=>p.id===Number(id));if(!p)return;
+    if($('#utility-dialog').open)closeDialog($('#utility-dialog'));
+    const d=$('#product-dialog'), related=products.filter(x=>x.category===p.category&&x.id!==p.id);
+    if(d.open)d.querySelectorAll('video').forEach(v=>v.pause());
+    opener=document.activeElement;
+    $('#product-content').innerHTML=`<div class="product-media"><img src="${p.image}" alt="${esc(p.name)}">${p.video?`<video src="${esc(p.video)}" poster="${p.image}" controls playsinline loop preload="none" aria-label="${esc(p.name)} videosu"></video>`:''}</div><button class="product-close" data-close aria-label="${t('close')}">${icon('close')}</button><div class="product-sheet"><div class="sheet-handle"></div><div class="product-category">${esc(p.category)}</div><div class="product-heading"><h2>${esc(p.name)}</h2><strong>${money(p.price)}</strong></div>${p.description?`<p class="product-description">${esc(p.description)}</p>`:''}${p.ingredients.length?`<h3 class="related-title">${t('ingredients')}</h3><ul class="ingredient-list">${p.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${related.length?`<h3 class="related-title">${t('related')}</h3><div class="related-list">${related.map(x=>`<button class="related-item" data-product="${x.id}"><img src="${x.image}" alt="" loading="lazy">${esc(x.name)}<strong>${money(x.price)}</strong></button>`).join('')}</div>`:''}<a class="modal-link" href="tel:${config.phone}">${t('call')}</a></div>`;
+    if(!d.open)d.showModal();d.scrollTop=0;document.body.classList.add('modal-open');
+    history.replaceState(null,'','#product-'+p.id);
+  }
+  function openStory(index) {
+    const s=config.stories[index];
+    if(index===2){chooseGroup('drinks');return;}
+    openUtility(`<h2>${index===0?t('campaign'):t('vacancy')}</h2><img src="${index===0?config.banner:s.image}" alt="${esc(s.title)}" style="width:100%;border-radius:18px;max-height:50vh;object-fit:contain">${index===0?`<a class="modal-link" href="${config.loyaltyUrl}" target="_blank" rel="noopener">${t('register')}</a>`:`<p>${t('vacancyText')}</p><a class="modal-link" href="tel:${config.phone}">${t('call')}</a>`}`);
+  }
+  $('#call-link').href='tel:'+config.phone;
+  if($('#stories'))$('#stories').innerHTML=config.stories.map((s,i)=>`<button class="story" data-story="${i}"><img src="${s.image}" alt=""><span>${esc(s.title)}</span></button>`).join('');
+  renderProducts();setLanguage(language);decorateIcons();
+  document.addEventListener('click',event=> {
+    const btn=event.target.closest('button');if(!btn)return;
+    if(btn.hasAttribute('data-close')){closeDialog(btn.closest('dialog'));return;}
+    if(btn.dataset.product){openProduct(btn.dataset.product);return;}
+    if(btn.dataset.group){chooseGroup(btn.dataset.group);return;}
+    if(btn.dataset.category){goCategory(btn.dataset.category);return;}
+    if(btn.dataset.action){utility(btn.dataset.action);return;}
+    if(btn.dataset.language){setLanguage(btn.dataset.language);closeDialog($('#utility-dialog'));return;}
+    if(btn.dataset.story!==undefined){openStory(Number(btn.dataset.story));return;}
+    if(btn.hasAttribute('data-copy-wifi'))navigator.clipboard?.writeText(config.wifiPassword).then(()=>toast(t('copied'))).catch(()=>toast(config.wifiPassword));
+  });
+  document.addEventListener('input',event=>{if(event.target.id==='search-input')search(event.target.value)});
+  document.querySelectorAll('dialog').forEach(d=>{
+    d.addEventListener('click',event=>{if(event.target===d){const r=d.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)closeDialog(d)}});
+    d.addEventListener('close',()=>{d.querySelectorAll('video').forEach(v=>v.pause());if(!document.querySelector('dialog[open]'))document.body.classList.remove('modal-open');if(d.id==='product-dialog')history.replaceState(null,'',location.pathname+location.search);opener?.focus?.({preventScroll:true})});
+    d.addEventListener('cancel',()=>d.querySelectorAll('video').forEach(v=>v.pause()));
+  });
+  $('#back-top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  let scrollQueued=false;
+  window.addEventListener('scroll',()=>{
+    if(scrollQueued)return;scrollQueued=true;
+    requestAnimationFrame(()=>{
+      scrollQueued=false;$('#back-top').hidden=window.scrollY<400;
+      const gridTop=$('#dish-grid').getBoundingClientRect().top;
+      $('#sticky-categories').classList.toggle('visible',gridTop<45);
+      let current=categories[0];
+      document.querySelectorAll('[data-section]').forEach(el=>{if(el.getBoundingClientRect().top<100)current=el.dataset.section});
+      if(current!==activeCategory){activeCategory=current;document.querySelectorAll('#sticky-categories button').forEach(b=>b.classList.toggle('active',b.dataset.category===current));const active=$('#sticky-categories .active');if(active){const rail=$('#sticky-categories');rail.scrollLeft=active.offsetLeft-(rail.clientWidth-active.clientWidth)/2;}}
+    });
+  },{passive:true});
+  function toast(text){$('#toast').textContent=text;$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),2200)}
+  const initial=location.hash.match(/^#product-(\d+)$/);if(initial)openProduct(initial[1]);
+})();
