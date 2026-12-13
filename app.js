@@ -57,9 +57,10 @@
     $('#hubs').innerHTML = hubs.map((h,i)=>`<button class="hub ${chosenGroup===h.key?'selected':''}" data-group="${h.key}" aria-expanded="${chosenGroup===h.key}"><img src="${config.hubs[i]}" alt=""><span>${t(h.key)}</span></button>`).join('');
     $('#bottom-nav').innerHTML = [...hubs,{key:'search',icon:'search'}].map(h=>`<button class="${(chosenGroup||'drinks')===h.key?'active':''}" data-${h.key==='search'?'action="search"':'group="'+h.key+'"'}>${icon(h.icon)}<span>${t(h.key)}</span></button>`).join('');
   }
+  const niceCat = n => n===n.toLocaleUpperCase(language)?(n=n.toLocaleLowerCase(language),n.charAt(0).toLocaleUpperCase(language)+n.slice(1)):n;
   function renderCategories() {
     $('#category-picker').hidden = !chosenGroup;
-    $('#category-picker').innerHTML = categories.filter(c=>groupOf(c)===chosenGroup).map(c=>`<button data-category="${esc(c)}">${esc(catOf(c))}</button>`).join('');
+    $('#category-picker').innerHTML = categories.filter(c=>groupOf(c)===chosenGroup).map(c=>{const ps=products.filter(p=>p.category===c);return `<button class="cat-card" data-category="${esc(c)}"><img src="${(ps[0]||{}).image||'assets/placeholder.svg'}" alt="" loading="lazy"><span class="cat-text"><b>${esc(niceCat(catOf(c)))}</b><small>${ps.slice(0,3).map(p=>esc(nameOf(p))).join(' · ')}${ps.length>3?' …':''}</small></span></button>`}).join('');
     $('#sticky-categories').innerHTML = categories.map(c=>`<button data-category="${esc(c)}" class="${c===activeCategory?'active':''}"><img src="${(products.find(p=>p.category===c)||{}).image||'assets/placeholder.svg'}" alt="">${esc(catOf(c))}</button>`).join('');
   }
   function renderProducts() {
