@@ -15,6 +15,7 @@
     search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
     arrowUp:'<path d="M12 20V4m-7 7 7-7 7 7"/>',
     close:'<path d="m6 6 12 12M18 6 6 18"/>',
+    play:'<path d="M8 5v14l11-7z"/>',
     back:'<path d="M19 12H5m6-6-6 6 6 6"/>',
     chevron:'<path d="m6 9 6 6 6-6"/>',
     flame:'<path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-3 3-5 5-5 8 0 4 3 7 7 7Z"/>',
@@ -108,11 +109,11 @@
   function openProduct(id) {
     const p=products.find(p=>p.id===Number(id));if(!p)return;
     if($('#utility-dialog').open)closeDialog($('#utility-dialog'));
-    const d=$('#product-dialog');
+    const d=$('#product-dialog'), related=products.filter(x=>x.category===p.category&&x.id!==p.id);
     if(d.open)d.querySelectorAll('video').forEach(v=>v.pause());
     opener=document.activeElement;
     const hasExtra=p.video||p.ingredients.length;
-    $('#product-content').innerHTML=`<div class="product-media"><img src="${p.image}" alt="${esc(p.name)}">${p.video?`<video src="${esc(p.video)}" poster="${p.image}" muted playsinline loop preload="metadata" hidden aria-label="${esc(p.name)} videosu"></video><div class="swipe-hint" aria-hidden="true">${icon('chevron')}</div>`:''}</div><button class="product-close" data-close aria-label="${t('close')}"><span class="icon-back">${icon('back')}</span><span class="icon-close">${icon('close')}</span></button><div class="product-sheet"><div class="sheet-handle"></div>${hasExtra?`<button class="ingredients-toggle" data-toggle-ingredients aria-expanded="false">${t('viewIngredients')}${icon('chevron')}</button>`:''}<div class="product-category">${esc(p.category)}</div><div class="product-card"><h2>${esc(p.name)}</h2><strong class="price-pill">${money(p.price)}</strong></div>${p.ingredients.length?`<div class="ingredients-panel" hidden><h3 class="related-title">${t('ingredients')}</h3><ul class="ingredient-list">${p.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${p.description?`<p class="product-description">${esc(p.description)}</p>`:''}<div class="product-meta"><span class="kcal">${icon('flame')}${p.kcal?`${esc(p.kcal)} ${t('kcal')}`:'—'}</span><button class="complaint" data-action="complaint">${icon('flag')}${t('complaint')}</button></div></div>`;
+    $('#product-content').innerHTML=`<div class="product-media"><img src="${p.image}" alt="${esc(p.name)}">${p.video?`<video src="${esc(p.video)}" poster="${p.image}" muted playsinline loop preload="metadata" hidden aria-label="${esc(p.name)} videosu"></video><div class="swipe-hint" aria-hidden="true">${icon('chevron')}</div><button class="media-play" data-toggle-ingredients aria-expanded="false">${icon('play')}<span>${t('viewIngredients')}</span></button>`:''}</div><button class="product-close" data-close aria-label="${t('close')}"><span class="icon-back">${icon('back')}</span><span class="icon-close">${icon('close')}</span></button><div class="product-sheet"><div class="sheet-handle"></div>${hasExtra?`<button class="ingredients-toggle" data-toggle-ingredients aria-expanded="false">${t('viewIngredients')}${icon('chevron')}</button>`:''}<div class="product-category">${esc(p.category)}</div><div class="product-card"><h2>${esc(p.name)}</h2><strong class="price-pill">${money(p.price)}</strong></div>${p.ingredients.length?`<div class="ingredients-panel" hidden><h3 class="related-title">${t('ingredients')}</h3><ul class="ingredient-list">${p.ingredients.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}${p.description?`<p class="product-description">${esc(p.description)}</p>`:''}${related.length?`<div class="related-block"><h3 class="related-title">${t('related')}</h3><div class="related-list">${related.map(x=>`<button class="related-item" data-product="${x.id}"><img src="${x.image}" alt="" loading="lazy">${esc(x.name)}<strong>${money(x.price)}</strong></button>`).join('')}</div></div>`:''}<a class="sheet-call" href="tel:${config.phone}">${t('call')}</a><div class="product-meta"><span class="kcal">${icon('flame')}${p.kcal?`${esc(p.kcal)} ${t('kcal')}`:'—'}</span><button class="complaint" data-action="complaint">${icon('flag')}${t('complaint')}</button></div></div>`;
     d.classList.remove('video-mode');
     if(!d.open)d.showModal();d.scrollTop=0;document.body.classList.add('modal-open');
     history.replaceState(null,'','#product-'+p.id);
@@ -158,7 +159,7 @@
     });
   },{passive:true});
   function toggleIngredients(btn){
-    const open=btn.getAttribute('aria-expanded')!=='true';btn.setAttribute('aria-expanded',open);
+    const open=btn.getAttribute('aria-expanded')!=='true';document.querySelectorAll('#product-content [data-toggle-ingredients]').forEach(b=>b.setAttribute('aria-expanded',open));
     const panel=$('#product-content .ingredients-panel');if(panel)panel.hidden=!open;
     const v=$('#product-content video'),img=$('#product-content .product-media img');
     if(v){v.hidden=!open;if(img)img.style.visibility=open?'hidden':'';if(open){v.currentTime=0;v.play().catch(()=>{});}else v.pause();}
